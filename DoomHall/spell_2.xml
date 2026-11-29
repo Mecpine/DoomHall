@@ -3,7 +3,7 @@
     <info>
 		<name>spell_2</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.1">
+		<update version="1.2">
             <file name="spell_2.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/spell_2.xml" />
 		</update>
 	</info>
@@ -445,7 +445,7 @@ On a critical roll of 18-19, you regain one 1st-level spell slot of your class. 
         <setters>
             <set name="level">2</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Reaction, which you take when you are forced to make an Intelligence, Wisdom, or Charisma saving throw</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">Touch</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>

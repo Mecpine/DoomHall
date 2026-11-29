@@ -3,7 +3,7 @@
     <info>
 		<name>spell_2_TR</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="spell_2_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/spell_2_TR.xml" />
 		</update>
 	</info>
@@ -446,7 +446,7 @@
         <setters>
             <set name="level">2</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Reaksiyon; intelligence , wisdom veya charisma saving throw atmaya zorlandığında</set>
+			<set name="time">Bonus Aksiyon</set>
 			<set name="range">Touch</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
