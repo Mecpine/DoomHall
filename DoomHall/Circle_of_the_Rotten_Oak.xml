@@ -3,14 +3,14 @@
     <info>
 		<name>Circle of the Rotten Oak</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
 			<file name="Circle_of_the_Rotten_Oak.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Circle_of_the_Rotten_Oak.xml" />
 		</update>
 	</info>
     <element name="Circle of the Rotten Oak" type="Archetype" source="DOOM HALL" id="ID_DH_ARCHETYPE_ROTTEN_OAK">
         <supports>Druid Circle</supports>
         <description>
-            <p>Eski antik yaşamın bekçisi kadim ağaç unutuldu ve geçmişin gizemini içinde barındıran ve zamanla çürüyen bir ağaca dönüştü. Zamanında ulu olan ağacın bekçileri ise meşeyi ayakta tutabilmek için hastalığını üzerine aldılar, paylaştılar. Doğanın ve yaşamın hastalığını üzerinde taşıyan druidler haline geldiler.</p>
+            <p>The ancient tree, guardian of the old primeval life, was forgotten, and it became a tree that holds the mysteries of the past and slowly rots with time. The guardians of the once-mighty tree took its sickness upon themselves and shared it in order to keep the oak standing. They became druids who carry the sickness of nature and of life itself.</p>
             <div element="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_DECAYING_TOUCH" />
 			<div element="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_OAK_EMPOWER" />
 			<div element="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_VERDANT_WARD" />
@@ -29,30 +29,30 @@
     <element name="Decaying Touch" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_DECAYING_TOUCH">
         <description>
             <p><em>Rotten Oak feature</em></p>
-            <p> Çürümüş Meşe'nin özünü dokunuşunuzla kanalize etme yeteneği kazanırsınız. Aksiyonunuzda dokunuşunuzla erişebildiğiniz bir yaratığa karşı,  yakıncı büyü saldırısı yapabilirsiniz.  Vurduğunuzda, hedef 1d6 nekrotik hasar alır ve büyü kurtma DC'nize karşı bir Dayanıklılık kurtarma zarı atmak zorundadır. Başarısız bir kurtarma sonucunda yaratığın maksimum can puanı, alınan hasar miktarına eşit bir değer kadar azalır ve Çürüme İşareti ile damgalanır.</p>
-            <p class="indent">Çürüme İşareti ile ilgili damgalanmış kişiler iyileştirmelerden yarısı kadar etkilenir ve Strength bazlı ability checkleri dezavantajlı olur. Turda hasar aldıkları ilk saldırıdan 1d6 fazladan nekrotik hasar alırlar.</p>
-            <p class="indent">Bu büyüyü yeniden yapmak, bir öncekini sonlandırır. Lesser restoration veya greater restoration gibi etkilerle çürüme işareti kaldırılabilir.</p>
+            <p>You gain the ability to channel the essence of the Rotten Oak through your touch. As an action, you can make a melee spell attack against a creature you can reach. On a hit, the target takes 1d6 necrotic damage and must make a Constitution saving throw against your spell save DC. On a failed save, the creature's hit point maximum is reduced by an amount equal to the damage taken, and it is branded with the Mark of Decay.</p>
+            <p class="indent">A creature branded with the Mark of Decay regains only half as many hit points from healing and has disadvantage on Strength-based ability checks. It takes an extra 1d6 necrotic damage from the first attack that damages it each turn.</p>
+            <p class="indent">Using this again ends the previous one. The Mark of Decay can be removed by effects such as lesser restoration or greater restoration.</p>
         </description>
-        <sheet action="Bonus Aksiyon" usage="{{proficiency}}/Long Rest">
-            <description> Aksiyonunuzdan 5 feetinizdeki birisine melee spell attack roll gerçekleştirirsiniz, başarılı saldırı sonucu  hedef 1d6 nekrotik hasar alır ve büyü kurtma DC'nize karşı bir Dayanıklılık kurtarma zarı atmak zorunda kalır. Başarısız bir kurtarma zarı sonucunda yaratığın maksimum can puanı, alınan hasar miktarına eşit bir değer kadar azalır ve Çürüme İşareti ile damgalanır. 
-            • Çürüme İşareti ile ilgili damgalanmış kişiler iyileştirmelerden yarısı kadar etkilenir ve Strength bazlı ability checkleri dezavantajlı olur. Turda hasar aldıkları ilk saldırıdan 1d6 fazladan nekrotik hasar alırlar.
-            • Bu büyüyü yeniden yapmak, bir öncekini sonlandırır. Lesser restoration veya greater restoration gibi etkilerle çürüme işareti kaldırılabilir.</description>
+        <sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+            <description>As an action, you make a melee spell attack roll against a creature within 5 feet of you. On a hit, the target takes 1d6 necrotic damage and must make a Constitution saving throw against your spell save DC. On a failed save, the creature's hit point maximum is reduced by an amount equal to the damage taken, and it is branded with the Mark of Decay.
+            • A creature branded with the Mark of Decay regains only half as many hit points from healing and has disadvantage on Strength-based ability checks. It takes an extra 1d6 necrotic damage from the first attack that damages it each turn.
+            • Using this again ends the previous one. The Mark of Decay can be removed by effects such as lesser restoration or greater restoration.</description>
         </sheet>
     </element>
     <element name="Oak Empower" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_OAK_EMPOWER">
         <description>
             <p><em>Rotten Oak feature</em></p>
-            <p> Martial weaponlara profciency kazanırsınız.</p>
-            <p class="indent">Wild shape özelliği hakkınızdan harcayarak Meşe Güçlendirmesi kullanabilirsiniz, meşe güçlendirmesi derinizi bir ağaç kabuğu gibi kaplar ve sana 10 dakika boyunca veya yeniden bir Oak Empower yada Wild Shape kullanana kadar güçlendirmeler sağlar;</p>
-            <p class="indent">Max HP değeriniz Druid Leveliniz + 2d4 kadar artar.</p>
-            <p class="indent">AC değeriniz (en az 1 olucak ve yukarıya yuvarlanacak şekilde) Druid Leveliniz/ 4 kadar artar. (AC sabitleyen barkskin gibi büyülerin de üzerine ekstra sağlar.)</p>
-            <p class="indent">10. Seviyeden itibaren Meşe Güçlendirmesi etikisi altındayken her tur Wisdom modifier değeriniz kadar can yenilersiniz.</p>
+            <p>You gain proficiency with martial weapons.</p>
+            <p class="indent">You can expend a use of your Wild Shape feature to use Oak Empower. Oak Empower covers your skin like tree bark and grants you the following benefits for 10 minutes, or until you use Oak Empower or Wild Shape again:</p>
+            <p class="indent">Your hit point maximum increases by your druid level + 2d4.</p>
+            <p class="indent">Your AC increases by your druid level / 4 (rounded up, minimum of 1). (This also stacks on top of spells that set your AC, such as barkskin.)</p>
+            <p class="indent">Starting at 10th level, while under the effect of Oak Empower, you regain hit points equal to your Wisdom modifier each turn.</p>
         </description>
-        <sheet action="Bonus Aksiyon" usage="2/Long Rest">
-            <description> Wild shape özelliği hakkınızdan harcayarak Meşe Güçlendirmesi kullanabilirsiniz, meşe güçlendirmesi derinizi bir ağaç kabuğu gibi kaplar ve sana 10 dakika boyunca veya yeniden bir Oak Empower yada Wild Shape kullanana kadar güçlendirmeler sağlar; 
-            • Max HP değeriniz 2d4+{{level:druid}} değeriniz kadar artar.
-            • Bu büyüyü yeniden yapmak, bir öncekini sonlandırır. Lesser restoration veya greater restoration gibi etkilerle çürüme işareti kaldırılabilir.
-            • AC değeriniz (en az 1 olucak ve yukarıya yuvarlanacak şekilde) {{oak ac:count}} kadar artar. (AC sabitleyen barkskin gibi büyülerin de üzerine ekstra sağlar.)</description>
+        <sheet action="Bonus Action" usage="2/Long Rest">
+            <description>You can expend a use of your Wild Shape feature to use Oak Empower. Oak Empower covers your skin like tree bark and grants you the following benefits for 10 minutes, or until you use Oak Empower or Wild Shape again:
+            • Your hit point maximum increases by 2d4+{{level:druid}}.
+            • Using this again ends the previous one. The Mark of Decay can be removed by effects such as lesser restoration or greater restoration.
+            • Your AC increases by {{oak ac:count}} (rounded up, minimum of 1). (This also stacks on top of spells that set your AC, such as barkskin.)</description>
         </sheet>
         <rules>
             <stat name="oak ac:count" value="1" bonus="base" />
@@ -65,13 +65,13 @@
     <element name="Verdant Ward" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_VERDANT_WARD">
         <description>
             <p><em>Rotten Oak feature</em></p>
-            <p> Çürümüş Meşe ile olan bağınız; dallanıp budaklanmış asmalardan oluşan dikenli koruyucu bir bariyer oluşturmanızı sağlar. Her ne zaman 30 feetinizdeki bir dostunuz veya siz hasara maruz kalırsanız, reaksiyondan ''Verdant Ward'' özelliğiniz ile alacakları hasarı indirgeyebilirsiniz. Azaltılan hasar ''Druid Leveliniz'' kadar 1d4'tür. </p>
-            <p class="indent">Bu özelliği long restler arasında Wisdom Modifier değeriniz kadar kullanabilirsiniz.</p>
-            <p class="indent">Speak with dead büyüsü sizin için hak harcamadan, hazırlanmış druid büyülerinden bir tanesi olarak sayılır ve günde bir kere bedavadan büyüyü yapabilirsiniz.</p>
+            <p>Your bond with the Rotten Oak lets you create a thorny protective barrier of tangled, branching vines. Whenever you or an ally within 30 feet of you takes damage, you can use your reaction and your Verdant Ward feature to reduce the damage taken. The damage is reduced by a number of d4s equal to your druid level.</p>
+            <p class="indent">You can use this feature a number of times equal to your Wisdom modifier between long rests.</p>
+            <p class="indent">Speak with dead counts as one of your prepared druid spells without taking up a spell slot, and you can cast it for free once per day.</p>
         </description>
-        <sheet action="Bonus Aksiyon" usage="{{verdant ward:usage}}/Long Rest">
-            <description> Çürümüş Meşe ile olan bağınız; dallanıp budaklanmış asmalardan oluşan dikenli koruyucu bir bariyer oluşturmanızı sağlar. Her ne zaman 30 feetinizdeki bir dostunuz veya siz hasara maruz kalırsanız, reaksiyondan ''Verdant Ward'' özelliğiniz ile alacakları hasarı indirgeyebilirsiniz. Azaltılan hasar ''Druid Leveliniz'' kadar 1d4'tür. 
-            • Spek with dead büyüsünü long restler arasında bir kereliğine bedavadan yapabilirsiniz.</description>
+        <sheet action="Bonus Action" usage="{{verdant ward:usage}}/Long Rest">
+            <description>Your bond with the Rotten Oak lets you create a thorny protective barrier of tangled, branching vines. Whenever you or an ally within 30 feet of you takes damage, you can use your reaction and your Verdant Ward feature to reduce the damage taken. The damage is reduced by a number of d4s equal to your druid level.
+            • You can cast speak with dead for free once between long rests.</description>
         </sheet>
         <rules>
             <stat name="verdant ward:usage" value="1" bonus="base" />
@@ -82,28 +82,27 @@
     <element name="Soul Warden" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_SOUL_WARDEN">
         <description>
             <p><em>Rotten Oak feature</em></p>
-            <p> Kuşanmış olduğunuz martial silah ölümün gücüyle kutsanır. Decaying Touch etkisi altındaki kişilere yapacağınız saldırılar avantajlı olur.</p>
-            <p class="indent"> Arbede silahınızla yapacağınız saldırılar ekstradan 2d8 nekrotik hasar uygular, bu nekrotik hasara turunda ilk kez maruz kalan kişi, charisma saving throw atmaya zorlanır geçemezse 2d8 daha nekrotik hasar alır ve o kadar da iyileşirsiniz, fazlalık hpler temporary hp olarak yansır.</p>
-            <p class="indent">Decaying Touch etkisi altındaki kişiler ölürse bonus aksiyondan sizin hizmetinizde Putrid türünden 3. summon undead büyü seviyesinden yapılmış gibi Undead Spirit olarak diriltebilirsiniz. 1 saat sonra dirilmiş Undead Spirit yok olur.</p>
+            <p>The martial weapon you wield is blessed with the power of death. You have advantage on attacks against creatures affected by your Decaying Touch.</p>
+            <p class="indent">Your melee weapon attacks deal an extra 2d8 necrotic damage. The first time each turn a creature takes this necrotic damage, it must make a Charisma saving throw. On a failure, it takes another 2d8 necrotic damage and you regain that many hit points; any hit points beyond your maximum become temporary hit points.</p>
+            <p class="indent">If a creature affected by your Decaying Touch dies, you can use a bonus action to raise it as an Undead Spirit (Putrid) in your service, as if you had cast summon undead at 3rd level. The raised Undead Spirit vanishes after 1 hour.</p>
         </description>
         <sheet>
-            <description> Decaying Touch etkisi altındaki kişilere yapacağınız saldırılar avantajlı olur. 
-            • Arbede silahınızla yapacağınız saldırılar ekstradan 2d8 nekrotik hasar uygular, bu nekrotik hasara turunda ilk kez maruz kalan kişi, charisma saving throw atmaya zorlanır geçemezse 2d8 daha nekrotik hasar alır ve o kadar da iyileşirsiniz, fazlalık hpler temporary hp olarak yansır.
-            • Decaying Touch etkisi altındaki kişiler ölürse bonus aksiyondan sizin hizmetinizde Putrid türünden 3. summon undead büyü seviyesinden yapılmış gibi Undead Spirit olarak diriltebilirsiniz. 1 saat sonra dirilmiş Undead Spirit yok olur.</description>
+            <description>You have advantage on attacks against creatures affected by your Decaying Touch.
+            • Your melee weapon attacks deal an extra 2d8 necrotic damage. The first time each turn a creature takes this necrotic damage, it must make a Charisma saving throw. On a failure, it takes another 2d8 necrotic damage and you regain that many hit points; any hit points beyond your maximum become temporary hit points.
+            • If a creature affected by your Decaying Touch dies, you can use a bonus action to raise it as an Undead Spirit (Putrid) in your service, as if you had cast summon undead at 3rd level. The raised Undead Spirit vanishes after 1 hour.</description>
         </sheet>
     </element>
     <element name="Blight Vector" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ROTTEN_OAK_BLIGHT_VECTOR">
         <description>
             <p><em>Rotten Oak feature</em></p>
-            <p>Disease immunity kazanırsınız.</p>
-            <p class="indent">Her ne zaman meşe formuna dönüşüm geçirirseniz 10 feetinize bir çürüyük gaz bulutu yayılır. Turuna 10 feetinizde başlayan veya alanınıza giren kişiler spell save DC'nize  CON saving throw atmaya zorlanırlar, geçemezlerse hastalık süresince yapacakları STR,DEX,CON bazlı tüm saving throwları, ability checkleri ve attack rolları dezavantajlı olur. Hastalık lesser restoration gibi büyüler tarafından kaldırılana kadar kişiler üzerinden geçmez.</p>
-            <p class="indent">Gaz bulutunu meşe formunuz boyunca istediğiniz zaman bonus aksiyondan açıp, kapatabilirsiniz.</p>
+            <p>You gain immunity to disease.</p>
+            <p class="indent">Whenever you transform into your oak form, a cloud of rotting gas spreads out to 10 feet around you. A creature that starts its turn within 10 feet of you or enters the area must make a Constitution saving throw against your spell save DC. On a failure, it has disadvantage on all Strength-, Dexterity-, and Constitution-based saving throws, ability checks, and attack rolls for as long as the disease lasts. The disease doesn't go away until it is removed by a spell such as lesser restoration.</p>
+            <p class="indent">While in your oak form, you can turn the gas cloud on or off at any time as a bonus action.</p>
         </description>
-        <sheet action="Bonus Aksiyon">
-            <description> Her ne zaman meşe formuna dönüşüm geçirirseniz 10 feetinize bir çürüyük gaz bulutu yayılır. Turuna 10 feetinizde başlayan veya alanınıza giren kişiler spell save DC'nize  CON saving throw atmaya zorlanırlar, geçemezlerse hastalık süresince yapacakları STR,DEX,CON bazlı tüm saving throwları, ability checkleri ve attack rolları dezavantajlı olur. Hastalık lesser restoration gibi büyüler tarafından kaldırılana kadar kişiler üzerinden geçmez. 
-            • Gaz bulutunu meşe formunuz boyunca istediğiniz zaman bonus aksiyondan açıp, kapatabilirsiniz.
-            • Disease immunity kazanırsınız.</description>
+        <sheet action="Bonus Action">
+            <description>Whenever you transform into your oak form, a cloud of rotting gas spreads out to 10 feet around you. A creature that starts its turn within 10 feet of you or enters the area must make a Constitution saving throw against your spell save DC. On a failure, it has disadvantage on all Strength-, Dexterity-, and Constitution-based saving throws, ability checks, and attack rolls for as long as the disease lasts. The disease doesn't go away until it is removed by a spell such as lesser restoration.
+            • While in your oak form, you can turn the gas cloud on or off at any time as a bonus action.
+            • You gain immunity to disease.</description>
         </sheet>
     </element>
 </elements>
-        

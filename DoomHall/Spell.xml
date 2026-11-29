@@ -3,7 +3,7 @@
     <info>
 		<name>Spell</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="Spell.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Spell.xml" />
 		</update>
 	</info>
@@ -198,7 +198,7 @@
         <setters>
             <set name="level">3</set>
 			<set name="school">Evocation</set>
-			<set name="time">2 tur</set>
+			<set name="time">2 turns</set>
 			<set name="range">120 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
@@ -403,7 +403,7 @@
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">false</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">zincir, su elementali özü</set>
+            <set name="materialComponent">a chain and the essence of a water elemental</set>
             <set name="duration">Instantaneous </set>
             <set name="isConcentration">false</set>
         </setters>
@@ -917,12 +917,12 @@
         <setters>
             <set name="level">6</set>
 			<set name="school">Conjuration</set>
-			<set name="time">2 tur</set>
+			<set name="time">2 turns</set>
 			<set name="range">5 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">Holy Water, tas veya aynı işlevi gören tabak</set>
+            <set name="materialComponent">holy water and a bowl, or a plate that serves the same purpose</set>
             <set name="duration">1 hour</set>
             <set name="isConcentration">false</set>
         </setters>
@@ -1082,7 +1082,7 @@
         <setters>
             <set name="level">2</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Action veya Reaction</set>
+			<set name="time">Action or Reaction</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">false</set>

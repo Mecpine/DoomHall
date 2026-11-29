@@ -3,16 +3,16 @@
     <info>
 		<name>Lostpray</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="Lostpray.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Lostpray.xml" />
 		</update>
 	</info>
     <element name="Lostpray" type="Archetype" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_CLERIC_LOSTPRAY" >
         <supports>Divine Domain</supports>
         <description>
-            <p>Bazıları vardır gerçekten tanrının izindedir, öğretileri yayar ve onun için inanıcılar toplar. İyi veya kötü olmalarından bağımsız bir şekilde hepsi farklı yöntemlerle bezer amaca hizmet eder.
-            Aralarında bir de yozlaşıp bu durumu kendine kullananlar nükseder zaman zaman. Kendnice niyetleriyle adamış oldukları dualardan beslenen yozlaşmış rahipler, saf düşüncelerin üzerinde duran.
-            Bir parazit gibi bu inanç hırsızlarının avcısıdır ''Kayıpdua'lar'', tek şartlı vazifeleri hala kimliği bilinmeyen ama kendi müritlerini seçen tanrının isteği üzerine bu yozlaşmışları avlamaktır.</p>
+            <p>Some truly walk in the footsteps of their god, spreading its teachings and gathering believers for it. Good or evil, each of them serves the same purpose in a different way.
+            Every now and then, some among them become corrupt and turn this to their own ends: corrupted priests who feed on the prayers offered to them for their own selfish ends, preying on pure faith.
+            The ''Lostprays'' are the hunters of these faith thieves who live like parasites. Their one and only duty is to hunt down the corrupt at the will of a god whose identity is still unknown, but who chooses its own disciples.</p>
             <div element="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_DOMAIN_SPELLS" />
             <div element="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_DEVOTED_SOUL" />
 			<div element="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_WAY_OF_THE_EXTERMINATOR" />
@@ -37,7 +37,7 @@
 
     <element name="Domain Spells" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_DOMAIN_SPELLS">
         <description>
-            <p>Domain büyülerine lostpray subclass seviyelerine geldiğide erişirsin, nasıl olacağını domain tablondan görebilirsin.</p>
+            <p>You gain access to your domain spells when you reach the listed Lostpray levels, as shown on your domain table.</p>
             <h5>Lostpray Spells</h5>
             <table>
                 <thead>
@@ -67,22 +67,22 @@
 
     <element name="Devoted Soul" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_DEVOTED_SOUL">
         <description>
-            <p>1. seviyede, nu yola olan bağlılığın tanrın tarafından takdirle karşılanır ve gücünü zihin ve bedenen yaptığın eylemlerde daha iyi yapabilmek için kullanmana izin verir.  Bedenini güçlendiren bir divine güç seni sarmalar.</p>
-            <p class="indent">Her long rest arasında 1 kere olucak şekilde; 1 dakika boyunca, turda bir kere saving throw, attack roll veya saving throwu avantajlı bir şekilde yaparsın. Avantaj yerine rakibe attırdığın saving throwu reaksiyonundan dezavantajlı atmasına sebep olabilirsin. Bu güç unconscious duruma düşersen sonlanır. Süre gelen 1 dakikalık sürede her tur profciency bonusun kadar can yenilersin, Charm effect ve int saving throwlarına karşı atacağın saving throwlar  avantajlı olursun.</p>
-            <p class="indent"><b>Pasif:</b>Her ne zaman yoldan çıkmış bir rahip öldürürsen, silahın ruhlarını içlerinden çekip çıkarmana yardımcı olur ve çıkarmış olduğun ruhları bir mürekkep gibi kullanarak kitabına yazabilirsin. Bunun sonucunda ise ruhu  tüketilene dek sana o clericin seçtiğin bir adet channel divintysini kullanma imkanı tanır. Bu kullanım senin channel Divinity hakkından harcamaz. Sana ait olmayan channel divinity(leri) gün içerisinde profciency bonusun kadar kullanabilirsin, bir daha kullanabilmek için long rest almış olman gerekir.  Long restlerde ertesi güne bildiklerin arasından bir tanesini ertesi güne hazırlayabilirsin. İlerleyen seviyelerde daha fazla hazırlayacak duruma gelirsin;</p>
-            <p class="indent"><i>7. Seviyede 2 farklı türde Channel Divinity, 14. Seviyede 3 farklı türde Channel Divinity ve 20. Seviyede aynı anda tüm hazırda olan Channel Divinitylere erişimin olur.</i></p>
+            <p>At 1st level, your devotion to this path is recognized by your god, who lets you use its power to do better in the deeds of your mind and body. A divine power that strengthens your body surrounds you.</p>
+            <p class="indent">Once between long rests, for 1 minute, you can make one saving throw or attack roll with advantage each turn. Instead of gaining advantage, you can use your reaction to make an enemy roll a saving throw you forced on it with disadvantage. This power ends if you fall unconscious. During that 1 minute, you regain hit points equal to your proficiency bonus each turn, and you have advantage on saving throws against charm effects and on Intelligence saving throws.</p>
+            <p class="indent"><b>Passive:</b> Whenever you kill a priest who has strayed from the path, your weapon helps you draw out their soul, and you can use the souls you draw out like ink to write in your book. As a result, until the soul is used up, you can use one Channel Divinity of your choice that belonged to that cleric. This doesn't expend your own Channel Divinity uses. You can use Channel Divinities that don't belong to you a number of times per day equal to your proficiency bonus, and you must finish a long rest before you can use them again. When you finish a long rest, you can prepare one of the ones you know for the next day. At higher levels, you can prepare more:</p>
+            <p class="indent"><i>2 different Channel Divinities at 7th level, 3 different Channel Divinities at 14th level, and at 20th level you have access to all of your stored Channel Divinities at once.</i></p>
         </description>
-        <sheet action="Bonus Aksiyon">
-            <description>Her long rest arasında 1 kere olucak şekilde; 1 dakika boyunca, turda bir kere saving throw, attack roll veya saving throwu avantajlı bir şekilde yaparsın. Avantaj yerine rakibe attırdığın saving throwu reaksiyonundan dezavantajlı atmasına sebep olabilirsin. Bu güç unconscious duruma düşersen sonlanır. Süre gelen 1 dakikalık sürede her tur profciency bonusun kadar can yenilersin, Charm effect ve int saving throwlarına karşı atacağın saving throwlar  avantajlı olursun. Güçlenmenin dışında Her ne zaman yoldan çıkmış bir rahip öldürürsen, silahın ruhlarını içlerinden çekip çıkarmana yardımcı olur ve çıkarmış olduğun ruhları bir mürekkep gibi kullanarak kitabına yazabilirsin. Bunun sonucunda ise ruhu  tüketilene dek sana o clericin seçtiğin bir adet channel divintysini kullanma imkanı tanır. Bu kullanım senin channel Divinity hakkından harcamaz. Sana ait olmayan channel divinity(leri) gün içerisinde profciency bonusun kadar kullanabilirsin, bir daha kullanabilmek için long rest almış olman gerekir.  Long restlerde ertesi güne bildiklerin arasından bir tanesini ertesi güne hazırlayabilirsin. 7. Seviyede 2 farklı türde Channel Divinity, 14. Seviyede 3 farklı türde Channel Divinity ve 20. Seviyede aynı anda tüm hazırda olan Channel Divinitylere erişimin olur. </description>
-        </sheet>  
+        <sheet action="Bonus Action">
+            <description>Once between long rests, for 1 minute, you can make one saving throw or attack roll with advantage each turn. Instead of gaining advantage, you can use your reaction to make an enemy roll a saving throw you forced on it with disadvantage. This power ends if you fall unconscious. During that 1 minute, you regain hit points equal to your proficiency bonus each turn, and you have advantage on saving throws against charm effects and on Intelligence saving throws. Apart from this empowerment, whenever you kill a priest who has strayed from the path, your weapon helps you draw out their soul, and you can use the souls you draw out like ink to write in your book. As a result, until the soul is used up, you can use one Channel Divinity of your choice that belonged to that cleric. This doesn't expend your own Channel Divinity uses. You can use Channel Divinities that don't belong to you a number of times per day equal to your proficiency bonus, and you must finish a long rest before you can use them again. When you finish a long rest, you can prepare one of the ones you know for the next day. 2 different Channel Divinities at 7th level, 3 different Channel Divinities at 14th level, and at 20th level you have access to all of your stored Channel Divinities at once. </description>
+        </sheet>
     </element>
 
     <element name="Way of the Exterminator" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_WAY_OF_THE_EXTERMINATOR">
         <description>
-            <p>1. seviyede, imha ve yok etmek üzerine aldıığn eğitimler sonrasında  heavy armorlara ve martial weaponlara proficiency kazanmışsındır. Hunter's Mark ile hedeflediğin kişiye karşı ilk saldırın avantajlıdır.</p>
+            <p>At 1st level, after your training in annihilation and destruction, you have gained proficiency with heavy armor and martial weapons. Your first attack against a creature you have marked with Hunter's Mark has advantage.</p>
         </description>
         <sheet>
-            <description>Hunter’s Mark ile hedeflediğin kişiye karşı ilk saldırın avantajlıdır.</description>
+            <description>Your first attack against a creature you have marked with Hunter’s Mark has advantage.</description>
         </sheet>
         <rules>
             <grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
@@ -92,67 +92,62 @@
 
     <element name="Channel Divinty: Sphere of Inviolable" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_CD_SPHERE_OF_INVIOLABLE">
         <description>
-            <p>Yozlaşmışlığa karşı savaşabilmen için sana bahşedilen bu kutsal güç sana 1 dakikalığına saf bir alan oluşturmanı sağlar. Bu alan seninde içerisinde olacağın şekilde, hedeflediğin yerde 30 feetlik yarı çapta oluşur. Bu alan dışarıdan kapalı ışıktan bir küre gibi gözükür ve kürenin içinden dışına veya tam tersi geçiş yoktur. Alanın içerisinde düşman olarak gördüğün kişiler belli dezavantajlara uğrarlar, bu dezavantajlar WIS saving throw atamayan kişiler için sırasıyla uygulanır, geçenlerde etki  ilerlemez.</p>
-            <p class="indent">Hareket hızı değerleri yarıya iner.</p>
-            <p class="indent">Tüm skill checkler dezavantajlı atılır.</p>
-            <p class="indent">Tüm saving throwlar dezavantajlı atılır.</p>
-            <p class="indent">Bonus aksiyon ve ekstra attack kullanılamaz.</p>
+            <p>This holy power, granted to you so you can fight against corruption, lets you create a pure field for 1 minute. The field forms in a 30-foot radius at a point you target, with you inside it. From the outside, it looks like a closed sphere of light, and nothing can pass from inside the sphere to the outside or the other way around. Creatures inside the field that you consider enemies suffer the following drawbacks, applied in order to those who fail a Wisdom saving throw; for those who succeed, the effect doesn't progress.</p>
+            <p class="indent">Their speed is halved.</p>
+            <p class="indent">They have disadvantage on all skill checks.</p>
+            <p class="indent">They have disadvantage on all saving throws.</p>
+            <p class="indent">They can't use bonus actions or Extra Attack.</p>
         </description>
         <sheet alt="Sphere of Inviolable" usage="Channel Divinty">
-            <description>Bir dakikalığına ışıktan bir alan oluşturursun, Bu alan seninde içerisinde olacağın şekilde, hedeflediğin yerde 30 feetlik yarı çapta oluşur. Bu alan dışarıdan kapalı ışıktan bir küre gibi gözükür ve kürenin içinden dışına veya tam tersi geçiş yoktur. Alanın içerisinde düşman olarak gördüğün kişiler  kişiler belli dezavantajlara uğrarlar, bu dezavantajlar WIS saving throw atamayan kişiler için sırasıyla uygulanır, geçenlerde etki  ilerlemez;
-            Hareket hızı değerleri yarıya iner.
-            Tüm skill checkler dezavantajlı atılır.
-            Tüm saving throwlar dezavantajlı atılır.</description>
+            <description>You create a field of light for 1 minute. The field forms in a 30-foot radius at a point you target, with you inside it. From the outside, it looks like a closed sphere of light, and nothing can pass from inside the sphere to the outside or the other way around. Creatures inside the field that you consider enemies suffer the following drawbacks, applied in order to those who fail a Wisdom saving throw; for those who succeed, the effect doesn't progress:
+            Their speed is halved.
+            They have disadvantage on all skill checks.
+            They have disadvantage on all saving throws.</description>
         </sheet>
     </element>
 
     <element name="Divine Response" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_DIVINE_RESPONSE">
         <description>
-            <p>6. seviyede, Her ne zaman bir cleric büyü yaparsa, reaksiyondan clericin büyü yapmasını iptal edebilirsin. İptal etmek için (10+büyünün spell seviyesi)  DC'sine karşı wisdom ability check atarsın, Eğer ki başarıyla iptal edersen o kişi yapmak üzere olduğu büyü türünü 2 tur boyunca kullanamaz (Evocation ise Evocation türünden büyülerini).</p>
-            <p class="indent">Bu özellik diğer büyü caster sınıflarına karşı ise daha zordur. Kontralamak için gerken  DC seviyesi 12+Spell Leveli olur. Büyüyü başarılı iptal ettiğinde bile aynı türden büyüleri yapmaya devam edebilirler.</p>
-            <p class="indent">Bu özelliği her long rest aralığında Charisma modifierın kadar kullanabilirsin.</p>
+            <p>At 6th level, whenever a cleric casts a spell, you can use your reaction to cancel it. To cancel it, you make a Wisdom ability check against DC 10 + the spell's level. If you succeed, that creature can't cast spells of the same school for 2 rounds (for example, if it was an evocation spell, its evocation spells).</p>
+            <p class="indent">This feature is harder against other spellcasting classes. The DC to counter them is 12 + the spell's level. Even if you cancel their spell, they can keep casting spells of the same school.</p>
+            <p class="indent">You can use this feature a number of times equal to your Charisma modifier between long rests.</p>
         </description>
-        <sheet action="Reksiyon" usage="{{wisdom:modifier}}/long rest">
-            <description>Büyü yapan kişilerin büyü yapmasını reaksiyondan engellersin, bu eylemi clericlere karşı başarırsan yapmış oldukları türden büyüyü 2 tur boyunca yapamazlar. 
-            İptal etmek için gerekli olan dc; clericlere karşı (10+yapılan spell seviyesi), diğer casterlara karşı (12+yapılan spell seviyesi) olur.</description>
+        <sheet action="Reaction" usage="{{wisdom:modifier}}/long rest">
+            <description>You use your reaction to stop a creature from casting a spell. If you succeed against a cleric, it can't cast spells of that school for 2 rounds.
+            The DC to cancel is 10 + the spell's level against clerics, and 12 + the spell's level against other casters.</description>
         </sheet>
     </element>
 
     <element name="Divine Strike" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_DIVINE_STRIKE">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_CLERIC_DIVINE_STRIKE_OR_POTENT_SPELLCASTING</requirements>
 		<description>
-			<p>8. seviyede, silahlı saldırılarına rakibin zihnine hasar verecek gücü işlersin. Turunda bir kereliğine bir canlıya arbede darbeyle saldırdığında , saldırının hedefe ekstradan 1d8 psişik hasar vurmasını sağlarsın. 14 level geldiğinde, ekstra hasar 2d8 olur.</p>
+			<p>At 8th level, you infuse your weapon attacks with power that harms the enemy's mind. Once on each of your turns when you hit a creature with a melee weapon attack, the attack deals an extra 1d8 psychic damage to the target. When you reach 14th level, the extra damage increases to 2d8.</p>
 		</description>
 		<sheet usage="1/Round">
-			<description>Her ne zaman bir canlıya silahlı saldırı yaparsan, saldırının hedefe ekstradan 1d8 psişik hasar vurmasını sağlarsın.</description>
-			<description level="14">Her ne zaman bir canlıya silahlı saldırı yaparsan, saldırının hedefe ekstradan 2d8 psişik hasar vurmasını sağlarsın.</description>
+			<description>Whenever you hit a creature with a weapon attack, the attack deals an extra 1d8 psychic damage to the target.</description>
+			<description level="14">Whenever you hit a creature with a weapon attack, the attack deals an extra 2d8 psychic damage to the target.</description>
 		</sheet>
 	</element>
 
     <element name="Final Form of Exterminator" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_FINAL_FORM_OF_EXTERMINATOR">
         <description>
-            <p>17. seviyede, Silahın kontrol edebildiğin kristali parçacıklarında dönüşür ve kristallere dönüşmüş silahını 120 feetlik mesafeye kadar ellerinle yönlendirerek <b>melee weapon attack</b> gerçekleştirebilirsin.</p>
-            <p class="indent">Ellerinle kontrol ettiğin bu kristaller seni bir yandan da çevrelerler. Çevrelenmişken AC değerin +3 kazanır.</p>
-            <p class="indent">Çevrelenmiş kristalleri atak aksiyonu almışsan, atak aksiyonunun devamı olarak saldırmak için kullanabilirsin. Saldırmak için çevrelenen kristaller kullanıldığında AC değerin sonraki turunun başına kadar bonus +3 kazanmaz.</p>
+            <p>At 17th level, your weapon transforms into crystal shards you can control, and you can direct your crystallized weapon with your hands up to 120 feet away to make a <b>melee weapon attack</b>.</p>
+            <p class="indent">The crystals you control with your hands also surround you. While surrounded by them, you gain +3 AC.</p>
+            <p class="indent">If you took the Attack action, you can use the surrounding crystals to attack as part of that Attack action. When you use the surrounding crystals to attack, you don't gain the +3 AC bonus until the start of your next turn.</p>
         </description>
         <sheet>
-            <description>Silahın kontrol edebildiğin kristali parçacıklarında dönüşür ve kristallere dönüşmüş silahını 120 feetlik mesafeye kadar ellerinle yönlendirerek melee weapon attack gerçekleştirebilirsin.
-            Ellerinle kontrol ettiğin bu kristaller seni bir yandan da çevrelerler. Çevrelenmişken AC değerin +3 kazanır.
-            Çevrelenmiş kristalleri atak aksiyonu almışsan, atak aksiyonunun devamı olarak saldırmak için kullanabilirsin. Saldırmak için çevrelenen kristaller kullanıldığında AC değerin sonraki turunun başına kadar bonus +3 kazanmaz.</description>
+            <description>Your weapon transforms into crystal shards you can control, and you can direct your crystallized weapon with your hands up to 120 feet away to make a melee weapon attack.
+            The crystals you control with your hands also surround you. While surrounded by them, you gain +3 AC.
+            If you took the Attack action, you can use the surrounding crystals to attack as part of that Attack action. When you use the surrounding crystals to attack, you don't gain the +3 AC bonus until the start of your next turn.</description>
         </sheet>
     </element>
 
     <element name="Reverse Intervetion" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_LOSTPRAY_REVERSE_INTERVETION">
         <description>
-            <p>20.seviyede, Her ne zaman birisi Divine Intervention kullanırsa kendi Divine Intervention hakkını kullanarak o kişinin bunu yapmasına sen de tanrın aracılığı ile buna engel olursun.</p>
+            <p>At 20th level, whenever someone uses Divine Intervention, you can use your own Divine Intervention to stop them, through your own god.</p>
         </description>
-        <sheet action="Reaksiyon">
-            <description>Her ne zaman birisi Divine Intervention kullanırsa kendi Divine Intervention hakkını kullanarak o kişinin bunu yapmasına sen de tanrın aracılığı ile buna engel olursun.</description>
+        <sheet action="Reaction">
+            <description>Whenever someone uses Divine Intervention, you can use your own Divine Intervention to stop them, through your own god.</description>
         </sheet>
     </element>
 </elements>
-
-
-
-
-            

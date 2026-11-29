@@ -3,14 +3,14 @@
     <info>
 		<name>Heart of Forge</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="Heart_of_Forge.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Heart_of_Forge.xml" />
 		</update>
 	</info>
     <element name="Heart of Forge" type="Archetype" source="DOOM HALL" id="ID_DH_ARCHETYPE_ARTIFICER_HEART_OF_FORGE">
         <supports>Artificer Specialist</supports>
         <description>
-            <p>Ocağın kalbi olan ateş gücünün temelini oluşturmuştur. Onun büyüsü içine işlemiş ve bu işlenmiş gücü ise ezici silahlarınla şekillenmişsindir.</p>
+            <p>The fire at the heart of the forge is the foundation of your power. Its magic has worked its way into you, and you have shaped that forged power with your crushing weapons.</p>
             <div element="ID_DH_ARCHETYPE_FEATURE_FORGER_PROFICIENCY" />
             <div element="ID_DH_ARCHETYPE_FEATURE_HEART_OF_FORGE_SPELLS" />
             <div element="ID_DH_ARCHETYPE_FEATURE_STEAM_WEAPONS" />
@@ -30,27 +30,27 @@
 			<grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_MASTER_OF_FORGE" level="15" />
         </rules>
     </element>
-    
+
     <element name="Forger Proficiency" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_FORGER_PROFICIENCY">
         <description>
-            <p><em>3. Seviye Heart of Forge Özelliği</em></p>
-            <p>Smith tool ve firearm proficiency kazanırsın. Eğer Smith tool profun varsa yerine başka bir tool proficiency alabilirsin.</p>
-            <p class="indent">Heavy Armor ve martial silahlarına proficiency kazanırsın.</p>
-            <p class="indent">Seviye başına can değerin 1  artar</p>
+            <p><em>3rd-level Heart of Forge feature</em></p>
+            <p>You gain proficiency with smith's tools and firearms. If you are already proficient with smith's tools, you can gain proficiency with another tool instead.</p>
+            <p class="indent">You gain proficiency with heavy armor and martial weapons.</p>
+            <p class="indent">Your hit point maximum increases by 1 per level.</p>
         </description>
         <sheet display="false" />
         <rules>
             <grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
-            <grant type="Profciency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+            <grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
             <stat name="hp" value="level:artificer" />
             <select type="Proficiency" name="Tool Proficiency, Forger Proficiency" supports="Artisan tools" default="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
         </rules>
     </element>
     <element name="Heart of Forge Spells" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_HEART_OF_FORGE_SPELLS">
         <description>
-            <p><em>3. Seviye Heart of Forge Özelliği</em></p>
-            <p>Bu subclassta belirli seviyelere geldiğinde, Heart of Forge büyü listesinde göreceğin büyülere erişirsin. Bunlar senin için artificer büyüsü olarak sayılır ancak hazırladığın artificer büyüleri ile sayılmaz.</p>
-            <h5 class="caption">Heart of Forge Büyüleri</h5>
+            <p><em>3rd-level Heart of Forge feature</em></p>
+            <p>When you reach certain levels in this subclass, you gain access to the spells on the Heart of Forge spell list. They count as artificer spells for you, but they don't count against the number of artificer spells you prepare.</p>
+            <h5 class="caption">Heart of Forge Spells</h5>
             <table>
                 <thead>
                     <tr><td>Artificer Level</td><td>Spells</td></tr>
@@ -79,32 +79,32 @@
 
     <element name="Steam Weapons" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_STEAM_WEAPONS">
         <description>
-            <p>3. seviyeden itibaren buhar basıncı, sıcaklık, enerji dalgaları ve büyü becerilerin sana yeni silahını oluşturmanda yardımcı oldu. Profciencysine sahip olduğun  silahlarından kuşandığın birisini aksiyonundan elinde smith toolun varken Steam Weapon haline getirirsin.</p> 
-            <p class="indent">Silahını arcane spellcasting focus olarak kullanabilirsin.</p>
-            <p class="indent">Silah sana bağlanmıştır ve disarmlanamaz, Silahın magical sayılır.</p>
-            <p class="indent">Bu silah üzerindeki etki; sen yeni bir silaha uygulayana, kapatana veya ölene kadar sürer.</p>
-            <p class="indent">Uzuvlarından kolun yoksa kolunla birleşik bir şekilde yapılabilir. Eğer ki yaptığın silah maul ise hala iki elle kullanmak gerekir.</p>
+            <p>Starting at 3rd level, steam pressure, heat, energy waves, and your magical skills help you create a new weapon. As an action, while holding your smith's tools, you turn a weapon you are wielding and are proficient with into a Steam Weapon.</p>
+            <p class="indent">You can use the weapon as an arcane spellcasting focus.</p>
+            <p class="indent">The weapon is bound to you and can't be disarmed. It counts as magical.</p>
+            <p class="indent">The effect on this weapon lasts until you apply it to a new weapon, end it, or die.</p>
+            <p class="indent">If you are missing an arm, the weapon can be built fused to that arm. If the weapon you make is a maul, it still needs to be used with two hands.</p>
         </description>
-        <sheet action="Aksiyon">
-            <description>Profciencysine sahip olduğun silahlarından kuşandığın birisini aksiyonundan elinde smith toolun varken Steam Weapon haline getirirsin;
-            • Silahını arcane spellcasting focus olarak kullanabilirsin.
-            • Silah sana bağlanmıştır ve disarmlanamaz, silahın magical sayılır.
-            • Bu silah üzerindeki etki; sen yeni bir silaha uygulayana, kapatana veya ölene kadar sürer.
-            • Uzuvlarından kolun yoksa kolunla birleşik bir şekilde yapılabilir. Eğer ki yaptığın silah maul ise hala iki elle kullanmak gerekir.</description>
+        <sheet action="Action">
+            <description>As an action, while holding your smith's tools, you turn a weapon you are wielding and are proficient with into a Steam Weapon:
+            • You can use the weapon as an arcane spellcasting focus.
+            • The weapon is bound to you and can't be disarmed. It counts as magical.
+            • The effect on this weapon lasts until you apply it to a new weapon, end it, or die.
+            • If you are missing an arm, the weapon can be built fused to that arm. If the weapon you make is a maul, it still needs to be used with two hands.</description>
         </sheet>
     </element>
 
     <element name="Vapor Tech" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_VAPOR_TECH">
         <description>
-            <p>3. seviyeden itibaren silahını kostümüze edebilirsin. Kostümüze ederken short veya long restte değiştirebildiğin 3 seçeneğin olur; Tremor, Shaker, Steam.</p>
-            <p class="indent">Silahınla saldırırken STR veya DEX yerine INT kullanabilirsin.</p>
-            <p class="indent"><strong><em>Tremor:</em></strong> Silahın sismik enerji ile yüklüdür, her bir darben rakibe tek elli ise 1d6 çift elli ise 1d8 thunder damage uygular ve STR save geçemezse 5 feet geriye doğru prone düşer.  Silahın artificer seviyenin iki katı kadar thunder hasarı emer. Thunder damage resistanceın vardır. Eğer ki emilen hasar limitini aşmışsa, silahın aşırı-doz durumuna geçer ve bu durumda daha fazla hasar ememez. Aşırı-doz durumunayken saldırıların ekstradan 1d8 thunder damage sahip olur ve sonraki turunun sonunda  aşırı-doz durumu sonlanır.</p>
-            <p class="indent"><strong><em>Shaker:</em></strong> Silahın güç modundadır ve basıncı artmıştır. Bu mod aktif olduğu sürece her bir darben tek elli silahtan geliyorsa  ekstradan  1d6, çift elliden geliyorsa 1d8 bludgeoning hasara sahiptir. Her bir darbe sonrası rakibe CON save attırırsın geçemezlerse 5 feet geriye itilirler ve sonraki turlarının sonuna kadar reaksiyon gösteremezler. Silahın seviyenin iki katı kadar bludgeoning hasarı emer. Bludgeoning hasar türüne resistance kazanırsın. Eğer ki emilen hasar limiti aşmışsa, silahın aşırı doz durumuna geçer ve daha fazla hasar ememez. Aşırı-doz durumunayken saldırıların ekstradan 1d8 bludgeoning hasara sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</p>
-            <p class="indent"><strong><em>Steam:</em></strong> Silahın içerisindeki buhar basıncı dışarı yansır ve silahın ısınıp buhar salar. Her bir darben tek elli silahtan geliyorsa ekstradan 1d6, çift elliden geliyorsa 1d8 ateş hasarına sahiptir. Her bir darbe sonrası rakip yanık durumuna karşı CON save atar, geçemezse her tur 1d4 ateş hasarı alır, başarmış olduğu her bir saving throw ateş yükünü bir azaltır. Yanık durumu 5'e kadar birikebilir ve her bir birikmede turda verilen hasar bir üst seviyeye çıkar.(1d4, 1d6, 1d8, 1d10, 1d12) 5. yanık yükünde rakibin fire hasara karşı zaafı oluşur, ateş hasarına bağışıklığı olan kişiler yanık etkisinden etkilenmezler. Silah ateş hasarını seviyen kadar emer. Fire resistance kazanırsın. Eğer ki emilen hasar limiti aşmışsa, silahın aşırı-doz  durumuna geçer ve daha fazla  hasar ememez. Aşırı-doz durumunayken saldırıların ekstradan 1d8 ateş hasarına sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</p>
+            <p>Starting at 3rd level, you can customize your weapon. When you customize it, you have 3 options you can switch between on a short or long rest: Tremor, Shaker, and Steam.</p>
+            <p class="indent">When you attack with your weapon, you can use Intelligence instead of Strength or Dexterity.</p>
+            <p class="indent"><strong><em>Tremor:</em></strong> Your weapon is charged with seismic energy. Each of your hits deals 1d6 thunder damage with a one-handed weapon or 1d8 with a two-handed weapon, and if the target fails a Strength save, it is knocked 5 feet back and falls prone. Your weapon absorbs thunder damage up to twice your artificer level. You have resistance to thunder damage. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 thunder damage, and the overdose ends at the end of your next turn.</p>
+            <p class="indent"><strong><em>Shaker:</em></strong> Your weapon is in power mode and its pressure has increased. While this mode is active, each of your hits deals an extra 1d6 bludgeoning damage with a one-handed weapon or 1d8 with a two-handed weapon. After each hit, you force the target to make a Constitution save; on a failure, it is pushed 5 feet back and can't take reactions until the end of its next turn. Your weapon absorbs bludgeoning damage up to twice your level. You gain resistance to bludgeoning damage. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 bludgeoning damage, and the overdose ends at the end of your next turn.</p>
+            <p class="indent"><strong><em>Steam:</em></strong> The steam pressure inside your weapon vents outward, and your weapon heats up and releases steam. Each of your hits deals an extra 1d6 fire damage with a one-handed weapon or 1d8 with a two-handed weapon. After each hit, the target makes a Constitution save against burning; on a failure, it takes 1d4 fire damage each turn, and each saving throw it succeeds on reduces its burn stacks by one. Burning can stack up to 5, and each stack raises the damage per turn by one step (1d4, 1d6, 1d8, 1d10, 1d12). At 5 burn stacks, the target gains vulnerability to fire damage. Creatures immune to fire damage are unaffected by burning. Your weapon absorbs fire damage up to your level. You gain fire resistance. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 fire damage, and the overdose ends at the end of your next turn.</p>
         </description>
         <sheet>
-            <description>Vapor ekipmanlarını kişiselleştirebilirsin. Her bir modelin kendine has özelliği vardır. Vapor silahınla saldırırken, hasar ve tutturma zarlarına bonus olark DEX yerine INT modifierını kullanabilirsin. 
-            Short veya long restte, elinde smith toolun varken ekipmanlarının modelini değiştirebilirsin.</description>
+            <description>You can customize your vapor equipment. Each model has its own features. When you attack with your vapor weapon, you can use your Intelligence modifier instead of Dexterity for your attack and damage rolls.
+            On a short or long rest, while holding your smith's tools, you can change the model of your equipment.</description>
         </sheet>
         <rules>
             <select type="Archetype Feature" name="Vapor Tech, Heart of Forge" supports="Vapor Tech" optional="True" />
@@ -119,16 +119,16 @@
         <compendium display="false" />
         <supports>Vapor Tech</supports>
         <description>
-            <p>Silahın güç modundadır ve basıncı artmıştır. Alttaki özelliklere sahiptir:</p>
-            <p class="indent">Her bir darben tek elli silahtan geliyorsa  ekstradan  1d6, çift elliden geliyorsa 1d8 bludgeoning hasara sahiptir. Her bir darbe sonrası rakibe  Constitution save attırırsın geçemezlerse 5 feet geriye itilirler ve sonraki turlarının sonuna kadar reaksiyon gösteremezler.</p>
-            <p class="indent">Silahın seviyenin iki katı kadar bludgeoning hasarı emer. Bludgeoning hasar türüne resistance kazanırsın.</p>
-            <p class="indent">Emilen hasar limiti aşmışsa, silahın aşırı doz durumuna geçer ve daha fazla hasar ememez. Aşırı-doz durumunayken saldırıların ekstradan 1d8 bludgeoning hasara sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</p>
+            <p>Your weapon is in power mode and its pressure has increased. It has the following features:</p>
+            <p class="indent">Each of your hits deals an extra 1d6 bludgeoning damage with a one-handed weapon or 1d8 with a two-handed weapon. After each hit, you force the target to make a Constitution save; on a failure, it is pushed 5 feet back and can't take reactions until the end of its next turn.</p>
+            <p class="indent">Your weapon absorbs bludgeoning damage up to twice your level. You gain resistance to bludgeoning damage.</p>
+            <p class="indent">If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 bludgeoning damage, and the overdose ends at the end of your next turn.</p>
         </description>
         <sheet usage="Vapor Tech">
-            <description>Ekipmanlarını gazın basıncı ile dizayn etmişsindir;
-            • Her bir darben tek elli silahtan geliyorsa  ekstradan  1d6, çift elliden geliyorsa 1d8 bludgeoning hasara sahiptir. Her bir darbe sonrası rakibe DC{{vapor tech:dc}} Constitution save attırırsın geçemezlerse 5 feet geriye itilirler ve sonraki turlarının sonuna kadar reaksiyon gösteremezler.
-            • Silahın {{damage absorb:value}} bludgeoning hasarı emer. Bludgeoning hasar türüne resistance kazanırsın.
-            • Emilen hasar limiti aşmışsa, silahın aşırı doz durumuna geçer ve daha fazla hasar ememez. Aşırı-doz durumunayken saldırıların ekstradan 1d8 bludgeoning hasara sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</description>
+            <description>You have designed your equipment around gas pressure:
+            • Each of your hits deals an extra 1d6 bludgeoning damage with a one-handed weapon or 1d8 with a two-handed weapon. After each hit, you force the target to make a DC {{vapor tech:dc}} Constitution save; on a failure, it is pushed 5 feet back and can't take reactions until the end of its next turn.
+            • Your weapon absorbs {{damage absorb:value}} bludgeoning damage. You gain resistance to bludgeoning damage.
+            • If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 bludgeoning damage, and the overdose ends at the end of your next turn.</description>
         </sheet>
         <rules>
             <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING" />
@@ -138,16 +138,16 @@
         <compendium display="false" />
         <supports>Vapor Tech</supports>
         <description>
-            <p>Silahın içerisindeki buhar basıncı dışarı yansır ve silahın ısınıp buhar salar:</p>
-            <p class="indent">Her bir darben tek elli silahtan geliyorsa ekstradan 1d6, çift elliden geliyorsa 1d8 ateş hasarına sahiptir.</p>
-            <p class="indent">Her bir darbe sonrası rakip yanık durumuna karşı CON save atar, geçemezse 2 tur boyunca 1d4 ateş hasarı alır, başarmış olduğu her bir saving throw ateş yükünü bir azaltır. Yanık durumu 5'e kadar birikebilir ve her bir birikmede turda verilen hasar bir üst seviyeye çıkar.(1d4,1d6,1d8,1d10,1d12) 5. yanık yükünde rakibin fire hasara karşı zaafı oluşur, ateş hasarına bağışıklığı olan kişiler yanık etkisinden etkilenmezler.</p>
-            <p class="indent">Silahın seviyenin iki katı kadar ateş hasarı emer. Eğer ki emilen hasar limiti aşmışsa, silahın aşırı-doz  durumuna geçer ve daha fazla  hasar ememez. Aşırı-doz  durumunayken saldırıların ekstradan 1d8 ateş hasarına sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</p>
+            <p>The steam pressure inside your weapon vents outward, and your weapon heats up and releases steam:</p>
+            <p class="indent">Each of your hits deals an extra 1d6 fire damage with a one-handed weapon or 1d8 with a two-handed weapon.</p>
+            <p class="indent">After each hit, the target makes a Constitution save against burning; on a failure, it takes 1d4 fire damage for 2 rounds, and each saving throw it succeeds on reduces its burn stacks by one. Burning can stack up to 5, and each stack raises the damage per turn by one step (1d4, 1d6, 1d8, 1d10, 1d12). At 5 burn stacks, the target gains vulnerability to fire damage. Creatures immune to fire damage are unaffected by burning.</p>
+            <p class="indent">Your weapon absorbs fire damage up to twice your level. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 fire damage, and the overdose ends at the end of your next turn.</p>
         </description>
         <sheet usage="Vapor Tech">
-            <description>Ekipmanlarını elektriğin akımıyla dizayn etmişsindir;
-            • Her bir darben tek elli silahtan geliyorsa ekstradan 1d6, çift elliden geliyorsa 1d8 ateş hasarına sahiptir.
-            • Her bir darbe sonrası rakip yanık durumuna karşı DC{{vapor tech:dc}} CON save atar, geçemezse 2 tur boyunca 1d4 ateş hasarı alır, başarmış olduğu her bir saving throw ateş yükünü bir azaltır. Yanık durumu 5'e kadar birikebilir ve her bir birikmede turda verilen hasar bir üst seviyeye çıkar.(1d4,1d6,1d8,1d10,1d12) 5. yanık yükünde rakibin fire hasara karşı zaafı oluşur, ateş hasarına bağışıklığı olan kişiler yanık etkisinden etkilenmezler.
-            • Silahın {{damage absorb:value}} ateş hasarı emer. Eğer ki emilen hasar limiti aşmışsa, silahın aşırı-doz  durumuna geçer ve daha fazla  hasar ememez. Aşırı-doz  durumunayken saldırıların ekstradan 1d8 ateş hasarına sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</description>
+            <description>You have designed your equipment around electric current:
+            • Each of your hits deals an extra 1d6 fire damage with a one-handed weapon or 1d8 with a two-handed weapon.
+            • After each hit, the target makes a DC {{vapor tech:dc}} Constitution save against burning; on a failure, it takes 1d4 fire damage for 2 rounds, and each saving throw it succeeds on reduces its burn stacks by one. Burning can stack up to 5, and each stack raises the damage per turn by one step (1d4, 1d6, 1d8, 1d10, 1d12). At 5 burn stacks, the target gains vulnerability to fire damage. Creatures immune to fire damage are unaffected by burning.
+            • Your weapon absorbs {{damage absorb:value}} fire damage. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 fire damage, and the overdose ends at the end of your next turn.</description>
         </sheet>
         <rules>
             <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
@@ -157,16 +157,16 @@
         <compendium display="false" />
         <supports>Vapor Tech</supports>
         <description>
-            <p>Silahın sismik enerji ile yüklüdür:</p>
-            <p class="indent">Her bir darben rakibe tek elliden geliyor 1d6, çift elliden geliyorsa 1d8 thunder damage uygular.</p>
-            <p class="indent">Her bir darbe sonrası hedefini Strength saving throw atmaya zorlarsın, geçemezse 5 feet geriye doğru prone düşer, eğer heavy armor veya kalkan giyiyorlarsa AC değerleri en fazla 2'ye kadar olucak kadar düşer.</p>
-            <p class="indent">Silahın seviyenin iki katı kadar thunder hasarı emer. Eğer ki emilen hasar limiti aşmışsa, silahın aşırı-doz  durumuna geçer ve daha fazla  hasar ememez. Aşırı-doz  durumunayken saldırıların ekstradan 1d8 ateş hasarına sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</p>
+            <p>Your weapon is charged with seismic energy:</p>
+            <p class="indent">Each of your hits deals 1d6 thunder damage with a one-handed weapon or 1d8 with a two-handed weapon.</p>
+            <p class="indent">After each hit, you force the target to make a Strength saving throw. On a failure, it is knocked 5 feet back and falls prone, and if it is wearing heavy armor or a shield, its AC is reduced by up to 2.</p>
+            <p class="indent">Your weapon absorbs thunder damage up to twice your level. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 fire damage, and the overdose ends at the end of your next turn.</p>
         </description>
         <sheet usage="Vapor Tech">
-            <description>Ekipmanlarını buharın gücü ile dizayn etmişsindir.
-            • Her bir darben rakibe tek elliden geliyor 1d6, çift elliden geliyorsa 1d8 thunder damage uygular.
-            • Her bir darbe sonrası hedefini  DC{{vapor tech:dc}} Strength saving throw atmaya zorlarsın, geçemezse 5 feet geriye doğru prone düşer, eğer heavy armor veya kalkan giyiyorlarsa AC değerleri en fazla 2'ye kadar olucak kadar düşer.
-            • Silahın {{damage absorb:value}} thunder hasarı emer. Eğer ki emilen hasar limiti aşmışsa, silahın aşırı-doz  durumuna geçer ve daha fazla  hasar ememez. Aşırı-doz  durumunayken saldırıların ekstradan 1d8 ateş hasarına sahip olur ve sonraki turunun sonunda aşırı-doz durumu sonlanır.</description>
+            <description>You have designed your equipment around the power of steam.
+            • Each of your hits deals 1d6 thunder damage with a one-handed weapon or 1d8 with a two-handed weapon.
+            • After each hit, you force the target to make a DC {{vapor tech:dc}} Strength saving throw. On a failure, it is knocked 5 feet back and falls prone, and if it is wearing heavy armor or a shield, its AC is reduced by up to 2.
+            • Your weapon absorbs {{damage absorb:value}} thunder damage. If the absorbed damage exceeds the limit, your weapon goes into overdose and can't absorb any more damage. While in overdose, your attacks deal an extra 1d8 fire damage, and the overdose ends at the end of your next turn.</description>
         </sheet>
         <rules>
             <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING" />
@@ -174,11 +174,11 @@
     </element>
     <element name="Extra Attack" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_EXTRA_ATTACK">
 		<description>
-			<p><em>5. Seviye Artificer Özelliği</em></p>
-			<p>Turunda attack aksiyonu almışsan bir yerine iki kere saldırabilirsin.</p>
+			<p><em>5th-level Artificer feature</em></p>
+			<p>You can attack twice, instead of once, whenever you take the Attack action on your turn.</p>
 		</description>
 		<sheet>
-			<description>Turunda attack aksiyonu almışsan bir yerine iki kere saldırabilirsin.</description>
+			<description>You can attack twice, instead of once, whenever you take the Attack action on your turn.</description>
 		</sheet>
 		<rules>
 			<stat name="extra attack:count" value="2" level="5" bonus="extra attack" />
@@ -186,29 +186,29 @@
 	</element>
     <element name="Vapor Modification" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_VAPOR_MODIFICATION">
         <description>
-			<p>Artık kalkanına da Vapor Weapon etkilerden birisini işleyebilirsin. Bonus aksiyonun ile kalkanınla saldırabilirsin, shield hasar 1d4 + STR modifi kadardır, Vapor haline gelmiş shieldlar STR yerine INT modifi ile hasar verebilir. Silahların ve kalkanların infuse item özelliği kuralları için ayrı ekipmanlar olarak sayılır. "Her biri, Steam Silahları özelliği ile silah modelinizi değiştirdiğinizde infüzyonlarınızı taşıyabilen öğelerden birine sahip olabilir. Ayrıca, aynı anda infüze edebileceğiniz maksimum öğe sayısı 2 artar, ancak bu ekstra öğeler Steam Silahınızın bir parçası olmalıdır. Çift elii arbede silahın ile bonus aksiyondan saldırabilirsin. Çift elii arbede silahın silahına 2 infusion koyabilirsin.</p>
+			<p>You can now also infuse your shield with one of the Vapor Weapon effects. You can attack with your shield as a bonus action; the shield deals 1d4 + your Strength modifier damage, and a shield that has become Vapor can deal damage using your Intelligence modifier instead of Strength. Your weapons and shields count as separate items for the rules of the Infuse Item feature. Each of them can be one of the items that carry your infusions when you change your weapon model with the Steam Weapons feature. In addition, the maximum number of items you can infuse at once increases by 2, but these extra items must be part of your Steam Weapon. You can attack with your two-handed melee weapon as a bonus action. You can put 2 infusions on your two-handed melee weapon.</p>
 		</description>
 		<sheet>
-			<description> Artık kalkanına da Vapor Weapon etkilerden birisini işleyebilirsin. Bonus aksiyonun ile kalkanınla saldırabilirsin, shield hasar 1d4 + STR modifi kadardır, Vapor haline gelmiş shieldlar STR yerine INT modifi ile hasar verebilir.
-            • Her biri, Steam Silahları özelliği ile silah modelinizi değiştirdiğinizde infüzyonlarınızı taşıyabilen öğelerden birine sahip olabilir. Ayrıca, aynı anda infüze edebileceğiniz maksimum öğe sayısı 2 artar, ancak bu ekstra öğeler Steam Silahınızın bir parçası olmalıdır.
-            • Çift Elli arbede silahın ile bonus aksiyondan saldırabilir ve çift elli arbede silahın silahına 2 infusion ekleyebilirsin.</description>
+			<description>You can now also infuse your shield with one of the Vapor Weapon effects. You can attack with your shield as a bonus action; the shield deals 1d4 + your Strength modifier damage, and a shield that has become Vapor can deal damage using your Intelligence modifier instead of Strength.
+            • Each of them can be one of the items that carry your infusions when you change your weapon model with the Steam Weapons feature. In addition, the maximum number of items you can infuse at once increases by 2, but these extra items must be part of your Steam Weapon.
+            • You can attack with your two-handed melee weapon as a bonus action, and you can add 2 infusions to your two-handed melee weapon.</description>
 		</sheet>
-		<rules>		
+		<rules>
 			<stat name="item infusions:max" value="2" />
 		</rules>
 	</element>
     <element name="Master of Forge" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_MASTER_OF_FORGE">
         <description>
-            <p>15. Seviyeden itibaren Arcane Weaponın modeline bağlı olarak ekstra özellik kazanır;</p>
-            <p class="indent"><strong><em>Temor:</em></strong>Kalkan: AC değerine +2 kazandırır.
-            Silah: Eğer menzilinde prone birisi varsa reaksiyondan saldırmana izin verir. AC değeri azalmış kişilere yapacağın saldırılar azalmış AC değeri başına fazladan 1d6 hasar verir. Bu hasar çift elli silah için 1d8 olur.</p>
-            <p class="indent"><strong><em>Shaker:</em></strong>Kalkan: Reaksiyondan rakibin eğer sana saldırmışsa kalkanını önüne çekerek saldırısına dezavantaj verebilirsin. 
-            Silah: Silahlı saldırıların rakibi DC{{vapor tech:dc}} CON save atmaya zorlar, geçemezse turunun sonuna kadar incapacitated sayılır.</p> 
-            <p class="indent"><strong><em>Steam:</em></strong> Kalkan: 15 feetindeki herkes ranged attacklara karşı half cover sayılır. Kalkanın büyüsel infusionı 15 feetindeki takım arkadaşlarını burnt effecte karşı korur. 
-            Silah: Turuna 15 feetinde başlayanlar burnt efektine maruz kalmamak için DC{{vapor tech:dc}} CON save atar.</p>
+            <p>Starting at 15th level, your Arcane Weapon gains an extra feature based on its model:</p>
+            <p class="indent"><strong><em>Temor:</em></strong> Shield: Grants +2 AC.
+            Weapon: Lets you attack as a reaction if a prone creature is within your reach. Your attacks against creatures whose AC has been reduced deal an extra 1d6 damage per point of AC reduced. This damage is 1d8 with a two-handed weapon.</p>
+            <p class="indent"><strong><em>Shaker:</em></strong> Shield: When an enemy attacks you, you can use your reaction to raise your shield and give its attack disadvantage.
+            Weapon: Your weapon attacks force the target to make a DC {{vapor tech:dc}} Constitution save; on a failure, it is incapacitated until the end of its turn.</p>
+            <p class="indent"><strong><em>Steam:</em></strong> Shield: Everyone within 15 feet of you counts as having half cover against ranged attacks. Your shield's magical infusion protects allies within 15 feet of you from the burning effect.
+            Weapon: Creatures that start their turn within 15 feet of you make a DC {{vapor tech:dc}} Constitution save to avoid the burning effect.</p>
         </description>
         <sheet display="false">
-            <description>15. Seviyeden itibaren Arcane Weaponın modeline bağlı olarak ekstra özellik kazanır;</description>
+            <description>Starting at 15th level, your Arcane Weapon gains an extra feature based on its model:</description>
         </sheet>
         <rules>
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_MASTER_OF_FORGE_TREMOR" requirements="ID_DH_ARCHETYPE_FEATURE_VAPOR_TECH_TREMOR" />
@@ -217,36 +217,36 @@
 		</rules>
     </element>
     <element name="Heart of Forge (Tremor)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_MASTER_OF_FORGE_TREMOR">
-        <description>Tremor güçlendirmesi aktifken:
-            • <strong>Silah:</strong>Eğer menzilinde prone birisi varsa reaksiyondan saldırmana izin verir. AC değeri azalmış kişilere yapacağın saldırılar azalmış AC değeri başına fazladan 1d6 hasar verir. Bu hasar çift elli silah için 1d8 olur. 
-            • <strong>Kalkan:</strong> AC değerine +2 kazandırır.</description>
+        <description>While the Tremor upgrade is active:
+            • <strong>Weapon:</strong> Lets you attack as a reaction if a prone creature is within your reach. Your attacks against creatures whose AC has been reduced deal an extra 1d6 damage per point of AC reduced. This damage is 1d8 with a two-handed weapon.
+            • <strong>Shield:</strong> Grants +2 AC.</description>
         <sheet>
-            <description> 
-            • <strong>Silah:</strong> Eğer menzilinde prone birisi varsa reaksiyondan saldırmana izin verir. AC değeri azalmış kişilere yapacağın saldırılar azalmış AC değeri başına fazladan 1d6 hasar verir. Bu hasar çift elli silah için 1d8 olur. 
-            • <strong>Kalkan:</strong> AC değerine +2 kazandırır.</description>
+            <description>
+            • <strong>Weapon:</strong> Lets you attack as a reaction if a prone creature is within your reach. Your attacks against creatures whose AC has been reduced deal an extra 1d6 damage per point of AC reduced. This damage is 1d8 with a two-handed weapon.
+            • <strong>Shield:</strong> Grants +2 AC.</description>
         </sheet>
         <rules>
             <stat name="ac:misc" value="2" equipped="[shield:shield]" />
         </rules>
     </element>
     <element name="Heart of Forge (Shaker)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_MASTER_OF_FORGE_SHAKER">
-        <description>Shaker güçlendirmesi aktifken:
-            • <strong>Silah:</strong> Silahlı saldırıların rakibi CON save atmaya zorlar, geçemezse turunun sonuna kadar incapacitated sayılır. 
-            • <strong>Kalkan:</strong> Reaksiyondan rakibin eğer sana saldırmışsa kalkanını önüne çekerek saldırısına dezavantaj verebilirsin.</description>
+        <description>While the Shaker upgrade is active:
+            • <strong>Weapon:</strong> Your weapon attacks force the target to make a Constitution save; on a failure, it is incapacitated until the end of its turn.
+            • <strong>Shield:</strong> When an enemy attacks you, you can use your reaction to raise your shield and give its attack disadvantage.</description>
         <sheet>
-            <description> 
-            • <strong>Silah:</strong> Silahlı saldırıların rakibi DC{{vapor tech:dc}} CON save atmaya zorlar, geçemezse turunun sonuna kadar incapacitated sayılır. 
-            • <strong>Kalkan:</strong> Reaksiyondan rakibin eğer sana saldırmışsa kalkanını önüne çekerek saldırısına dezavantaj verebilirsin. </description>
+            <description>
+            • <strong>Weapon:</strong> Your weapon attacks force the target to make a DC {{vapor tech:dc}} Constitution save; on a failure, it is incapacitated until the end of its turn.
+            • <strong>Shield:</strong> When an enemy attacks you, you can use your reaction to raise your shield and give its attack disadvantage. </description>
         </sheet>
     </element>
     <element name="Heart of Forge (Steam)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_MASTER_OF_FORGE_STEAM">
-        <description>Shaker güçlendirmesi aktifken:
-            • <strong>Silah:</strong> Turuna 15 feetinde başlayanlar burnt efektine maruz kalmamak için CON save atar. 
-            • <strong>Kalkan:</strong> 15 feetindeki herkes ranged attacklara karşı half cover sayılır. Kalkanın büyüsel infusionı 15 feetindeki takım arkadaşlarını burnt effecte karşı korur.</description>
+        <description>While the Shaker upgrade is active:
+            • <strong>Weapon:</strong> Creatures that start their turn within 15 feet of you make a Constitution save to avoid the burning effect.
+            • <strong>Shield:</strong> Everyone within 15 feet of you counts as having half cover against ranged attacks. Your shield's magical infusion protects allies within 15 feet of you from the burning effect.</description>
         <sheet>
-            <description> 
-            • <strong>Silah:</strong> Turuna 15 feetinde başlayanlar burnt efektine maruz kalmamak için DC{{vapor tech:dc}} CON save atar. 
-            • <strong>Kalkan:</strong> 15 feetindeki herkes ranged attacklara karşı half cover sayılır. Kalkanın büyüsel infusionı 15 feetindeki takım arkadaşlarını burnt effecte karşı korur.</description>
+            <description>
+            • <strong>Weapon:</strong> Creatures that start their turn within 15 feet of you make a DC {{vapor tech:dc}} Constitution save to avoid the burning effect.
+            • <strong>Shield:</strong> Everyone within 15 feet of you counts as having half cover against ranged attacks. Your shield's magical infusion protects allies within 15 feet of you from the burning effect.</description>
         </sheet>
     </element>
 </elements>

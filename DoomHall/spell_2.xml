@@ -3,465 +3,464 @@
     <info>
 		<name>spell_2</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="spell_2.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/spell_2.xml" />
 		</update>
 	</info>
     <element name="Devouring Infliction" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_DEVOURING_INFLICTION">
         <supports>Cleric</supports>
         <description>
-            <p>Karanlık bir enerji dalgasını menzilinizde bulunan bir hedefe doğru yönelterek ranged spell attack gerçekleştirirsiniz. Başarılı darbe sonucunda kişi  3d8 nekrotik hasar alır ve constitution  throw atmaya zorlanır, geçmezse bedeninde yaralar oluşmaya başlayan kişi bu hastalıktan kurtulana dek tüm konsantrasyon zarlarını ve constitution saving throwlarını dezavantajlı atar. Hastalık lesser restoration gibi büyülerle veya long rest alındığında kaybolur. Hastalık bağışıklığı olan kişiler büyüden etkilenmezler.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapımda:</i></b>Büyününün vermiş olduğu hasar değeri 3 ve üzeri seviyelerde, her bir artan seviye başına 1d8 artar.   </p>
+            <p>You direct a wave of dark energy at a target within range and make a ranged spell attack. On a hit, the target takes 3d8 necrotic damage and must make a Constitution saving throw. On a failure, wounds begin to open on its body, and until it recovers from this disease it has disadvantage on all concentration checks and Constitution saving throws. The disease ends with spells such as lesser restoration, or when the target finishes a long rest. Creatures immune to disease are unaffected by this spell.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.</p>
         </description>
         <setters>
             <set name="level">2</set>
 			<set name="school">Necromancy</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">küf mantarı</set>
-			<set name="duration">Anlık</set>
-			<set name="isConcentration">false</set> 
+            <set name="materialComponent">mold fungus</set>
+			<set name="duration">Instantaneous</set>
+			<set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Inner Focus" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_INNER_FOCUS">
         <supports>Cleric,Bard</supports>
         <description>
-            <p>Bir kişinin yapacağı bir sonraki eyleme kutsal müdahale ile odaklanmasını sağlayarak iç odağını ortaya çıkarırsın. Bu müdahele sonucunda kişi yapacağı bir sonraki attack roll roll öncesinde inner focus hakkını tüketerek, kritik zar sonucu onun için 18-20 aralığında sayılır. Eğer kutsal müdahalen başarılı bir şekilde sonuç verirse başarısına göre güç geri kazanırsın.
-18-19 arasında geler kritik zar sonucunda, 1. seviye klasının spell slotunu yenilersin. 20 geldiği takdirde yenilenen spell slotun 1 yerine 2 olur. </p>
+            <p>Through divine intervention, you help a creature focus on its next action, awakening its inner focus. Before making its next attack roll, the creature can spend this inner focus, and that attack scores a critical hit on a roll of 18-20. If your divine intervention succeeds, you regain power based on the result.
+On a critical roll of 18-19, you regain one 1st-level spell slot of your class. On a 20, you regain two spell slots instead of one.</p>
         </description>
         <setters>
             <set name="level">3</set>
 			<set name="school">Divination</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">false</set>
 			<set name="hasMaterialComponent">false</set>
-			<set name="duration">1 dakika</set>
-			<set name="isConcentration">false</set> 
+			<set name="duration">1 minute</set>
+			<set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Power Infusion" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_POWER_INFUSION">
         <supports>Cleric,Bard,Wizard</supports>
         <description>
-            <p>Büyü akımını güçlendirici bir büyü ile her zamankinden daha kolay bir şekilde büyü yapılmasını sağlarsınız. Büyü menzilinde bir hedefi belirleyerek bir turda en fazla 2. mertebeden olmak koşulu ile ikinci bir büyü yapabilmesini sağlayan aksiyon kazandırırsınız. Büyünün konsantrasyonu süresi bitmeden sonlanırsa, güçlendirilmiş kişi 1 tur boyunca büyü yapamaz.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapımda:</i></b>Normal seviyesinden her iki mertebe yukarıdan yapıldığında,  yapılan büyü seviyesi ve konsantrasyon bozulunca büyü yapamama tur sayısı 1 artar. 6. Seviyede 3. mertebe ve 2 tur yapamama, 8. Seviyede 4. mertebe ve 3 tur büyü yapamama.</p>
+            <p>You empower the flow of magic, letting a creature cast spells more easily than ever. Choose a target within range: it gains an additional action each turn that it can use to cast a second spell of 2nd level or lower. If the spell's concentration ends before its duration is over, the empowered creature can't cast spells for 1 round.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> For every two slot levels above the spell's level, the maximum level of the extra spell and the number of rounds the creature can't cast spells after concentration breaks each increase by 1. At 6th level: 3rd-level spells and 2 rounds without casting. At 8th level: 4th-level spells and 3 rounds without casting.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-			<set name="duration">1 dakika</set>
-			<set name="isConcentration">true</set> 
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Shadow Word: Whispering Touch" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_SW_WHISPERING_TOUCH">
         <supports>Cleric</supports>
         <description>
-            <p>Menzilinde bir hedefin zihnine ürpertici fısıltılar yayarsın. Kişi Wisdom saving throw atmaya zorlanır yoksa belirtilere maruz kalır:
-            Her tur 1d8 psişik hasar alır.
-            Her turunun başında yapacağı aksiyon eylemi için D4 atar
-            1: Aksiyonu harcanır ancak bir şey yapamaz
-            2: Aksiyonu harcanır fakat eylem isteği dışında bir yere 
-            doğru gerçekleşir
-            3: Aksiyondan dash alarak büyü kaynağından uzaklaşır
-            4: Aksiyonu dezavantajlı yapar
-            Eğer ki büyü sorunsuz şekilde 1 dakika boyunca sürerse, büyünün seviyesinden spell slot yenilenir.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapımda:</i></b>6 ve üzeri seviyeden yapıldığında ikinci bir hedefe yapılabilir.</p>
+            <p>You fill the mind of a target within range with chilling whispers. The target must make a Wisdom saving throw or suffer the following effects:
+            It takes 1d8 psychic damage each turn.
+            At the start of each of its turns, it rolls a d4 to determine its action:
+            1: It uses its action but does nothing.
+            2: It uses its action, but the action goes somewhere other than it intended.
+            3: It uses its action to Dash away from the caster.
+            4: It makes its action with disadvantage.
+            If the spell lasts the full 1 minute without interruption, you regain a spell slot of the spell's level.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 6th level or higher, you can target a second creature.</p>
         </description>
         <setters>
             <set name="level">5</set>
 			<set name="school">Necromancy</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">90 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-			<set name="duration">1 dakika</set>
-			<set name="isConcentration">true</set> 
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Mind Flay" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_MIND_FLAY">
         <supports>Cleric Shadow Domain</supports>
         <description>
-            <p>Görüş mesafenizdeki hedefe doğru psişik bir enerji doğrultarak saldırırsınız. Hedefe karşı ranged spell attack gerçekleştirirsiniz, isabet durumunda hedef 1d8 psişik hasar alır ve hareket hızı 10 azalır. Devam eden turlarda konsantrasyonunuzu sürdürdüğünüz zihne hasar veren enerji dalganızı   her turunuzun başında aksiyondan tekrardan ranged spell attack yaparak gerçekleştirirsiniz. Eğer ki aksiyonunuzu başka bir şey yapmak için harcarsanız büyü sonlanır. Aynı zamanda hedef büyü menzili dışına çıkarsa da büyü sonlanır. Eğer ki kişi frightened effect aldıysa ekstradan 1d6 daha hasar alır. </p>
-            <p class="indent"><b><i>Üst Seviyeden Yapımda:</i></b> 2 veya daha üzeri seviyeden yapıldığında büyünün hasar değeri 1d8 ve frightened altındakiler için de 1d6 artar.</p>
+            <p>You strike a target you can see with a beam of psychic energy. Make a ranged spell attack against the target. On a hit, it takes 1d8 psychic damage and its speed is reduced by 10 feet. On later turns, while you maintain concentration, you can use your action at the start of each of your turns to make the ranged spell attack again with this mind-searing wave. If you use your action to do anything else, the spell ends. The spell also ends if the target moves out of range. A frightened target takes an extra 1d6 damage.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8, and the extra damage against frightened targets increases by 1d6.</p>
         </description>
         <setters>
             <set name="level">1</set>
 			<set name="school">Evocation</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-			<set name="duration">1 dakika</set>
-			<set name="isConcentration">true</set> 
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Terror Wave" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_TERROR_WAVE">
         <supports>Cleric Shadow Domain</supports>
         <description>
-            <p>Büyünün menzilinde 25 feet yarıçaplık bir alana korku dolu bir psişik enerji yönlendirirsin. Alanda bulunan kişiler büyünüze karşı wisdom saving throw atmaya zorlanır, geçemezlerse 5d6 psişik hasar alırlar ve korkmuş duruma düşerler. Saving throw geçerlerse sadece hasarın yarısı alınır. Korkma durumundan kurtulmak için her tur geçene kadar wisdom saving throw atarlar. Sizi görebilecek bir açısı kalmazsa frightened etkisi sonlanır. </p>
-            <p class="indent"><b><i>Üst Seviyeden Yapımda:</i></b> 4 veya daha üzeri seviyeden yapıldığında artan seviye başına büyünün hasar değeri 1d6 artar.</p>
+            <p>You send a wave of terrifying psychic energy into a 25-foot-radius area within range. Each creature in the area must make a Wisdom saving throw. On a failure, it takes 5d6 psychic damage and becomes frightened. On a success, it takes half as much damage. A frightened creature repeats the Wisdom saving throw each turn until it succeeds. The frightened condition also ends if the creature can no longer see you.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd.</p>
         </description>
         <setters>
             <set name="level">3</set>
 			<set name="school">Enchantment</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">90 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">ametist</set>
-			<set name="duration">Anlık</set>
-			<set name="isConcentration">false</set> 
+            <set name="materialComponent">an amethyst</set>
+			<set name="duration">Instantaneous</set>
+			<set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Rejuvenation" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_REJUVENATION">
         <supports>Druid</supports>
         <description>
-            <p>Doğanın canlandırıcı gücünü menzilinde bir canlıya kanalize edersin. Bu süre boyunca hedef her turunun başında canını yeniler. İyileştirilen can miktarı 1d6 + senin Wisdom modifierın kadardır.  Sonraki turlarında bonus aksiyonundan hedefinin menzilinde başka bir canlıya aktarabilirsin, aktardığına etki bir önceki kişi üzerinden kaybolur. Aktarmalar büyünün süresini uzatmaz</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b>Yapılan iyileştirme değeri 3 ve üzeri seviyede artan seviye başına 1d6 artar</p>
+            <p>You channel the restoring power of nature into a creature within range. For the duration, the target regains hit points at the start of each of its turns equal to 1d6 + your Wisdom modifier. On your later turns, you can use a bonus action to transfer the effect to another creature within range of the current target; the effect ends on the previous creature. Transferring the effect doesn't extend the spell's duration.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d6 for each slot level above 2nd.</p>
         </description>
         <setters>
             <set name="level">2</set>
 			<set name="school">Evocation</set>
-			<set name="time">Bonus Aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">30 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">1 dakika</set>
+            <set name="duration">Concentration, up to 1 minute</set>
             <set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Sandstorm" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_SANDSTORM">
         <supports>Druid</supports>
         <description>
-            <p>Merkezi sen olucak şekilde, merkezinin etrafında 10 feet yarı çapa uzanan bir kumdan bir çepher etrafında uçuşup dönmeye başlar. Kum fırtınasının içerisi zor görülür alan olur. Her kim turuna kum fırtınasının içerisinde başlarsa STR saving throw atmaya zorlanır geçmezse 3d6 bludgeoning hasar alır ve alan onun için difficult tertain sayılır, geçtiği takdirde hasarın sadece yarısını uygulanır.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 4 ve üzeri seviyeden yapıldığında hasar değeri artan seviye başına 1d6 artar.</p>
+            <p>A wall of sand begins to whirl around you in a 10-foot radius centered on you. The area inside the sandstorm is lightly obscured. Any creature that starts its turn inside the sandstorm must make a Strength saving throw. On a failure, it takes 3d6 bludgeoning damage and the area is difficult terrain for it. On a success, it takes half as much damage.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd.</p>
         </description>
         <setters>
             <set name="level">3</set>
 			<set name="school">Evocation</set>
-			<set name="time">Aksiyon</set>
-			<set name="range">Self, 10 feet yarı çap</set>
+			<set name="time">Action</set>
+			<set name="range">Self (10-foot radius)</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">bir avuç kum</set>
-            <set name="duration">1 dakika</set>
+            <set name="materialComponent">a handful of sand</set>
+            <set name="duration">Concentration, up to 1 minute</set>
             <set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Sylvan Sanctuary" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_SYLVAN_SANCTUARY">
         <supports>Druid</supports>
         <description>
-            <p>30 feet yarı çaplık bir alanda spectral sarmaşık ve dikenlerle çevrili koruyucu bir bariyer oluşturursun. Bu sığınağın içerisindeki seçtiğin kimseler büyü sonlanana dek, psişik ve force hasarı dışında tüm hasar türlerine karşı resistance kazanırlar.</p>
+            <p>You create a protective barrier of spectral vines and thorns in a 30-foot radius. Until the spell ends, creatures of your choice inside this sanctuary have resistance to all damage types except psychic and force.</p>
         </description>
         <setters>
             <set name="level">3</set>
 			<set name="school">Abjuration</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">bir adet kozalak</set>
-            <set name="duration">1 dakika</set>
+            <set name="materialComponent">a pinecone</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Baby Warden" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BABY_WARDEN">
         <supports>Druid</supports>
         <description>
-            <p>Senin emirlerine uyan bir Treant Sapling çağırırsın. Büyü bitene yada ağaç ölene kadar tekrar atılamaz.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b>4. seviyede 1 hafta boyunca kalır, 5. seviyede kalıcı olur ve yeni bir treant sappling çağırmak büyüyü bozmaz.</p>
+            <p>You summon a Treant Sapling that obeys your commands. You can't cast this spell again until it ends or the sapling dies.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> At 4th level, the sapling remains for 1 week. At 5th level, it becomes permanent, and summoning a new treant sapling doesn't end the spell.</p>
         </description>
         <setters>
             <set name="level">3</set>
 			<set name="school">Conjuration</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">30 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">bir adet meşe dalık</set>
-            <set name="duration">24 saat</set>
+            <set name="materialComponent">an oak twig</set>
+            <set name="duration">24 hours</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Oasis of Restoration" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_OASIS_OF_RESTORATION">
         <supports>Druid</supports>
         <description>
-            <p>Ellerini doğrulttuğun 150 feet yarı çaplık bir alanda ufak bir vaha oluşur. Vaha; serin, ferahlatıcı su ve gölge sağlar. Bu alanda ekstrem sıcak sonucu oluşan etkilerinden ve aşırı sıcaktan kurtulursun. Bu alanda dinlenmeyi bitiren kimseler, dinlenme sonrası büyünün seviyesi x 4 temporary HP kazanırlar.
-            Bu büyüyü 8 saat boyunca yaparsan kalıcı olur.</p>
+            <p>A small oasis forms in a 150-foot radius where you point your hands. The oasis provides cool, refreshing water and shade. In this area you are protected from extreme heat and its effects. Creatures that finish a rest in this area gain temporary hit points equal to the spell's level x 4.
+            If you keep casting this spell for 8 hours, it becomes permanent.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Conjuration</set>
-			<set name="time">15 dakika, ritüel</set>
+			<set name="time">15 minutes (ritual)</set>
 			<set name="range">30 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">bir şişe arındırılmış su, palmiye yaprağı</set>
-            <set name="duration">24 saat</set>
+            <set name="materialComponent">a flask of purified water and a palm leaf</set>
+            <set name="duration">24 hours</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Storm Orb" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_STORM_ORB">
         <supports>Druid, Wizard, Sorcerer</supports>
         <description>
-            <p>Menzilinizde 20 feet yarıçaplık bir alanı etkileyen yıldırım yüklü bir küre oluşturursunuz. Alanında bulunan kişiler; büyü yapıldığı an, turlarının başında veya büyünün alanına girerlerse CON saving throw atmaya zorlanırlar geçemezlerse 3d12 hasar alırlar ve stunlanırlar. Saving throwu başarıyla geçenler hasarın sadece yarısından etkilenir.
-            Bu küreyi her tur bonus aksiyonunuzdan 30 feet hareket ettirebilirsiniz.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> Büyü 5 veya daha üzeri seviyeden yapıldığında, artan seviye başına hasar değeri 1d12 artar.</p>
+            <p>You create an orb charged with lightning that affects a 20-foot radius within range. A creature in the area must make a Constitution saving throw when the spell is cast, when it starts its turn there, or when it enters the area. On a failure, it takes 3d12 damage and is stunned. On a success, it takes half as much damage.
+            You can use a bonus action on each of your turns to move the orb up to 30 feet.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d12 for each slot level above 4th.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Evocation</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">120 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">1 dakikaya kadar konsantrasyon</set>
+            <set name="duration">Concentration, up to 1 minute</set>
             <set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Warden of the Wilds" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_WARDEN_OF_THE_WILDS">
         <supports>Druid</supports>
         <description>
-            <p> Senin komutlarını dinleyen antik bir treant çağırırsın. Yeni bir treant çağırmak bir öncekini kaldırır.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b>7 .  seviyeden yapıldığında  büyü süresi 1 güne uzar, 8. Seviyede 1 hafta sürer, 9. Seviyede büyü kalıcı olur ve yenisini çağırmak bir öncekini yoketmez.</p>
+            <p>You summon an ancient treant that follows your commands. Summoning a new treant dismisses the previous one.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> At 7th level, the duration becomes 1 day. At 8th level, it lasts 1 week. At 9th level, the spell becomes permanent, and summoning a new treant doesn't dismiss the previous one.</p>
         </description>
         <setters>
             <set name="level">6</set>
 			<set name="school">Conjuration</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">olgunlaşmış bir meşe ağacının kabuğu</set>
-            <set name="duration">1 saat</set>
+            <set name="materialComponent">bark from a mature oak tree</set>
+            <set name="duration">1 hour</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Starfall" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_STARFALL">
         <supports>Druid</supports>
         <description>
-            <p> Yıldızların gücünü etrafına toplarsın. Gökyüzünde bulut varsa dağılır, hava aydınlıksa kararır. Gökyüzünde yıldızlar belirip sıralandığında, hepsi birer birer büyünün alanındaki düşmanlarına doğru çarpmak suretiyle iner. Alanda bulunan düşmanlar DEX saving throw atmaya zorlanır ve geçemezlerse 3d10 radiant, 3d10 bludgeoning hasar alır, geçerlerse hasarın yarısı alınır. Yıldızlar düştükleri noktada 10 feet yarı çaplık bir patlama oluşturur ve patlama alanındakiler 2d8 ateş, 2d8 radiant, 2d8 bludgeoning hasar alır. Yıldızların çarptıkları yerde 10 feet genişliğinde kraterler oluşur.  Her turunun başında yıldızlar yeniden o alandaki düşmanlar üzerine iner. Büyü sonlandığında büyü yapanın isteğine bağlı hava tekrardan büyüden önceki haline dönebilir. Büyü kapalı alanda yapıldıysa, hedeflere inene kadar yıldızlar aradaki yapıları delip geçer.</p>
+            <p>You gather the power of the stars around you. If there are clouds in the sky they scatter; if it is daytime, the sky turns dark. Stars appear in the sky and line up, then fall one by one, crashing into your enemies within the spell's area. Each enemy in the area must make a Dexterity saving throw, taking 3d10 radiant and 3d10 bludgeoning damage on a failure, or half as much on a success. Where they land, the stars explode in a 10-foot radius, and each creature in the blast takes 2d8 fire, 2d8 radiant, and 2d8 bludgeoning damage. Each impact leaves a 10-foot-wide crater. At the start of each of your turns, the stars fall again on the enemies in the area. When the spell ends, the caster can choose to return the sky to how it was before. If the spell is cast indoors, the stars smash through any structures in their way until they reach their targets.</p>
         </description>
         <setters>
             <set name="level">9</set>
 			<set name="school">Evocation</set>
-			<set name="time">Aksiyon</set>
-			<set name="range">Self,(50 feet yarıçap)</set>
+			<set name="time">Action</set>
+			<set name="range">Self (50-foot radius)</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">10 dakikalığına konsantrasyon</set>
+            <set name="duration">Concentration, up to 10 minutes</set>
             <set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Blightsurge" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BLIGHTSURGE">
         <supports>Druid</supports>
         <description>
-            <p> Çürüme dalgası ile toprağın ve yaşayan varlıkların özünü bozarsın. Başlangıç olarak belirlediğin 5 feetlik bir topraklık alanda yer çürür ve küf kokulu turuncu bir hava toprağın üzerinde asılı kalır. Bu hava her 10 dakikada 15 feet etrafına doğru yayılır. Havanın yayılma mesafesi merkezinden en fazla 50 mil kadar uzaklaşabilir. 
-            Havanın üzerinden geçtiği doğal çevre; hastalanır, bitkiler solar, su bulanıklaşır ve havayla karışarak turuncu bir renk alır, zemin  zorlu  araziye dönüşür, görüş alanı heavyily obscured alan olarak sayılır, ayrıca buranın lanetli havası yenilenme gibi iyileştirme  etkilerini azaltır ve greater restoration,  ve lesser restoration gibi büyüleri geçersiz kılar yine de büyü yapılmış sayılır.
-            Alana giren veya turlarına alanda başlayan kişiler soludukları hava sebebiyle  CON saving throw atmaya zorlanır. Geçemedikleri takdirde blight rot hastalığına yakalanırlar. 
-            Hastalığa yakalanan kişiler geçen her geçen gün başına 1d4 Max HP kaybederler eğer ki büyü alanın içerisindelerse kaybedecekleri can miktarı artarak 1d6 olur. Kişinin Max HP değeri yarıya inmişse STR veya DEX bazlı yapacakları tüm ability check, saving throw ve attack rollar dezavantajlı olur.
-            Kişi bu hastalığa maruzken öldüğünde zombie olarak dirilir, bu halde dirilenlerin can değerleri normalinin yarısı kadar olur ve caster levelleri yarı sayılır. Bu alan onların ölmesine izin vermez, öldüklerinde 1 gün sonra tekrardan canlanırlar.
-            Bu alanın ancak merkezindeki wraithroot tree parçasına yapılan dispel magic büyüsü veya büyülü bir silah yapılan saldırı ile alanın varlığına son verilebilir. Hava zamanla dağılır fakat alanın toprak üzerindeki etkisi varlığını korumaya devam eder.
-            Solunum yapmayan canlılar hastalıktan etkilenmezler.</p>
+            <p>With a wave of decay you corrupt the essence of the land and of living things. The ground rots in a 5-foot patch of earth you choose, and a moldy-smelling orange haze hangs above it. Every 10 minutes the haze spreads 15 feet outward. It can spread up to 50 miles from its center.
+            The natural environment the haze passes over becomes diseased: plants wither, water turns murky and takes on an orange color as it mixes with the air, and the ground becomes difficult terrain. The area counts as heavily obscured. The cursed air also weakens healing effects such as regeneration, and spells such as greater restoration and lesser restoration have no effect, though they still count as cast.
+            A creature that enters the area or starts its turn there must make a Constitution saving throw because of the air it breathes. On a failure, it contracts blight rot.
+            A creature with this disease loses 1d4 maximum hit points for each day that passes, or 1d6 if it is inside the spell's area. Once its hit point maximum is reduced to half, it has disadvantage on all Strength- or Dexterity-based ability checks, saving throws, and attack rolls.
+            A creature that dies while infected rises as a zombie with half its normal hit points and half its caster level. The area doesn't let these zombies stay dead; when one dies, it rises again 1 day later.
+            The area can only be destroyed by casting dispel magic on the wraithroot tree fragment at its center, or by attacking the fragment with a magic weapon. The haze eventually disperses, but the effect on the ground remains.
+            Creatures that don't breathe are unaffected by the disease.</p>
         </description>
         <setters>
             <set name="level">9</set>
 			<set name="school">Conjuration</set>
-			<set name="time">1gün, (ritüel)</set>
+			<set name="time">1 day (ritual)</set>
 			<set name="range">5 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">wraith root'un parçası</set>
-            <set name="duration">Kalıcı</set>
+            <set name="materialComponent">a fragment of wraithroot</set>
+            <set name="duration">Permanent</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Blessing of Wisdom" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BLESSING_OF_WISDOM">
         <supports>Paladin</supports>
         <description>
-            <p>Melee silahını bilgelikle kutsarsın. Wisdom modifier değerin büyü süresince +1 kazanır. 
-            Saldırı zarının sonucunda gelen sayı 18-20 ise büyü yapıldığı seviyeden veya daha aşağıda spell slot yeniler. Zar aralığı başlangıcı 17 olmak üzere wisdom modifier değerin kadar azalır ve o aralıkta spell slot yenilersin.
-            Örneğin +3 wisdom modifier değerin için saldırıların 15-20 aralığında spell slot yeniler.
-            Bu kutsama başka sınıflar tarafından alınamaz.
-            Yenilen spell slot değerleri her zaman seviyesine uygun olabilecek şekilde en üst seviyeden başlar.
-            Aynı anda en fazla bir tane blessing büyüsü etkisi altında olabilirsin.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b>2 veya daha üzeri seviyeden yapıldığında wisdom modifier değerin artan seviye başına +1 kazanır.</p>
+            <p>You bless your melee weapon with wisdom. Your Wisdom modifier increases by 1 for the duration.
+            When you roll an 18-20 on an attack roll, you regain a spell slot of the spell's level or lower. This range starts at 17 and is lowered by your Wisdom modifier, and you regain a spell slot on any roll within it.
+            For example, with a +3 Wisdom modifier, your attacks regain a spell slot on a roll of 15-20.
+            Other classes can't receive this blessing.
+            Regained spell slots always start from the highest level appropriate for you.
+            You can be under the effect of only one blessing spell at a time.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 2nd level or higher, your Wisdom modifier increases by an additional 1 for each slot level above 1st.</p>
         </description>
         <setters>
             <set name="level">1</set>
 			<set name="school">Evocation</set>
-			<set name="time">Bonus Aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">kuşanmış olduğun arbede silah</set>
-            <set name="duration">1 dakika</set>
+            <set name="materialComponent">a melee weapon you are wielding</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Blessing of Power" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BLESSING_OF_POWER">
         <supports>Paladin</supports>
         <description>
-            <p>Kendini kutsal büyünün gücüyle güçlendirirsin ve Strength modifier değerin +1 kazanır. Bu süre boyunca yapacağın Strength temelli saldırılar için kritik menzili 1 azalır. 
-            Aynı anda en fazla bir tane blessing büyüsü etkisi altında olabilirsin.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b>3 veya daha üzeri seviyeden yapıldığında kritik menzili artan her bir seviye başına 1 düşer ve STR modifier değeri de 1 artar.
-            5. seviyeden daha üst seviyede bu büyü yapılamaz.</p>
+            <p>You empower yourself with holy magic, and your Strength modifier increases by 1. For the duration, the critical hit range of your Strength-based attacks is lowered by 1.
+            You can be under the effect of only one blessing spell at a time.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 3rd level or higher, your critical hit range is lowered by 1 more and your Strength modifier increases by 1 more for each slot level above 2nd.
+            This spell can't be cast using a spell slot higher than 5th level.</p>
         </description>
         <setters>
             <set name="level">2</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Bonus Aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">kuşanmış olduğun arbede silah</set>
-            <set name="duration">1 dakika</set>
+            <set name="materialComponent">a melee weapon you are wielding</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Blessing of Justicar" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BLESSING_OF_JUSTICAR">
         <supports>Paladin</supports>
         <description>
-            <p>Adaletinin gücünü dışarı yansıtarak hiçbir şeyin adaletinden kaçamayacağından emin olursun. Kesmek için bilenmiş kutsal gücün seni kutsar.
-            Charisma modifier değerin +3 kazanır. 
-            Silahınla yapacağın saldırılar ekstradan charisma modifier bonusun kadar hasar verir ve silahının hasar türü radiant olur, evil alignmentlı kimseler için hasar türü necrotic olabilir. Silahından hasar almış kişiler aldıkları her bir hasar sonrası charisma saving throw atarlar geçemezlerse sonraki turlarının başına kadar senden uzaklaşamazlar.
-            Aynı anda en fazla bir tane blessing büyüsü etkisi altında olabilirsin.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 5. Seviyeden yapıldığında charisma modifier değerin +1 kazanır </p>
+            <p>You project the power of your justice outward, making sure nothing can escape it. Your holy power, honed to cut, blesses you.
+            Your Charisma modifier increases by 3.
+            Your weapon attacks deal extra damage equal to your Charisma modifier, and your weapon's damage type becomes radiant. For evil-aligned characters, the damage type can be necrotic instead. Each time a creature takes damage from your weapon, it must make a Charisma saving throw. On a failure, it can't move away from you until the start of its next turn.
+            You can be under the effect of only one blessing spell at a time.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a 5th-level spell slot, your Charisma modifier increases by an additional 1.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Bonus Aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">kuşanmış olduğun arbede silah</set>
-            <set name="duration">1 dakika</set>
+            <set name="materialComponent">a melee weapon you are wielding</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Blessing of Sacred Knight" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BLESSING_OF_SACRED_KNIGHT">
         <supports>Paladin</supports>
         <description>
-            <p>Gücün açığa çıkarak tamamıyla seni her bakımdan kuşatır. Bu süre boyunca tüm statlarının modifier değeri +2 kazanır.
-            HP degerin 0'a düşmeden önce reaksiyondan lay on hands hakkından 10 veya daha fazla harcayarak ölüme karşı gelip, harcadığın miktar kadar iyileeşbilirsin.
-            Bu sürede auralarının menzili 15 feet artar.
-            Aynı anda en fazla bir tane blessing büyüsü etkisi altında olabilirsin.</p>
+            <p>Your power bursts forth and surrounds you completely. For the duration, the modifiers of all your ability scores increase by 2.
+            Before your hit points drop to 0, you can use your reaction to spend 10 or more points from your Lay on Hands pool to defy death, regaining hit points equal to the amount spent.
+            For the duration, the range of your auras increases by 15 feet.
+            You can be under the effect of only one blessing spell at a time.</p>
         </description>
         <setters>
             <set name="level">5</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Bonus Aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">1 dakika</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Aspect of Wind" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_ASPECT_OF_WIND">
         <supports>Ranger</supports>
         <description>
-            <p>Rüzgarın gücü etrafında yoğunlaştırarak gücünden faydalanırsın. Güçlenmiş durumdayken Dexterity modifier değerin +1 kazanır, hareket hızın 10 artar ve yapacağın bütün dexterity saving throwların avantajlı olur.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 4 veya 5. seviyeden yapıldığında artan seviye başına dexterity modifier değeri +1 kazanır.</p>
+            <p>You gather the power of the wind around you and draw on its strength. While empowered, your Dexterity modifier increases by 1, your speed increases by 10 feet, and you have advantage on all Dexterity saving throws.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a 4th- or 5th-level spell slot, your Dexterity modifier increases by an additional 1 for each slot level above 3rd.</p>
         </description>
         <setters>
             <set name="level">3</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Bonus Aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">1 dakika</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Sorcerous Blast" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_SORCEROUS_BLAST">
         <supports>Sorcerer</supports>
         <description>
-            <p>Menzilinizde bir canlıya veya objeye büyü gücünüzle dolu bir menzilli büyü saldırısı yaparsınız. Hedef yapacağınız saldırı sonucunda 1d6 hasar alır. Eğer ki hasar zarından 6 atarsanız, hasarına bir d6 daha eklersiniz. Ekleme miktarı en fazla spellcasting modifierınız kadar olabilir. 
-            Her ne zaman bu büyü ile hasar verirseniz, hasarınızı türünü; asit, soğuk, ateş, yıldırım, psişik veya ses türlerinden birisi olucak şekilde seçersiniz.</p>
-            <p class="indent"><b><i>Cantrip Yükselmesi:</i></b> Büyünün hasarı belirli sorcerer seviyelerine geldiğinizde 1d6 artar. Sorcerer seviyleri: 5. seviye(2d6), 11. seviye(3d6), 17. Seviye(4d6)</p>
+            <p>You make a ranged spell attack filled with your magical power against a creature or object within range. On a hit, the target takes 1d6 damage. If you roll a 6 on the damage die, add another d6 to the damage. You can add a number of extra dice no greater than your spellcasting modifier.
+            Whenever you deal damage with this spell, you choose its damage type: acid, cold, fire, lightning, psychic, or thunder.</p>
+            <p class="indent"><b><i>Cantrip Upgrade:</i></b> The spell's damage increases by 1d6 when you reach certain sorcerer levels: 5th level (2d6), 11th level (3d6), and 17th level (4d6).</p>
         </description>
         <setters>
             <set name="level">0</set>
 			<set name="school">Evocation</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">Anlık</set>
+            <set name="duration">Instantaneous</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Mental Barrier" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_MENTAL_BARRIER">
         <supports>Wizard, Cleric, Sorcerer, Warlock</supports>
         <description>
-            <p>Zihnini bir döngüye alınmış şekilde korursun ve oraya nüfuz etmeye çalışan şeyi bu döngüyle birlikte dağıtırsın. Anlık atacağın saving throw ve sonraki turunun sonuna kadar, intelligence, wisdom ve charisma saving throwların avantajlı olur. Psişik hasara resistance kazanırsın.</p>
+            <p>You protect your mind by wrapping it in a loop, and anything trying to break into it is scattered along with that loop. You have advantage on the triggering saving throw and, until the end of your next turn, on all Intelligence, Wisdom, and Charisma saving throws. You also gain resistance to psychic damage.</p>
         </description>
         <setters>
             <set name="level">2</set>
 			<set name="school">Abjuration</set>
-			<set name="time">Reaksiyon; intelligence , wisdom veya charisma saving throw atmaya zorlandığında</set>
+			<set name="time">Reaction, which you take when you are forced to make an Intelligence, Wisdom, or Charisma saving throw</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">false</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">1 tur</set>
+            <set name="duration">1 turn</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Mage Weapon" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_MAGE_WEAPON">
         <supports>Wizard, Sorcerer</supports>
         <description>
-            <p>Proficiency bonusunuzun olduğu bir silaha arcane gücünüzü aktarırsınız. Gücünüzü üzerinizde bulundurmuş olduğunuz silahı kontrol ederken büyünüzün yardımıyla silahı normal statı yerine spellcasting modifier değerinizle kullanırsınız. Bu büyü bir başka silaha uygulamak isterseniz öncekisinden kaybolur ve yeni silaha aktarılır.</p>
+            <p>You channel your arcane power into a weapon you are proficient with. While you wield the infused weapon, your magic lets you use your spellcasting modifier for it instead of its normal ability score. If you cast this spell on another weapon, the effect ends on the previous one and moves to the new weapon.</p>
         </description>
         <setters>
             <set name="level">2</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Reaksiyon; intelligence , wisdom veya charisma saving throw atmaya zorlandığında</set>
+			<set name="time">Reaction, which you take when you are forced to make an Intelligence, Wisdom, or Charisma saving throw</set>
 			<set name="range">Touch</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">arbede silah</set>
-            <set name="duration">Bir sonraki long reste kadar</set>
+            <set name="materialComponent">a melee weapon</set>
+            <set name="duration">Until your next long rest</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Arcane Eruption" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_ARCANE_ERUPTION">
         <supports>Sorcerer</supports>
         <description>
-            <p>20 feet yarı-çaplık bir alandaki büyü enerjisini çalkalandırıp patlatırsınız. Bu büyüyü yaparken vuracağı hasar türünü: Ateş, Soğuk, Ses, Yıldırım, Zehir, Asit, Psişik türlerinden birisi olucak şekilde seçersiniz. Çapın içerisinde bulunan herkes CON saving throw geçmeye zorlanır. Geçemezlerse seçilen hasar türünde 6d6 hasar alırlar, geçerlerse hasarın sadece yarısını alırlar.
+            <p>You stir up and detonate the magical energy in a 20-foot radius. When you cast this spell, choose its damage type: fire, cold, thunder, lightning, poison, acid, or psychic. Each creature within the radius must make a Constitution saving throw. On a failure, it takes 6d6 damage of the chosen type. On a success, it takes half as much damage.
 
-Bir d6 yollarsınız ve gelen sonuca göre canlılar sonraki turunuzun sonuna kadar belirlenen kondisyon efektine maruz kalırlar.
+Roll a d6. Based on the result, affected creatures suffer the condition below until the end of your next turn.
 
 <strong>(1):</strong> Incapacitated
 <strong>(2):</strong> Blinded
@@ -469,130 +468,128 @@ Bir d6 yollarsınız ve gelen sonuca göre canlılar sonraki turunuzun sonuna ka
 <strong>(4):</strong> Poisoned
 <strong>(5):</strong> Charmed
 <strong>(6):</strong> Deafened</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 5 veya daha üzeri seviyeden yapıldığında, büyünün hasar değeri artan seviye başına 1d6 artar.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d6 for each slot level above 4th.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Evocation</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">120 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">Anlık</set>
+            <set name="duration">Instantaneous</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Sands of Time" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_SANDS_OF_TIME">
         <supports>Sorcerer, Warlock, Wizard</supports>
         <description>
-            <p>Antik çöllerin sırlarına ve bilgilerine kadir olmuşsundur. Bu sırlar sana mistik zamanı yönetebilme gücü bahşeder. Alttaki özellikleri kazanırsın:
-            <strong>Temporal Manipulation:</strong> Merkezi senden başlayacak şekilde, 100 feet yarı çaplık bir alanda var olan canlıların zamanını  şekillendirirsin.  Bonus aksiyonundan bir efekt seçersin;
-            <strong>Acceleration:</strong> Seçtiğin kişiler için zaman olduğundan daha hızlı akar; dexterity saving throw ve attack roll avantajlı olur. Kişiye turunda ekstradan bir aksiyon daha alma şansı tanır, hareket hızı değeri iki katına çıkar.
-            <strong>Deceleration:</strong> Seçmiş olduğun kişiler için zaman  yavaşlar ve turları boyunca yapacakları; Dexterity saving throw, attack roll dezavantajlı olur ve hareket hızı yarılanır değeri ve turunda sadece tek bir aksiyon alabilir.
-            <strong>Time Echo:</strong> Büyünün süresi boyunca, gelecek veya geçmişten kendi ekonu oluşturabilirsin. Bu eko senden bağımsız bir şekilde hareket eder, senin statbloğunu, yeteneklerini, büyülerini kullanır. Turunu senle aynı anda oynar.
-            <strong>Temporal Shield:</strong> Reaksiyondan, etrafını sarmalayan koruyucu bir bariyer oluşturursun, bu bariyer sonraki turunun başına kadar seni hedefleyen menzilli saldırıları havada durdurur.</p>
+            <p>You have mastered the secrets and lore of the ancient deserts. These secrets grant you the power to command mystic time. You gain the following features:
+            <strong>Temporal Manipulation:</strong> You shape the flow of time for living creatures in a 100-foot radius centered on you. As a bonus action, you choose one effect:
+            <strong>Acceleration:</strong> Time flows faster for creatures you choose. They have advantage on Dexterity saving throws and attack rolls, can take one extra action on their turn, and their speed is doubled.
+            <strong>Deceleration:</strong> Time slows down for creatures you choose. On their turns they have disadvantage on Dexterity saving throws and attack rolls, their speed is halved, and they can take only one action on their turn.
+            <strong>Time Echo:</strong> For the duration, you can create an echo of yourself from the future or the past. The echo acts independently of you and uses your stat block, features, and spells. It takes its turn at the same time as you.
+            <strong>Temporal Shield:</strong> As a reaction, you create a protective barrier around yourself. Until the start of your next turn, it stops ranged attacks that target you in midair.</p>
         </description>
         <setters>
             <set name="level">9</set>
 			<set name="school">Transmutation</set>
-			<set name="time">2 tur</set>
+			<set name="time">2 turns</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">altın kulma dolu süslü bir kum saati</set>
-            <set name="duration">1 saatliğine konsantrasyon</set>
+            <set name="materialComponent">an ornate hourglass filled with golden sand</set>
+            <set name="duration">Concentration, up to 1 hour</set>
             <set name="isConcentration">true</set>
         </setters>
     </element>
     <element name="Corruption" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_CORRUPTION">
         <supports>Warlock</supports>
         <description>
-            <p>Menzilinde görmüş olduğun bir yaratığın üzerine; karanlık, yozlaşmış bir hastalık bulaştırırsın. 
-            Seçmiş olduğun hedef CON saving throw atmaya zorlanır ve geçemezse her tur 1d6 necrotic hasar alır. 
-            Hastalık canlının bedenini zayıflatır ve her ne zaman silahlı saldırıdan hasar alırsa, almış olduğu hasara ek olarak 1d4 daha necrotic hasar alır. Kişi saving throwu her turunun sonunda tekrardan gerçekleştirir.
-            Disease immunitysi olan kişiler  kişiler  bu etkiden etkilenmezler.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 3 ve üzeri seviyeden yapıldığında, turluk aldığı hasar 1d6 artar.</p>
+            <p>You infect a creature you can see within range with a dark, corrupting disease.
+            The target must make a Constitution saving throw. On a failure, it takes 1d6 necrotic damage each turn.
+            The disease weakens the creature's body: whenever it takes damage from a weapon attack, it takes an extra 1d4 necrotic damage. The creature repeats the saving throw at the end of each of its turns.
+            Creatures immune to disease are unaffected.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 3rd level or higher, the damage it takes each turn increases by 1d6.</p>
         </description>
         <setters>
             <set name="level">2</set>
 			<set name="school">Transmutation</set>
-			<set name="time">Aksiyon</set>
+			<set name="time">Action</set>
 			<set name="range">90 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">küf</set>
-            <set name="duration">5 tur</set>
+            <set name="materialComponent">mold</set>
+            <set name="duration">5 turns</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Curse of Weakness" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_CURSE_OF_WEAKNESS">
         <supports>Warlock</supports>
         <description>
-            <p>Bir kişinin üzerine zayıflama laneti yerleştirmek üzere karanlık bir ağırlık çöktürürsün. 
-            Menzilinde hedeflemiş olduğun kişi CON saving throw atar ve geçemediği zaman
-            Yapmış olduğu silahlı saldırılar 2d6 daha az hasar uygular.
-            AC değeri 3 azalır</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 5. Seviyeden yapıldığında hasar değeri azaltmış olduğu hasar miktarı 3d6, AC değeri 4 olur.</p>
+            <p>You bring a dark weight down on a creature to lay a curse of weakness upon it.
+            The creature you target within range makes a Constitution saving throw. On a failure:
+            Its weapon attacks deal 2d6 less damage.
+            Its AC is reduced by 3.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a 5th-level spell slot, the damage reduction becomes 3d6 and the AC reduction becomes 4.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Necromancy</set>
-			<set name="time">Bonus aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">30 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">false</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">1 dakika</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Unstable Affliction" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_UNSTABLE_AFFLICTION">
         <supports>Warlock</supports>
         <description>
-            <p>Hedefinde görmüş olduğun bir kişiyi lanetlersin. Kişi CON saving throw atmaya zorlanır yoksa belirtilere maruz kalır:
-            *Başarısız saving throw sonucu kişi her tur 3d10 necrotic hasar alır.
-            *Hareket hızı değeri 10 azalır.
-            *Büyü zamanından önce sonlanırsa 1 turluğuna kişi silence etkisi altında sayılır, eğer ki bir başkası büyü yardımı ile kişi üzerinden büyüyü kaldırırsa hem kaldıran hem de kaldırılan 1 turluğuna silence etkisi altında sayılır.
-            *Büyünün erken sonlanması sonucunda kalan süre/2 kadar hasar alır ve büyü öyle kalkar. Bir başka birisi sonlandırırsa hasar ikisi arasında paylaşılır.
-            Saving throw turunun sonunda tekrar atılır.</p>
-            <p class="indent"><b><i>Üst Seviyeden Yapıldığında:</i></b> 5. Seviyeden yapıldığında hasar değeri 1d10 artar.</p>
+            <p>You curse a creature you can see. The creature must make a Constitution saving throw or suffer the following effects:
+            *On a failed save, it takes 3d10 necrotic damage each turn.
+            *Its speed is reduced by 10 feet.
+            *If the spell ends early, the creature is silenced for 1 round. If someone else removes the spell from it with magic, both the remover and the creature are silenced for 1 round.
+            *If the spell ends early, the creature takes damage equal to the remaining duration / 2 as the spell is removed. If someone else ends it, the damage is shared between the two of them.
+            The creature repeats the saving throw at the end of its turn.</p>
+            <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a 5th-level spell slot, the damage increases by 1d10.</p>
         </description>
         <setters>
             <set name="level">4</set>
 			<set name="school">Necromancy</set>
-			<set name="time">Bonus aksiyon</set>
+			<set name="time">Bonus Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-            <set name="materialComponent">göğüsgeren otu</set>
-            <set name="duration">1 dakika</set>
+            <set name="materialComponent">a sprig of horehound</set>
+            <set name="duration">1 minute</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
     <element name="Buried Ruin" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BURIED_RUIN">
         <supports>Warlock, Wizard</supports>
         <description>
-            <p>Antik uygarlıkların kalıntılarını tekrardan oluşturursun ve harabeler yeniden şekillenmeye başlar. 
-            Eski yıkılmış bir yerleşkeye gittiğinde, zemine dokunarak oranın yıkılmamış halini  tekrardan oluşturursun. Yıkılmadan önceki halinde nasılsa öyle gözükür. Burası bir; tapınak, kale, şehir gibi herhangi bir yerleşke olabilir.
-            Oluşturduğunda burayı önceden koruyan heykel muhafızlar, ele geçirilmemiş hazineler, tuzaklar vb. şeyler de yerlerinde olurlar. 
-            Büyü sonlandığında yerden çıkan binalar yok olur, büyünün süresi tekrardan yapılarak uzatılabilir..</p>
+            <p>You rebuild the remains of ancient civilizations, and the ruins begin to take shape again.
+            When you go to an old, ruined settlement and touch the ground, you recreate the place as it was before it fell. It looks exactly as it did before its destruction. It can be any kind of settlement, such as a temple, castle, or city.
+            When you recreate it, things such as the statue guardians that once protected it, unclaimed treasures, and traps are also back in their places.
+            When the spell ends, the buildings that rose from the ground vanish. The spell's duration can be extended by casting it again.</p>
         </description>
         <setters>
             <set name="level">5</set>
 			<set name="school">Divination</set>
-			<set name="time">1 dakika</set>
+			<set name="time">1 minute</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">false</set>
-            <set name="duration">8 saat</set>
+            <set name="duration">8 hours</set>
             <set name="isConcentration">false</set>
         </setters>
     </element>
 </elements>
-   
-    

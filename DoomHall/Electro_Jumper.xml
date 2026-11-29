@@ -3,14 +3,14 @@
     <info>
 		<name>Electro Jumper</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
 			<file name="Electro_Jumper.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Electro_Jumper.xml" />
 		</update>
 	</info>
     <element name="Electro Jumper" type="Archetype" source="DOOM HALL" id="ID_DH_ARCHETYPE_ARTIFICER_ELECTRO_JUMPER">
         <supports>Artificer Specialist</supports>
         <description>
-            <p>Electro Jumper dalında uzmanlaşan artificerler silahlarını elektrikle bir hale getirirler. Bu silahlar artificer büyüsünü taşır ve patlayıcı veya elektriği kuşanmasına yardımcı olurlar. Sarsan yıldırımın gücü ile rakiplerini afallatabilir veya atlatabilirsin.</p>
+            <p>Artificers who specialize as Electro Jumpers fuse their weapons with electricity. These weapons carry the artificer's magic and help them harness explosives or electricity. With the power of jolting lightning, you can stagger or outmaneuver your enemies.</p>
             <div element="ID_DH_ARCHETYPE_FEATURE_KNOWLODGE_OF_FUTURE" />
             <div element="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_SPELLS" />
             <div element="ID_DH_ARCHETYPE_FEATURE_JOLT_GUNS" />
@@ -33,28 +33,28 @@
 
     <element name="Knowlodge of Future" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_KNOWLODGE_OF_FUTURE">
         <description>
-            <p><em>3. Seviye Electro Jumper Özelliği</em></p>
-            <p>Smith tool ve firearm proficiency kazanırsın. Eğer Smith tool profun varsa yerine başka bir tool proficiency alabilirsin.</p>
+            <p><em>3rd-level Electro Jumper feature</em></p>
+            <p>You gain proficiency with smith's tools and firearms. If you are already proficient with smith's tools, you can gain proficiency with another tool instead.</p>
         </description>
         <sheet display="false" />
         <rules>
-            <grant type="profciency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_FIREARMS" />
+            <grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_FIREARMS" />
             <select type="Proficiency" name="Tool Proficiency, Knowlodge of Future" supports="Artisan tools" default="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
         </rules>
     </element>
 
     <element name="Electro Jumper Spells" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_SPELLS">
         <description>
-            <p><em>3. Seviye Electro Jumper Özelliği</em></p>
-            <p>Bu subclassta belirli seviyelere geldiğinde, Electro Jumper büyü listesinde göreceğin büyülere erişirsin. Bunlar senin için artificer büyüsü olarak sayılır ancak hazırladığın artificer büyüleri ile sayılmaz.</p>
-            <h5 class="caption">Electro Jumper Büyüleri</h5>
+            <p><em>3rd-level Electro Jumper feature</em></p>
+            <p>When you reach certain levels in this subclass, you gain access to the spells on the Electro Jumper spell list. They count as artificer spells for you, but they don't count against the number of artificer spells you prepare.</p>
+            <h5 class="caption">Electro Jumper Spells</h5>
             <table>
                 <thead>
                     <tr><td>Artificer Level</td><td>Spells</td></tr>
                 </thead>
                 <tr><td>3rd</td><td><em>thunderwave, zephyr strike</em></td></tr>
 				<tr><td>5th</td><td><em>kinetic jaunt, misty step</em></td></tr>
-				<tr><td>9th</td><td><em>iightning arrow, haste</em></td></tr>
+				<tr><td>9th</td><td><em>lightning arrow, haste</em></td></tr>
 				<tr><td>13th</td><td><em>freedom of movement, electrocute</em></td></tr>
 				<tr><td>17th</td><td><em>far step, conjure volley</em></td></tr>
             </table>
@@ -76,64 +76,64 @@
 
     <element name="Jolt Guns" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_JOLT_GUNS">
         <description>
-            <p><em>3. Seviye Electro Jumper Özelliği</em></p>
-            <p>Elektrik bilimi üzerinde olan çalışmaların sonucunda, elektriği verimle şekilde kullanabileceğin sonuçlar elde ettin. Aksiyondan smith tool'un ile elektrik büyünü ayakkabı ve firearm silahlarına aktararak onları electricity haline getirebilirsin.</p>
-            <p class="indent"> Bu silahı ve zırh kuşanırken şu özelliklere erişirsin:</p>
+            <p><em>3rd-level Electro Jumper feature</em></p>
+            <p>Your studies in the science of electricity have taught you how to use it efficiently. As an action, using your smith's tools, you can channel your electric magic into a pair of shoes and a firearm, turning them into Electricity gear.</p>
+            <p class="indent">While you wield this weapon and wear this gear, you gain the following features:</p>
             <ul>
-                <li>Bu tabancayı kullandığın sürece senin arcane focusun gibi sayılır.</li>
-                <li>Silah sana bağlanmıştır ve disarmlanamaz, onla yapmış olduğun saldırılar magical sayılır.</li>
-                <li>Electricity ayakkabını kuşandığında doğal zorlu alanlardan etkilenmezsin.</li>
-                <li>Ayakkabıların senin iraden dışında senden çıkarılamaz, büyünle sana bağlanmıştır.</li>
-                <li>Ayakkabıyı kuşanıyorken lightning hasar türüne resistance kazanırsın.</li>
+                <li>While you use this pistol, it counts as your arcane focus.</li>
+                <li>The weapon is bound to you and can't be disarmed, and attacks you make with it count as magical.</li>
+                <li>While you wear your Electricity shoes, you aren't affected by natural difficult terrain.</li>
+                <li>Your shoes can't be removed from you against your will; they are bound to you by your magic.</li>
+                <li>While you wear the shoes, you gain resistance to lightning damage.</li>
             </ul>
-            <p clas="indent">Ayakkabı ve silahlar sen ölene kadar, yeni bir silah veya ayakkabıyı büyüleyene kadar ya da ölene kadar Electricity olarak sayılır.</p>
+            <p clas="indent">The shoes and weapon count as Electricity gear until you die, or until you enchant a new weapon or pair of shoes.</p>
         </description>
-        <sheet usage="Aksiyon">
-            <description>Elinde smith toolun varken, aksiyonundan bir firearm silahı ve ayakkabıyı electricity hale getirebilirsin. Getirdiğind şu etkileri kazanırsın:  &#13;
-            • Bu tabancayı kullandığın sürece senin arcane focusun gibi sayılır. &#13;
-            • Silah sana bağlanmıştır ve disarmlanamaz, onla yapmış olduğun saldırılar magical sayılır. Saldırılarında DEX yerine INT modifier değerini kullanabilirsin. &#13;
-            • Electricity ayakkabını kuşandığında doğal zorlu alanlardan etkilenmezsin. &#13;
-            • Ayakkabıların senin iraden dışında senden çıkarılamaz, büyünle sana bağlanmıştır. &#13;
-            Ölene kadar ya da başka bir şeyi electricity hale getirene kadar eşyaların electricity halini kaybetmez.</description>
+        <sheet usage="Action">
+            <description>While holding your smith's tools, you can use your action to turn a firearm and a pair of shoes into Electricity gear. When you do, you gain the following effects:  &#13;
+            • While you use this pistol, it counts as your arcane focus. &#13;
+            • The weapon is bound to you and can't be disarmed, and attacks you make with it count as magical. You can use your Intelligence modifier instead of Dexterity for your attacks. &#13;
+            • While you wear your Electricity shoes, you aren't affected by natural difficult terrain. &#13;
+            • Your shoes can't be removed from you against your will; they are bound to you by your magic. &#13;
+            Your items keep their Electricity state until you die or turn something else into Electricity gear.</description>
         </sheet>
         <rules>
             <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
         </rules>
     </element>
-    
+
     <element name="Electricity" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRICITY">
         <description>
-            <p><em>3. Seviye Artificer Özelliği</em></p>
-            <p>Silahını ve ayakkabılarını kostümüze edebilirsin. Kostümüze ederken short veya long restte değiştirebildiğin iki seçeneğin olur: 
-            •  Zipper ve Blaster; silahınla birlikte saldırırken STR veya DEX'in yerine INT kullanabilirsin.</p>
-            <p class="indent"><strong><em>Zipper:</em></strong> Elektriğin enerji dolu ve kıvrak halini yüklediğin bu modda belirtilen özellikleri kazanırsın:</p>
-            <p style="text-indent: -1em; margin-left: 1em"><strong>Zipper Gun:</strong> Birisine karşı electricity weaponından ateşlenmiş başarılı saldırın sonucunda kişi ekstradan 1d8 elektrik hasarı alır ve darbene karşı DC{{electricity:dc}}CON save atmaya zorlanır, geçemezse bir turluğuna hareket hızı 10 azalır.</p>
-            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Zipper Shoes:</strong> Birisi tarafından ele geçirilmemiş 5 feetindeki bir yere aop tetiklemeden hızlıca hareket edebilirsin ve 20 feetinde kalan birisi varsa reaksiyonundan ona silahlı saldırı uygularsın.(Silahlı saldırın eğer electricity silahın tarafından gerçekleşmişse aynı etkileri uygular.) Hareket hızı değerin 5 artar.</p>
-            <p class="indent"><strong><em>Blaster:</em></strong>Elektriğin patlayıcı halini yüklediğin bu modda belirtilen özellikleri kazanırsın:</p>
-            <p style="text-indent: -1em; margin-left: 1em"><strong>Blaster Gun:</strong> Mermin hedefe isabet ettikten sonra patlayarak hedefi merkez alacak şekilde 10 feetindeki herkesi dexterity saving throw atmaya zorlar, geçemeyenlere 1d10 elektrik hasarı verir geçenler hasarın sadece yarısını alır. Metal zırh giyenler hasarın iki katını alırlar.</p>
-            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Blaster Shoes:</strong> Sana karşı yapılan yakın menzilli saldırıya reaksiyon alarak; elektrikler ayakkabından patlayarak çıkar ve zıplayarak 15 feet mesafende ele geçirilmemiş bir yere doğru  inersin. Patlamanın 10 feetinde  kalanlar dexterity saving throw atmaya zorlanır, geçemezlerse 1d10 elektrik hasarı alırlar. Metal zırh giyenler hasarın iki katını alırlar.</p>
+            <p><em>3rd-level Artificer feature</em></p>
+            <p>You can customize your weapon and shoes. When you customize them, you have two options you can switch between on a short or long rest:
+            • Zipper and Blaster. When you attack with your weapon, you can use Intelligence instead of Strength or Dexterity.</p>
+            <p class="indent"><strong><em>Zipper:</em></strong> In this mode, loaded with the energetic and nimble form of electricity, you gain the following features:</p>
+            <p style="text-indent: -1em; margin-left: 1em"><strong>Zipper Gun:</strong> When you hit a creature with a shot from your Electricity weapon, it takes an extra 1d8 lightning damage and must make a DC {{electricity:dc}} Constitution save against your strike. On a failure, its speed is reduced by 10 feet for one round.</p>
+            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Zipper Shoes:</strong> You can quickly move to an unoccupied space within 5 feet of you without provoking opportunity attacks, and if a creature is within 20 feet of you, you can use your reaction to make a weapon attack against it. (If the weapon attack is made with your Electricity weapon, it applies the same effects.) Your speed increases by 5 feet.</p>
+            <p class="indent"><strong><em>Blaster:</em></strong> In this mode, loaded with the explosive form of electricity, you gain the following features:</p>
+            <p style="text-indent: -1em; margin-left: 1em"><strong>Blaster Gun:</strong> When your bullet hits its target, it explodes, forcing everyone within 10 feet of the target to make a Dexterity saving throw. Those who fail take 1d10 lightning damage, and those who succeed take half as much. Creatures wearing metal armor take double damage.</p>
+            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Blaster Shoes:</strong> When a creature makes a melee attack against you, you can use your reaction to make electricity burst out of your shoes, launching you to land in an unoccupied space within 15 feet of you. Creatures within 10 feet of the blast must make a Dexterity saving throw, taking 1d10 lightning damage on a failure. Creatures wearing metal armor take double damage.</p>
         </description>
         <sheet>
-            <description>Electricity ekipmanlarını kişiselleştirebilirsin. Her bir modelin kendine has özelliği vardır. Electricity silahınla saldırırken, hasar ve tutturma zarlarına bonus olark DEX yerine INT modifierını kullanabilirsin. 
-            Short veya long restte, elinde smith toolun varken ekipmanlarının modelini değiştirebilirsin.</description>
+            <description>You can customize your Electricity equipment. Each model has its own features. When you attack with your Electricity weapon, you can use your Intelligence modifier instead of Dexterity for your attack and damage rolls.
+            On a short or long rest, while holding your smith's tools, you can change the model of your equipment.</description>
         </sheet>
         <rules>
-            <select type="Archetype Feature" name="Electricity Modelleri, Electro Jumper" supports="Electricity Modelleri" optional="True" />
+            <select type="Archetype Feature" name="Electricity Models, Electro Jumper" supports="Electricity Models" optional="True" />
             <stat name="electricity:dc" value="8"/>
-            <stat name="eelectricity:dc" value="proficiency" />
+            <stat name="electricity:dc" value="proficiency" />
             <stat name="electricity:dc" value="intelligence:modifier" />
         </rules>
     </element>
     <element name="Zipper" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRCITY_MODELLERI_ZIPPER">
         <compendium display="false" />
-        <supports>Electricity Modelleri</supports>
+        <supports>Electricity Models</supports>
         <description>
-            <p>Ekipmanlarını elektriğin akımıyla dizayn etmişsindir. Alttaki özelliklere sahiptir:</p>
-            <p><strong>Zipper Gun:</strong> Birisine karşı electricity weaponından ateşlenmiş başarılı saldırın sonucunda kişi ekstradan 1d8 elektrik hasarı alır ve darbene karşı CON save atmaya zorlanır, geçemezse bir turluğuna hareket hızı 10 azalır.</p>
-            <p><strong>Zipper Shoes:</strong> Her ne zaman birisi 5 feetine girerse, reaksiyondan birisi tarafından ele geçirilmemiş 5 feetindeki bir yere aop tetiklemeden hızlıca hareket edebilirsin ve 20 feetinde kalan birisi varsa reaksiyonunun devamı olarak silahlı saldırı uygulayabilirsin.(Silahlı saldırın eğer electricity silahın tarafından gerçekleşmişse aynı etkileri uygular.) Hareket hızı değerin 5 artar.</p>
+            <p>You have designed your equipment around electric current. It has the following features:</p>
+            <p><strong>Zipper Gun:</strong> When you hit a creature with a shot from your Electricity weapon, it takes an extra 1d8 lightning damage and must make a Constitution save against your strike. On a failure, its speed is reduced by 10 feet for one round.</p>
+            <p><strong>Zipper Shoes:</strong> Whenever a creature comes within 5 feet of you, you can use your reaction to quickly move to an unoccupied space within 5 feet of you without provoking opportunity attacks, and if a creature is within 20 feet of you, you can make a weapon attack against it as part of that reaction. (If the weapon attack is made with your Electricity weapon, it applies the same effects.) Your speed increases by 5 feet.</p>
         </description>
-        <sheet usage="Electricity Modelleri">
-            <description>Ekipmanlarını elektriğin akımıyla dizayn etmişsindir.</description>
+        <sheet usage="Electricity Models">
+            <description>You have designed your equipment around electric current.</description>
         </sheet>
         <rules>
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRICITY_MODELLERI_ZIPPER_ZIPPER_GUN" />
@@ -143,10 +143,10 @@
     <element name="Zipper Gun" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRICITY_MODELLERI_ZIPPER_ZIPPER_GUN">
         <compendium display="false" />
         <description>
-            <p>Birisine karşı electricity weaponından ateşlenmiş başarılı saldırın sonucunda kişi ekstradan 1d8 elektrik hasarı alır ve darbene karşı CON save atmaya zorlanır, geçemezse bir turluğuna hareket hızı 10 azalır.</p>
+            <p>When you hit a creature with a shot from your Electricity weapon, it takes an extra 1d8 lightning damage and must make a Constitution save against your strike. On a failure, its speed is reduced by 10 feet for one round.</p>
         </description>
         <sheet>
-            <description>Birisine karşı electricity weaponından ateşlenmiş başarılı saldırın sonucunda kişi ekstradan {{zipper gun:dice:amount}}d8 elektrik hasarı alır ve darbene karşı CON save atmaya zorlanır, geçemezse bir turluğuna hareket hızı 10 azalır.</description>
+            <description>When you hit a creature with a shot from your Electricity weapon, it takes an extra {{zipper gun:dice:amount}}d8 lightning damage and must make a Constitution save against your strike. On a failure, its speed is reduced by 10 feet for one round.</description>
         </sheet>
         <rules>
             <stat name="zipper gun:dice:amount" value="1" bonus="base" />
@@ -155,10 +155,10 @@
     <element name="Zipper Shoes" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRICITY_MODELLERI_ZIPPER_ZIPPER_SHOES">
         <compendium display="false" />
         <description>
-            <p>Her ne zaman birisi 5 feetine girerse, reaksiyondan birisi tarafından ele geçirilmemiş 5 feetindeki bir yere aop tetiklemeden hızlıca hareket edebilirsin ve 20 feetinde kalan birisi varsa reaksiyonunun devamı olarak silahlı saldırı uygulayabilirsin.(Silahlı saldırın eğer electricity silahın tarafından gerçekleşmişse aynı etkileri uygular.) Hareket hızı değerin 5 artar.</p>
+            <p>Whenever a creature comes within 5 feet of you, you can use your reaction to quickly move to an unoccupied space within 5 feet of you without provoking opportunity attacks, and if a creature is within 20 feet of you, you can make a weapon attack against it as part of that reaction. (If the weapon attack is made with your Electricity weapon, it applies the same effects.) Your speed increases by 5 feet.</p>
         </description>
-        <sheet action="Reakisyon">
-            <description>Her ne zaman birisi 5 feetine girerse, reaksiyondan birisi tarafından ele geçirilmemiş {{zipper shoes:amount}} feetindeki bir yere aop tetiklemeden hızlıca hareket edebilirsin ve {{zipper shoes:attack range:amount}} feetinde kalan birisi varsa reaksiyonunun devamı olarak silahlı saldırı uygulayabilirsin.(Silahlı saldırın eğer electricity silahın tarafından gerçekleşmişse aynı etkileri uygular.)</description>
+        <sheet action="Reaction">
+            <description>Whenever a creature comes within 5 feet of you, you can use your reaction to quickly move to an unoccupied space within {{zipper shoes:amount}} feet of you without provoking opportunity attacks, and if a creature is within {{zipper shoes:attack range:amount}} feet of you, you can make a weapon attack against it as part of that reaction. (If the weapon attack is made with your Electricity weapon, it applies the same effects.)</description>
         </sheet>
         <rules>
             <stat name="speed:misc" value="5" />
@@ -168,14 +168,14 @@
     </element>
     <element name="Blaster" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRCITY_MODELLERI_BLASTER">
         <compendium display="false" />
-        <supports>Electricity Modelleri</supports>
+        <supports>Electricity Models</supports>
         <description>
-            <p>Ekipmanlarını elektriğin patlayıcılığı ile dizayn etmişsindir. Alttaki özelliklere sahip olursun:</p>
-            <p><strong>Blaster Gun:</strong> Mermin hedefe isabet ettikten sonra patlayarak hedefi merkez alacak şekilde, isabet alan kişi dahil, 10 feetindeki herkesi dexterity saving throw atmaya zorlar, geçemeyenlere 1d8 elektrik hasarı verir, geçenler hasarın sadece yarısını alır. Metal zırh giyenler hasarın iki katını alırlar.</p>
-            <p><strong>Blaster Shoes:</strong> Sana karşı yapılan yakın menzilli saldırıya reaksiyon alarak; elektrikler ayakkabından patlayarak çıkar ve zıplayarak 15 feet mesafende ele geçirilmemiş bir yere doğru  inersin. Patlamanın 10 feetinde  kalanlar dexterity saving throw atmaya zorlanır, geçemezlerse 1d8 elektrik hasarı alırlar. Metal zırh giyenler hasarın iki katını alırlar.</p>
+            <p>You have designed your equipment around the explosive power of electricity. You gain the following features:</p>
+            <p><strong>Blaster Gun:</strong> When your bullet hits its target, it explodes, forcing everyone within 10 feet of the target, including the target, to make a Dexterity saving throw. Those who fail take 1d8 lightning damage, and those who succeed take half as much. Creatures wearing metal armor take double damage.</p>
+            <p><strong>Blaster Shoes:</strong> When a creature makes a melee attack against you, you can use your reaction to make electricity burst out of your shoes, launching you to land in an unoccupied space within 15 feet of you. Creatures within 10 feet of the blast must make a Dexterity saving throw, taking 1d8 lightning damage on a failure. Creatures wearing metal armor take double damage.</p>
         </description>
-        <sheet usage="Electricity Modelleri">
-            <description>Ekipmanlarını elektriğin patlayıcılığı ile dizayn etmişsindir.</description>
+        <sheet usage="Electricity Models">
+            <description>You have designed your equipment around the explosive power of electricity.</description>
         </sheet>
         <rules>
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRICITY_MODELLERI_BLASTER_BLASTER_GUN" />
@@ -185,10 +185,10 @@
     <element name="Blaster Gun" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRICITY_MODELLERI_BLASTER_BLASTER_GUN">
         <compendium display="false" />
         <description>
-            <p>Mermin hedefe isabet ettikten sonra patlayarak hedefi merkez alacak şekilde 10 feetindeki herkesi dexterity saving throw atmaya zorlar, geçemeyenlere 1d10 elektrik hasarı verir geçenler hasarın sadece yarısını alır. Metal zırh giyenler hasarın iki katını alırlar.</p>
+            <p>When your bullet hits its target, it explodes, forcing everyone within 10 feet of the target to make a Dexterity saving throw. Those who fail take 1d10 lightning damage, and those who succeed take half as much. Creatures wearing metal armor take double damage.</p>
         </description>
         <sheet>
-            <description>Mermin hedefe isabet ettikten sonra patlayarak hedefi merkez alacak şekilde {{blaster gun:range:amount}} feetindeki herkesi dexterity saving throw atmaya zorlar, geçemeyenlere {{blaster gun:dice:amount}}d10 elektrik hasarı verir geçenler hasarın sadece yarısını alır. Metal zırh giyenler hasarın iki katını alırlar.</description>
+            <description>When your bullet hits its target, it explodes, forcing everyone within {{blaster gun:range:amount}} feet of the target to make a Dexterity saving throw. Those who fail take {{blaster gun:dice:amount}}d10 lightning damage, and those who succeed take half as much. Creatures wearing metal armor take double damage.</description>
         </sheet>
         <rules>
             <stat name="blaster gun:dice:amount" value="1" bonus="base" />
@@ -198,10 +198,10 @@
     <element name="Blaster Shoes" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRICITY_MODELLERI_BLASTER_BLASTER_SHOES">
         <compendium display="false" />
         <description>
-            <p>Sana karşı yapılan yakın menzilli saldırıya reaksiyon alarak; elektrikler ayakkabından patlayarak çıkar ve zıplayarak 15 feet mesafende ele geçirilmemiş bir yere doğru  inersin. Patlamanın 10 feetinde  kalanlar dexterity saving throw atmaya zorlanır, geçemezlerse 1d8 elektrik hasarı alırlar. Metal zırh giyenler hasarın iki katını alırlar.</p>
+            <p>When a creature makes a melee attack against you, you can use your reaction to make electricity burst out of your shoes, launching you to land in an unoccupied space within 15 feet of you. Creatures within 10 feet of the blast must make a Dexterity saving throw, taking 1d8 lightning damage on a failure. Creatures wearing metal armor take double damage.</p>
         </description>
-        <sheet action="Reaksiyon">
-            <description>Sana karşı yapılan yakın menzilli saldırıya reaksiyon alarak; elektrikler ayakkabından patlayarak çıkar ve zıplayarak 15 feet mesafende ele geçirilmemiş bir yere doğru  inersin. Patlamanın {{blaster shoes:range:amount}} feetinde  kalanlar dexterity saving throw atmaya zorlanır, geçemezlerse {{blaster shoes:dice:amount}}d8 elektrik hasarı alırlar. Metal zırh giyenler hasarın iki katını alırlar.</description>
+        <sheet action="Reaction">
+            <description>When a creature makes a melee attack against you, you can use your reaction to make electricity burst out of your shoes, launching you to land in an unoccupied space within 15 feet of you. Creatures within {{blaster shoes:range:amount}} feet of the blast must make a Dexterity saving throw, taking {{blaster shoes:dice:amount}}d8 lightning damage on a failure. Creatures wearing metal armor take double damage.</description>
         </sheet>
         <rules>
             <stat name="blaster shoes:dice:amount" value="1" bonus="base" />
@@ -210,11 +210,11 @@
     </element>
     <element name="Extra Attack" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_EXTRA_ATTACK">
 		<description>
-			<p><em>5. Seviye Artificer Özelliği</em></p>
-			<p>Turunda attack aksiyonu almışsan bir yerine iki kere saldırabilirsin.</p>
+			<p><em>5th-level Artificer feature</em></p>
+			<p>You can attack twice, instead of once, whenever you take the Attack action on your turn.</p>
 		</description>
 		<sheet>
-			<description>Turunda attack aksiyonu almışsan bir yerine iki kere saldırabilirsin.</description>
+			<description>You can attack twice, instead of once, whenever you take the Attack action on your turn.</description>
 		</sheet>
 		<rules>
 			<stat name="extra attack:count" value="2" level="5" bonus="extra attack" />
@@ -222,21 +222,21 @@
 	</element>
     <element name="Electricity-UP!" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRICITY_UP">
         <description>
-            <p><em>9. Seviye Artificer Özelliği</em></p>
-            <p>Elektrik gücün artmasıyla birlikte ekipmanlarının gücü çılgın! seviyeye erişmiştir:
+            <p><em>9th-level Artificer feature</em></p>
+            <p>As your electric power grows, your equipment reaches a crazy! new level of power:
                 <ul>
-                    <li>Electricity ekipmanların ile vermiş olduğun elektrik hasar zarları 1 tane daha artar.(1d8' den 2d8 gibi)</li>
-                    <li>Zipper silahındaki saldırın isabet sonucu sana turunun sonuna kadar kullanabileceğin geçici 5 hareket hızı kazandırır. Turda bir kereliğine, ekstara biriken hareket hızlarından 10 feet tüketip bir kere daha saldırabilirsin.</li>
-                    <li>Zipperdaki ayakkabı yeteneği 5 feet atılmadan 10 feete çıkar ve atış menzili 20 yerine 30 olur.</li>
-                    <li>Blaster silahındaki 10 feet yarıçaplık patlama 15 feete çıkar. Patlama sonrası manyetik çekim oluşur ve alan con save geçemeyenler için difficult terrain sayılır, metal zırh giyenler dezavantajlı saving throw atarlar.</li>
-                    <li>Blaster ayakkabasındaki atılma sonucu indiğin yerde oluşturduğun patlama menzili 15 feete genişler.</li>
+                    <li>The lightning damage dice of your Electricity equipment increase by one die (for example, from 1d8 to 2d8).</li>
+                    <li>When an attack from your Zipper gun hits, you gain 5 feet of temporary movement you can use until the end of your turn. Once per turn, you can spend 10 feet of this extra built-up movement to make one more attack.</li>
+                    <li>The dash from your Zipper shoes increases from 5 feet to 10 feet, and its attack range becomes 30 feet instead of 20.</li>
+                    <li>The 10-foot-radius explosion from your Blaster gun increases to 15 feet. After the explosion, a magnetic pull forms, and the area counts as difficult terrain for creatures that fail a Constitution save. Creatures wearing metal armor make this saving throw with disadvantage.</li>
+                    <li>The range of the explosion you create where you land after a Blaster shoes dash increases to 15 feet.</li>
                 </ul>
             </p>
         </description>
         <sheet>
-            <p>Zipper ve blaster modların yeni bir seviyeye erişmiştir:
-            • Zipper silahındaki saldırın isabet sonucu sana turunun sonuna kadar kullanabileceğin geçici 5 hareket hızı kazandırır. Turda bir kereliğine, ekstara biriken hareket hızlarından 10 feet tüketip bir kere daha saldırabilirsin.
-            • Blaster silahının patlaması sonrası manyetik çekim oluşur ve alan con save geçemeyenler için difficult terrain sayılır, metal zırh giyenler dezavantajlı saving throw atarlar.</p>
+            <p>Your Zipper and Blaster modes have reached a new level:
+            • When an attack from your Zipper gun hits, you gain 5 feet of temporary movement you can use until the end of your turn. Once per turn, you can spend 10 feet of this extra built-up movement to make one more attack.
+            • After your Blaster gun's explosion, a magnetic pull forms, and the area counts as difficult terrain for creatures that fail a Constitution save. Creatures wearing metal armor make this saving throw with disadvantage.</p>
         </sheet>
         <rules>
            <stat name="blaster gun:dice:amount" value="2" bonus="base" />
@@ -251,44 +251,44 @@
     <element name="Electro World" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_WORLD">
         <description>
         <compendium display="false" />
-        <supports>Electricity Modelleri</supports>
-            <p><em>15. Seviye Artificer Özelliği</em></p>
-            <p>Elektrik bir kan gibi içine işlemiştir. Hücrelerinde elektriğin büyüsü akar.
-            •Lightning damage immuntysi kazanırsın.
-            •30 feet uçma hızına sahip olursun.</p>
-            <p class="indent"><strong><em>Zipper:</em></strong> Dolup taşan gücün tıpkı yerinde duramaz ve etrafa bulaşır!</p>
-            <p style="text-indent: -1em; margin-left: 1em"><strong>Zipper Gun:</strong> Gerçekleştirmiş olduğun electricity weaponlı saldırılar ekstradan rakibin 30 feetinde birisi varsa ona da seker ve AC sini geçersen 3d8 yıldırım hasar verir. Eğer sonraki hedefinde 30 feetinde birisi varsa ona da bu saldırı seker ve onun  da AC'sini geçersen o da 3d8 hasar alır. (Sekme sayısı maksimumu 2'dir).</p>
-            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Zipper Shoes:</strong>Zıplaman artık ekstradan 100 feetten duyulan bir 2d6 thunder damage sahiptir hem inerken hem zıplarken. Etki çapı 30 feet olur ve indigin yerdekiler CON save geçemezlerse o tur boyunca reaksiyon gösteremezler; aksiyon veya bonus aksiyonlarından sadece bir tanesini kullanabilirler.</p>
-            <p class="indent"><strong><em>Blaster:</em></strong> Zaptedilemez gücün etrafını havaya uçurmak için hazır ve nazır!</p>
-            <p style="text-indent: -1em; margin-left: 1em"><strong>Blaster Gun:</strong> Saldırın sonucunda gerçekleşen alan etkili patlamalar, bulaştıkları ana hedefin dışndaki rakiplere de bulaşır ve onlarda da tekrar bir patlama gerçekleştirir. Gerçekleşen patlama hasarı bir önceki hasar zarının daha az hasar zarı deperine sahiptir.  Patlama merkez olarak patlamış kişilerde turun sonuna kadar tekrardan patlamaz. Hasar ilk patlama için 2d8 sonrasında; 2d6//1d10//1d8//1d6//1d4 şeklinde azalır. 1d4 ten sonra patlama tekrardan gerçekleşmez.</p>
-            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Zipper Shoes:</strong> Zıplaman artık ekstradan 100 feetten duyulan bir 2d6 thunder damage sahiptir hem inerken hem zıplarken. Etki çapı 30 feet olur ve indigin yerdekiler CON save geçemezlerse o tur boyunca reaksiyon gösteremezler; aksiyon veya bonus aksiyonlarından sadece bir tanesini kullanabilirler.</p>
+        <supports>Electricity Models</supports>
+            <p><em>15th-level Artificer feature</em></p>
+            <p>Electricity has seeped into you like blood. The magic of electricity flows through your cells.
+            • You gain immunity to lightning damage.
+            • You gain a flying speed of 30 feet.</p>
+            <p class="indent"><strong><em>Zipper:</em></strong> Your overflowing power can't stay still and spreads all around!</p>
+            <p style="text-indent: -1em; margin-left: 1em"><strong>Zipper Gun:</strong> If there is another creature within 30 feet of your target, your Electricity weapon attacks also bounce to it, and if you beat its AC, it takes 3d8 lightning damage. If there is another creature within 30 feet of that next target, the attack bounces to it as well, and if you beat its AC, it also takes 3d8 damage. (The maximum number of bounces is 2.)</p>
+            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Zipper Shoes:</strong> Your jumps now deal an extra 2d6 thunder damage that can be heard from 100 feet away, both when you jump and when you land. The area of effect becomes 30 feet, and creatures where you land that fail a Constitution save can't take reactions that round and can use only one of their action or bonus action.</p>
+            <p class="indent"><strong><em>Blaster:</em></strong> Your unstoppable power is ready and waiting to blow everything around you sky-high!</p>
+            <p style="text-indent: -1em; margin-left: 1em"><strong>Blaster Gun:</strong> The area explosions from your attacks also spread to enemies other than the main target, setting off another explosion on them. Each new explosion's damage die is one step lower than the previous one. A creature that was the center of an explosion doesn't explode again until the end of the turn. The damage is 2d8 for the first explosion, then decreases as 2d6 // 1d10 // 1d8 // 1d6 // 1d4. After 1d4, no further explosions occur.</p>
+            <p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Zipper Shoes:</strong> Your jumps now deal an extra 2d6 thunder damage that can be heard from 100 feet away, both when you jump and when you land. The area of effect becomes 30 feet, and creatures where you land that fail a Constitution save can't take reactions that round and can use only one of their action or bonus action.</p>
         </description>
-        <sheet display="false" />  
-        <rules>  
-            <stat name="speed:fly:" value="30" bonus="base" />
+        <sheet display="false" />
+        <rules>
+            <stat name="speed:fly" value="30" bonus="base" />
             <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_LIGHTNING" />
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_WORLD_ZIPPER" requirements="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRCITY_MODELLERI_ZIPPER" />
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_WORLD_BLASTER" requirements="ID_DH_ARCHETYPE_FEATURE_ELECTRO_JUMPER_ELECTRCITY_MODELLERI_BLASTER" />
         </rules>
     </element>
     <element name="Electro World (Zipper)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_WORLD_ZIPPER">
-        <description>Zipper modu aktifken:
-        • <strong>Silah:</strong> Gerçekleştirmiş olduğun electricity weaponlı saldırılar ekstradan rakibin 30 feetinde birisi varsa ona da seker ve AC sini geçersen 3d8 yıldırım hasar verir. Eğer sonraki hedefinde 30 feetinde birisi varsa ona da bu saldırı seker ve onun  da AC'sini geçersen o da 3d8 hasar alır. Sekmeler aynı kişiye geri sekmez.(Sekme sayısı maksimumu 2'dir) 
-        • <strong>Ayakkkabı:</strong> Her bir başarılı sekme sana sonraki turunun başına kadar 10 feet hareket hızı kazandırır.</description>
+        <description>While Zipper mode is active:
+        • <strong>Weapon:</strong> If there is another creature within 30 feet of your target, your Electricity weapon attacks also bounce to it, and if you beat its AC, it takes 3d8 lightning damage. If there is another creature within 30 feet of that next target, the attack bounces to it as well, and if you beat its AC, it also takes 3d8 damage. Bounces can't return to the same creature. (The maximum number of bounces is 2.)
+        • <strong>Shoes:</strong> Each successful bounce grants you 10 feet of movement until the start of your next turn.</description>
         <sheet>
-            <description> 
-            • <strong>Silah:</strong> Gerçekleştirmiş olduğun electricity weaponlı saldırılar ekstradan rakibin 30 feetinde birisi varsa ona da seker ve AC sini geçersen 3d8 yıldırım hasar verir. Eğer sonraki hedefinde 30 feetinde birisi varsa ona da bu saldırı seker ve onun  da AC'sini geçersen o da 3d8 hasar alır. Sekmeler aynı kişiye geri sekmez.(Sekme sayısı maksimumu 2'dir) 
-            • <strong>Ayakkkabı:</strong> Her bir başarılı sekme sana sonraki turunun başına kadar 10 feet hareket hızı kazandırır.</description>
+            <description>
+            • <strong>Weapon:</strong> If there is another creature within 30 feet of your target, your Electricity weapon attacks also bounce to it, and if you beat its AC, it takes 3d8 lightning damage. If there is another creature within 30 feet of that next target, the attack bounces to it as well, and if you beat its AC, it also takes 3d8 damage. Bounces can't return to the same creature. (The maximum number of bounces is 2.)
+            • <strong>Shoes:</strong> Each successful bounce grants you 10 feet of movement until the start of your next turn.</description>
         </sheet>
     </element>
     <element name="Electro World (Blaster)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_ELECTRO_WORLD_BLASTER">
-        <description>Blast modu aktifken
-        • <strong>Silah:</strong> Saldırın sonucunda gerçekleşen alan etkili patlamalar, artçıl patlamalar oluşturur. Artçıl patlama, patlamadan hasar almış kişilerde meydana gelir ve artçıl patlamadan kaynaklı yeni artçıl patlama en fazla 1 kere daha oluşabilir.  Artçıl patlama aynı tur içerisinde aynı hedefte terkardan kaynak olarak patlama başlatmaz.  Artçıl patlamaların  15 feet yarıçaplık alana 2d8 hasar verir. 
-        • <strong>Ayakkkabı:</strong> Zıplaman artık ekstradan 100 feetten duyulan bir 2d6 thunder damage sahiptir hem inerken hem zıplarken. Etki çapı 30 feet olur ve indigin yerdekiler DC{{electricity:dc}} Constitution save geçemezlerse  sonraki turlarının başına kadar  paralize sayılırlar.</description>
+        <description>While Blast mode is active:
+        • <strong>Weapon:</strong> The area explosions from your attacks create aftershock explosions. An aftershock occurs on each creature damaged by the explosion, and an aftershock can cause at most 1 more aftershock. An aftershock can't start a new explosion from the same target again in the same turn. Aftershocks deal 2d8 damage in a 15-foot radius.
+        • <strong>Shoes:</strong> Your jumps now deal an extra 2d6 thunder damage that can be heard from 100 feet away, both when you jump and when you land. The area of effect becomes 30 feet, and creatures where you land that fail a DC {{electricity:dc}} Constitution save are paralyzed until the start of their next turn.</description>
         <sheet>
             <description>
-            • <strong>Silah:</strong> Saldırın sonucunda gerçekleşen alan etkili patlamalar, artçıl patlamalar oluşturur. Artçıl patlama, patlamadan hasar almış kişilerde meydana gelir ve artçıl patlamadan kaynaklı yeni artçıl patlama en fazla 1 kere daha oluşabilir.  Artçıl patlama aynı tur içerisinde aynı hedefte terkardan kaynak olarak patlama başlatmaz.  Artçıl patlamaların  15 feet yarıçaplık alana 2d8 hasar verir. 
-            • <strong>Ayakkkabı:</strong> Zıplaman artık ekstradan 100 feetten duyulan bir 2d6 thunder damage sahiptir hem inerken hem zıplarken. Etki çapı 30 feet olur ve indigin yerdekiler DC{{electricity:dc}} Constitution save geçemezlerse  sonraki turlarının başına kadar  paralize sayılırlar.</description>
+            • <strong>Weapon:</strong> The area explosions from your attacks create aftershock explosions. An aftershock occurs on each creature damaged by the explosion, and an aftershock can cause at most 1 more aftershock. An aftershock can't start a new explosion from the same target again in the same turn. Aftershocks deal 2d8 damage in a 15-foot radius.
+            • <strong>Shoes:</strong> Your jumps now deal an extra 2d6 thunder damage that can be heard from 100 feet away, both when you jump and when you land. The area of effect becomes 30 feet, and creatures where you land that fail a DC {{electricity:dc}} Constitution save are paralyzed until the start of their next turn.</description>
         </sheet>
     </element>
 </elements>

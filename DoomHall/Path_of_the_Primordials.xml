@@ -4,14 +4,14 @@
     <info>
 		<name>Path of the Primordials</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
-			<file name="Path_of_the_Primodials.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Path_of_the_Primordials.xml" />
+		<update version="1.1">
+			<file name="Path_of_the_Primordials.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Path_of_the_Primordials.xml" />
 		</update>
 	</info>
     <element name="Path of the Primordials" type="Archetype" source="DOOM HALL" id="ID_DH_ARCHETYPE_PATH_OF_THE_PRIMORDIALS">
         <supports>Primal Path</supports>
         <description>
-            <p>Elementellerin öfkesini, gazabını ve bilgeiğini taşıyan primordail barbar, diğer barbarların aksine öfkesini evrenin en temel elementleriyle yönlendirmeyi öğrenir.</p>
+            <p>Carrying the fury, wrath, and wisdom of the elementals, the primordial barbarian, unlike other barbarians, learns to channel their rage through the most fundamental elements of the universe.</p>
             <div element="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE" />
             <div element="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_PRIMORDIAL_KNOWLODGE" />
             <div element="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_WARD" />
@@ -29,16 +29,16 @@
     </element>
     <element name="Elemental Rage" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE">
         <description>
-            <p>3. seviyede yolundan gideceğin elementi seçersin. Her ne zaman rage geçirirsen  seçmiş olduğun elementin güçlendirmesini kazanırsın. 6 ve 11. seviyelerde yeni bir element daha seçersin.</p>
-            <p class="indent"><b><i>Fire:</i></b> Rage geçirdiğin an ateş hasarına karşı direnç kazanırsın, 5 feetinde bulunanlar etrafına saçmış olduğun ateşlerden kaçınmak için Dexterity saving throw atarlar. Geçemezlerse barbar levelin kadar hasar alırlar, geçerlerse hasarın yarısını alırlar. Yapacağın saldırılar ekstradan 1d8 ateş hasarı uygular.</p>
-            <p class="indent"><b><i>Air:</i></b> Rage geçirdiğin an thunder hasarına karşı direnç kazanırsın ve hareket hızı değerin 10 artar. 15 feetindekiler Strength saving throw atmaya zorlanırlar, geçemedikleri takdirde 5 feet geriye itilip prone duruma düşerler. Geçerlerse sadece 5 feet geriye itilirler.</p>
-            <p class="indent"><b><i>Lightning:</i></b> Rage geçirdiğin an lightning hasarına karşı direnç kazanırsın. 5 feetindekiler senden dışarı çıkan yıldırıma karşı Constitution save atarlar geçemezlerse sonraki turlarının başına kadar stun olurlar. Metal eşya kuşanan kişiler stun yerine paralize olurlar.</p>
-            <p class="indent"><b><i>Cold:</i></b> Rage geçirdiğin an cold hasarına karşı direnç kazanırsın ve buz tabanlı zeminler senin için difficult terrain sayılmaz. Merkezi sen olucak şekilde 10 feetine kadar uzanan bir buz yeri kaplar ve bu alan difficult terrain sayılır, alan seninle birlikte hareket eder. Bu alan su gibi yapıları da donduracağından üzerinde yürünebilir bir zemin oluşabilir. Yapacağın saldırılar ekstradan 1d6 soğuk hasarı uygular.</p>
-            <p class="indent"><b><i>Earth:</i></b> Rage geçirdiğin an AC değerin 5 feetindeki düşman sayısı başına 1 artar. Her tur başında barbar levelin/3 kadar temporary hp kazanırsın. Poison hasarına karşı resistance kazanırsın. Saldırıların ekstradan force hasar türünde 1d6 hasar uygular.</p>
-            <p class="indent">Eğer ki rageiniz saving throw attırıyorsa, saving throw DC'niz 8 + profciency bonusunuz + constitution modifier değeriniz kadardır.</p>
+            <p>At 3rd level, you choose the element whose path you will follow. Whenever you rage, you gain the empowerment of your chosen element. At 6th and 11th level, you choose another element.</p>
+            <p class="indent"><b><i>Fire:</i></b> When you rage, you gain resistance to fire damage, and creatures within 5 feet of you make a Dexterity saving throw to avoid the flames you scatter around you. On a failure, they take damage equal to your barbarian level; on a success, they take half as much. Your attacks deal an extra 1d8 fire damage.</p>
+            <p class="indent"><b><i>Air:</i></b> When you rage, you gain resistance to thunder damage and your speed increases by 10 feet. Creatures within 15 feet of you must make a Strength saving throw. On a failure, they are pushed 5 feet back and knocked prone. On a success, they are only pushed 5 feet back.</p>
+            <p class="indent"><b><i>Lightning:</i></b> When you rage, you gain resistance to lightning damage. Creatures within 5 feet of you make a Constitution saving throw against the lightning bursting out of you. On a failure, they are stunned until the start of their next turn. Creatures wearing metal items are paralyzed instead of stunned.</p>
+            <p class="indent"><b><i>Cold:</i></b> When you rage, you gain resistance to cold damage, and icy ground doesn't count as difficult terrain for you. Ice covers the ground in a 10-foot radius centered on you; this area is difficult terrain and moves with you. Because the area also freezes things like water, it can form a surface that can be walked on. Your attacks deal an extra 1d6 cold damage.</p>
+            <p class="indent"><b><i>Earth:</i></b> When you rage, your AC increases by 1 for each enemy within 5 feet of you. At the start of each turn, you gain temporary hit points equal to your barbarian level / 3. You gain resistance to poison damage. Your attacks deal an extra 1d6 force damage.</p>
+            <p class="indent">If your rage forces a saving throw, your saving throw DC equals 8 + your proficiency bonus + your Constitution modifier.</p>
         </description>
         <sheet action="Rage">
-            <description>Rage geçirdiğin zaman elementinin gücünü açığa çıkarırsın.</description>
+            <description>When you rage, you unleash the power of your element.</description>
         </sheet>
         <rules>
             <select type="Archetype Feature" name="Elementral Rage (Level 3)" supports="Primordials Elemental Rage" level="3" />
@@ -53,35 +53,35 @@
 			<stat name="earth rage:count" value="4" level="12" bonus="base" />
 			<stat name="earth rage:count" value="5" level="15" bonus="base" />
 			<stat name="earth rage:count" value="6" level="18" bonus="base" />
-            <stat name="fire rage:dice:amount" value="1" bonus="base" />  
-            <stat name="air rage:dice:amount" value="1" bonus="base" />    
-            <stat name="lightning rage:dice:amount" value="1" bonus="base" />  
+            <stat name="fire rage:dice:amount" value="1" bonus="base" />
+            <stat name="air rage:dice:amount" value="1" bonus="base" />
+            <stat name="lightning rage:dice:amount" value="1" bonus="base" />
             <stat name="cold rage:dice:amount" value="1" bonus="base" />
-            <stat name="earth rage:dice:amount" value="1" bonus="base" />  
+            <stat name="earth rage:dice:amount" value="1" bonus="base" />
         </rules>
     </element>
-    
+
     <!-- elemental rage supports -->
     <element name="Fire" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE_FIRE">
         <supports>Primordials Elemental Rage</supports>
         <description>
-            <p>Rage geçirdiğin an ateş hasarına karşı direnç kazanırsın, 5 feetinde bulunanlar etrafına saçmış olduğun ateşlerden kaçınmak için Dexterity saving throw atarlar. Geçemezlerse barbar levelin kadar hasar alırlar, geçerlerse hasarın yarısını alırlar. Yapacağın saldırılar ekstradan 1d8 ateş hasarı uygular.</p>
+            <p>When you rage, you gain resistance to fire damage, and creatures within 5 feet of you make a Dexterity saving throw to avoid the flames you scatter around you. On a failure, they take damage equal to your barbarian level; on a success, they take half as much. Your attacks deal an extra 1d8 fire damage.</p>
         </description>
         <sheet>
-            <description>Rage geçirdiğin an 5 feetinde bulunanlar etrafına saçmış olduğun ateşlerden kaçınmak için DC{{elemental rage:dc}} Dexterity saving throw atarlar. Geçemezlerse {{level:barbarian}}  ateş hasarı alırlar, geçerlerse hasarın yarısını alırlar. Yapacağın saldırılar ekstradan {{fire rage:dice:amount}}d8 ateş hasarı uygular.</description>
+            <description>When you rage, creatures within 5 feet of you make a DC {{elemental rage:dc}} Dexterity saving throw to avoid the flames you scatter around you. On a failure, they take {{level:barbarian}} fire damage; on a success, they take half as much. Your attacks deal an extra {{fire rage:dice:amount}}d8 fire damage.</description>
         </sheet>
         <rules>
             <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
         </rules>
     </element>
-    
+
     <element name="Air" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE_AIR">
         <supports>Primordials Elemental Rage</supports>
         <description>
-            <p>Rage geçirdiğin an thunder hasarına karşı direnç kazanırsın ve hareket hızı değerin 10 artar. 15 feetindekiler Strength saving throw atmaya zorlanırlar, geçemedikleri takdirde 5 feet geriye itilip prone duruma düşerler. Geçerlerse sadece 5 feet geriye itilirler.Yapacağın saldırılar ekstradan 1d6 thunder damage uygular.</p>
-        </description>  
+            <p>When you rage, you gain resistance to thunder damage and your speed increases by 10 feet. Creatures within 15 feet of you must make a Strength saving throw. On a failure, they are pushed 5 feet back and knocked prone. On a success, they are only pushed 5 feet back. Your attacks deal an extra 1d6 thunder damage.</p>
+        </description>
         <sheet>
-           <description>Rage geçirdiğin an hareket hızı değerin 10 artar. 15 feetindekiler DC{{elemental rage:dc}} Strength saving throw atmaya zorlanırlar, geçemedikleri takdirde 5 feet geriye itilip prone duruma düşerler. Geçerlerse sadece 5 feet geriye itilirler.Yapacağın saldırılar ekstradan {{air rage:dice:amount}}d6 thunder damage uygular.</description>
+           <description>When you rage, your speed increases by 10 feet. Creatures within 15 feet of you must make a DC {{elemental rage:dc}} Strength saving throw. On a failure, they are pushed 5 feet back and knocked prone. On a success, they are only pushed 5 feet back. Your attacks deal an extra {{air rage:dice:amount}}d6 thunder damage.</description>
         </sheet>
         <rules>
            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
@@ -92,10 +92,10 @@
     <element name="Lightning" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE_LIGHTNING">
         <supports>Primordials Elemental Rage</supports>
         <description>
-            <p>Rage geçirdiğin an lightning hasarına karşı direnç kazanırsın. 5 feetindekiler senden dışarı çıkan yıldırıma karşı Constitution save atarlar geçemezlerse sonraki turlarının başına kadar stun olurlar. Metal eşya kuşanan kişiler stun yerine paralize olurlar.</p>
+            <p>When you rage, you gain resistance to lightning damage. Creatures within 5 feet of you make a Constitution saving throw against the lightning bursting out of you. On a failure, they are stunned until the start of their next turn. Creatures wearing metal items are paralyzed instead of stunned.</p>
         </description>
         <sheet>
-            <description>Rage geçirdiğin an 5 feetindekiler senden dışarı çıkan yıldırıma karşı DC{{elemental rage:dc}} Constitution save atarlar geçemezlerse sonraki turlarının başına kadar stun olurlar. Metal eşya kuşanan kişiler stun yerine paralize olurlar.Yapacağın saldırılar ekstradan {{lightning rage:dice:amount}}d6 lightning damage uygular.</description>
+            <description>When you rage, creatures within 5 feet of you make a DC {{elemental rage:dc}} Constitution saving throw against the lightning bursting out of you. On a failure, they are stunned until the start of their next turn. Creatures wearing metal items are paralyzed instead of stunned. Your attacks deal an extra {{lightning rage:dice:amount}}d6 lightning damage.</description>
         </sheet>
         <rules>
            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
@@ -105,10 +105,10 @@
     <element name="Cold" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE_COLD">
         <supports>Primordials Elemental Rage</supports>
         <description>
-            <p>Rage geçirdiğin an cold hasarına karşı direnç kazanırsın ve buz tabanlı zeminler senin için difficult terrain sayılmaz. Merkezi sen olucak şekilde 10 feetine kadar uzanan bir buz yeri kaplar ve bu alan difficult terrain sayılır, alan seninle birlikte hareket eder. Bu alan su gibi yapıları da donduracağından üzerinde yürünebilir bir zemin oluşabilir. Yapacağın saldırılar ekstradan 1d6 soğuk hasarı uygular.</p>
+            <p>When you rage, you gain resistance to cold damage, and icy ground doesn't count as difficult terrain for you. Ice covers the ground in a 10-foot radius centered on you; this area is difficult terrain and moves with you. Because the area also freezes things like water, it can form a surface that can be walked on. Your attacks deal an extra 1d6 cold damage.</p>
         </description>
         <sheet>
-            <description>Rage geçirdiğin merkezi sen olucak şekilde 10 feetine kadar uzanan bir buz yeri kaplar ve bu alan difficult terrain sayılır, alan seninle birlikte hareket eder. Bu alan su gibi yapıları da donduracağından üzerinde yürünebilir bir zemin oluşabilir. Buz tabanlı zeminler senin için difficult terrain sayılmaz.  Yapacağın saldırılar ekstradan {{cold rage:dice:amount}}d6 soğuk hasarı uygular.</description>
+            <description>When you rage, ice covers the ground in a 10-foot radius centered on you; this area is difficult terrain and moves with you. Because the area also freezes things like water, it can form a surface that can be walked on. Icy ground doesn't count as difficult terrain for you. Your attacks deal an extra {{cold rage:dice:amount}}d6 cold damage.</description>
         </sheet>
         <rules>
            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
@@ -118,10 +118,10 @@
     <element name="Earth" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE_EARTH">
         <supports>Primordials Elemental Rage</supports>
         <description>
-            <p>Rage geçirdiğin an AC değerin 5 feetindeki düşman sayısı başına 1 artar. Her tur başında barbar levelin/3 kadar temporary hp kazanırsın. Poison hasarına karşı resistance kazanırsın. Saldırıların ekstradan force hasar türünde 1d6 hasar uygular.</p>
+            <p>When you rage, your AC increases by 1 for each enemy within 5 feet of you. At the start of each turn, you gain temporary hit points equal to your barbarian level / 3. You gain resistance to poison damage. Your attacks deal an extra 1d6 force damage.</p>
         </description>
         <sheet>
-            <description>Rage geçirdiğin an AC değerin 5 feetindeki düşman sayısı başına 1 artar. Her tur başında barbar {{earth rage:count}} temporary hp kazanırsın. Saldırıların ekstradan force hasar türünde {{earth rage:dice:amount}}d6 hasar uygular.</description>
+            <description>When you rage, your AC increases by 1 for each enemy within 5 feet of you. At the start of each turn, you gain {{earth rage:count}} temporary hit points. Your attacks deal an extra {{earth rage:dice:amount}}d6 force damage.</description>
         </sheet>
         <rules>
            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
@@ -130,7 +130,7 @@
 
     <element name="Primordial Knowlodge" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_PRIMORDIAL_KNOWLODGE">
         <description>
-            <p>Primordial diline ve nature skilline profciency kazanırsın. Eğer ki bu dil ve skill checklerden en az birisine sahipsen başka bir dil veya barbar skillinde bu hakkı kullanabilirsin.</p>
+            <p>You gain proficiency in the Primordial language and the Nature skill. If you already have this language or skill, you can use this choice on another language or barbarian skill instead.</p>
         </description>
         <sheet display="false" />
         <rules>
@@ -141,24 +141,24 @@
 
     <element name="Elemental Ward" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_WARD">
         <description>
-            <p>Eğer ki öğrenmiş olduğun element türünde hasar vuran bir etkene karşı saving throw atarsan, reaksiyonunu harcayarak hasarı yarılayabilirsin, eğer ki saving throwu geçmişsen hasar almazsın. İstersen kendin yerine 30 feetinde bulunan bir başkası üzerinde raksiyonunu harcayarak bu özelliği kullanabilirsin.</p>
+            <p>When you make a saving throw against an effect that deals damage of an element type you have learned, you can use your reaction to halve the damage, and if you succeed on the saving throw, you take no damage. If you wish, you can use your reaction to use this feature on another creature within 30 feet of you instead of yourself.</p>
         </description>
-        <sheet action="Reaksiyon">
-            <description>Eğer ki öğrenmiş olduğun element türünde hasar vuran bir etkene karşı saving throw atarsan, reaksiyonunu harcayarak hasarı yarılayabilirsin, eğer ki saving throwu geçmişsen hasar almazsın. İstersen kendin yerine 30 feetinde bulunan bir başkası üzerinde raksiyonunu harcayarak bu özelliği kullanabilirsin.</description>
+        <sheet action="Reaction">
+            <description>When you make a saving throw against an effect that deals damage of an element type you have learned, you can use your reaction to halve the damage, and if you succeed on the saving throw, you take no damage. If you wish, you can use your reaction to use this feature on another creature within 30 feet of you instead of yourself.</description>
         </sheet>
     </element>
 
     <element name="Improved Rage" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE">
         <description>
-            <p>Elementlerin saldırılara eklenen hasar değerleri fazladan bir zar daha kazanır ayrıca öfken açıkken hangi elementin öfkesiyle güçlenmişsen o elemente ait şu ekstralara erşirsin;</p>
-            <p class="indent"><b><i>Fire:</i></b> Her ne zaman bir hedefe saldırırsan, saldırıların hedeflemiş olduğun kişinin arkasına doğru 10 feet konik alana  2d8 ateş hasarı vuran alevler sıçratır.</p>
-            <p class="indent"><b><i>Air:</i></b> Bonus Aksiyondan dash veya disengage alabilirsin. Hareket hızı değerin kadar uçma hızı kazanırsın.</p>
-            <p class="indent"><b><i>Lightning:</i></b> Her ne zaman birisi sana başarılı bir arbede saldırı gerçekleştirirse kişiye 5 lightning hasar geri yansıtırsın. Bu hasar metal zırh veya silah kuşananlar için 8 olur.</p>
-            <p class="indent"><b><i>Cold:</i></b> Hızı azaltılmış rakiplere karşı saldırılarının krit menzili 1 düşer. Kritik bir vuruş gerçkleştirirsen rakip senin sonraki turunun başına kadar incapacitated sayılır.</p>
-            <p class="indent"><b><i>Earth:</i></b> Başarılı saldırıların rakipleri constitution saving throw atmaya zorlar, geçemezlerse sonraki turlarının sonuna kadar stunlanırlar.</p>
+            <p>The elemental damage added to your attacks gains one additional die. In addition, while your rage is active, you gain the following extras depending on which element's rage empowers you:</p>
+            <p class="indent"><b><i>Fire:</i></b> Whenever you attack a target, your attacks splash flames into a 10-foot cone behind the target, dealing 2d8 fire damage.</p>
+            <p class="indent"><b><i>Air:</i></b> You can take the Dash or Disengage action as a bonus action. You gain a flying speed equal to your walking speed.</p>
+            <p class="indent"><b><i>Lightning:</i></b> Whenever a creature hits you with a melee attack, you deal 5 lightning damage back to it. This damage is 8 for creatures wearing metal armor or wielding metal weapons.</p>
+            <p class="indent"><b><i>Cold:</i></b> Your attacks against enemies whose speed has been reduced score a critical hit on a roll 1 lower. If you score a critical hit, the target is incapacitated until the start of your next turn.</p>
+            <p class="indent"><b><i>Earth:</i></b> Your successful attacks force targets to make a Constitution saving throw. On a failure, they are stunned until the end of their next turn.</p>
         </description>
-        <sheet display="false"> 
-            <description> Elementlerin saldırılara eklenen hasar değerleri fazladan bir zar daha kazanır ayrıca öfken açıkken hangi elementin öfkesiyle güçlenmişsen o elemente ait ekstralara erişirsin. Ekstralar seçmiş olduğun element türüne göre belirlenir.</description>
+        <sheet display="false">
+            <description>The elemental damage added to your attacks gains one additional die. In addition, while your rage is active, you gain the extras of whichever element's rage empowers you. The extras depend on the element type you chose.</description>
         </sheet>
         <rules>
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE_FIRE" requirements="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_ELEMENTAL_RAGE_FIRE" />
@@ -169,18 +169,18 @@
         </rules>
     </element>
     <element name="Improved Rage (Fire)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE_FIRE">
-        <description>Her ne zaman bir hedefe saldırırsan, saldırıların hedeflemiş olduğun kişinin arkasına doğru 10 feet konik alana  2d8 ateş hasarı vuran alevler sıçratır.</description>
+        <description>Whenever you attack a target, your attacks splash flames into a 10-foot cone behind the target, dealing 2d8 fire damage.</description>
         <sheet>
-            <description>Her ne zaman bir hedefe saldırırsan, saldırıların hedeflemiş olduğun kişinin arkasına doğru 10 feet konik alana  2d8 ateş hasarı vuran alevler sıçratır.</description>
+            <description>Whenever you attack a target, your attacks splash flames into a 10-foot cone behind the target, dealing 2d8 fire damage.</description>
         </sheet>
         <rules>
             <stat name="fire rage:dice:amount" value="2" bonus="base" />
         </rules>
     </element>
     <element name="Improved Rage (Air)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE_AIR">
-        <description>Bonus Aksiyondan disengage alabilirsin. Hareket hızı değerin kadar uçma hızı kazanırsın.</description>
+        <description>You can take the Disengage action as a bonus action. You gain a flying speed equal to your walking speed.</description>
         <sheet>
-            <description>Bonus Aksiyondan disengage alabilirsin.</description>
+            <description>You can take the Disengage action as a bonus action.</description>
         </sheet>
         <rules>
             <stat name="air rage:dice:amount" value="2" bonus="base" />
@@ -188,27 +188,27 @@
         </rules>
     </element>
     <element name="Improved Rage (Lightning)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE_LIGHTNING">
-        <description>Her ne zaman birisi sana başarılı bir arbede saldırı gerçekleştirirse kişiye 5 lightning hasar geri yansıtırsın. Bu hasar metal zırh veya silah kuşananlar için 8 olur.</description>
+        <description>Whenever a creature hits you with a melee attack, you deal 5 lightning damage back to it. This damage is 8 for creatures wearing metal armor or wielding metal weapons.</description>
         <sheet>
-            <description> Her ne zaman birisi sana başarılı bir arbede saldırı gerçekleştirirse kişiye 5 lightning hasar geri yansıtırsın. Bu hasar metal zırh veya silah kuşananlar için 8 olur.</description>
+            <description>Whenever a creature hits you with a melee attack, you deal 5 lightning damage back to it. This damage is 8 for creatures wearing metal armor or wielding metal weapons.</description>
         </sheet>
         <rules>
             <stat name="lightning rage:dice:amount" value="2" bonus="base" />
         </rules>
     </element>
     <element name="Improved Rage (Cold)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE_COLD">
-        <description>Hızı azaltılmış rakiplere karşı saldırılarının krit menzili 1 düşer. Kritik bir vuruş gerçkleştirirsen rakip senin sonraki turunun başına kadar incapacitated sayılır.</description>
+        <description>Your attacks against enemies whose speed has been reduced score a critical hit on a roll 1 lower. If you score a critical hit, the target is incapacitated until the start of your next turn.</description>
         <sheet>
-            <description>Hızı azaltılmış rakiplere karşı saldırılarının krit menzili 1 düşer. Kritik bir vuruş gerçkleştirirsen rakip senin sonraki turunun başına kadar incapacitated sayılır.</description>
+            <description>Your attacks against enemies whose speed has been reduced score a critical hit on a roll 1 lower. If you score a critical hit, the target is incapacitated until the start of your next turn.</description>
         </sheet>
         <rules>
             <stat name="cold rage:dice:amount" value="2" bonus="base" />
         </rules>
     </element>
     <element name="Improved Rage (Earth)" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_IMPROVED_RAGE_EARTH">
-        <description>Başarılı saldırıların rakipleri constitution saving throw atmaya zorlar, geçemezlerse sonraki turlarının sonuna kadar veya tekrardan hasar alana kadar stunlanırlar.</description>
+        <description>Your successful attacks force targets to make a Constitution saving throw. On a failure, they are stunned until the end of their next turn or until they take damage again.</description>
         <sheet>
-            <description>Başarılı saldırıların rakipleri DC{{elemental rage:dc}} Constitution saving throw atmaya zorlar, geçemezlerse sonraki turlarının sonuna kadar veya tekrardan hasar alana kadar stunlanırlar.</description>
+            <description>Your successful attacks force targets to make a DC {{elemental rage:dc}} Constitution saving throw. On a failure, they are stunned until the end of their next turn or until they take damage again.</description>
         </sheet>
         <rules>
             <stat name="earth rage:dice:amount" value="2" bonus="base" />
@@ -216,10 +216,10 @@
     </element>
     <element name="Soul of the Primordial" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_PRIMORDIALS_SOUL_OF_THE_PRIMORDIAL">
         <description>
-            <p>Tüm element türlerine erişirsin, öfke durumundayken bonus aksiyonundan öfke element tipini değiştirebilirsin</p>
+            <p>You gain access to all element types. While raging, you can use a bonus action to change the element type of your rage.</p>
         </description>
-        <sheet action="Bonus Aksiyon">
-            <description>Öfke durumundayken bonus aksiyonundan öfke element tipini değiştirebilirsin.</description>
+        <sheet action="Bonus Action">
+            <description>While raging, you can use a bonus action to change the element type of your rage.</description>
         </sheet>
         <rules>
             <select type="Archetype Feature" name="Soul of the Primordial (Level 14)" supports="Primordials Elemental Rage" level="14" />
@@ -227,9 +227,3 @@
         </rules>
     </element>
 </elements>
-
-
-
-
-
-   

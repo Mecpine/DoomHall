@@ -4,14 +4,14 @@
     <info>
 		<name>Path of the Unyielding Colossus</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="Path_of_the_Unyielding_Colossus.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Path_of_the_Unyielding_Colossus.xml" />
 		</update>
 	</info>
     <element name="Path of the Unyielding Colossus" type="Archetype" source="DOOM HALL" id="ID_DH_ARCHETYPE_PATH_OF_THE_UNYIELDING_COLOSSUS">
         <supports>Primal Path</supports>
         <description>
-            <p>Elementellerin öfkesini, gazabını ve bilgeiğini taşıyan primordail barbar, diğer barbarların aksine öfkesini evrenin en temel elementleriyle yönlendirmeyi öğrenir.</p>
+            <p>Carrying the fury, wrath, and wisdom of the elementals, the primordial barbarian, unlike other barbarians, learns to channel their rage through the most fundamental elements of the universe.</p>
             <div element="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_UNARMORED_FURY" />
             <div element="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_STEELSKIN" />
             <div element="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_HARD_HEADED" />
@@ -29,11 +29,11 @@
     </element>
     <element name="Unarmored Fury" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_UNARMORED_FURY">
         <description>
-            <p>3. seviyeden itibaren, unarmored saldırının normal hasarı yerine 1d6 hasar vurursun. Bu hasar; 6. seviyede d8, 12. seviyede d10, 18. Seviyede d12 olur.</p>
-            <p class="indent">Unarmored hasarların ekstradan Strength modifierın kadar hasar vurur. Eğer ki saldırı için strength kulanmışsan strength değerin bir yerine iki kere hasar zarı sonucuna eklenir.</p>
+            <p>Starting at 3rd level, your unarmed strikes deal 1d6 damage instead of their normal damage. This becomes a d8 at 6th level, a d10 at 12th level, and a d12 at 18th level.</p>
+            <p class="indent">Your unarmed strikes deal extra damage equal to your Strength modifier. If you used Strength for the attack, your Strength modifier is added to the damage roll twice instead of once.</p>
         </description>
         <sheet>
-            <description>Unarmored saldırının normal hasarı yerine 1d{{unarmored:attack}} hasar vurursun.Unarmored hasarların ekstradan {{proficiency:modifier}} hasar vurur. Eğer ki saldırı için strength kulanmışsan strength değerin bir yerine iki kere hasar zarı sonucuna eklenir.</description>
+            <description>Your unarmed strikes deal 1d{{unarmored:attack}} damage instead of their normal damage. Your unarmed strikes deal an extra {{proficiency:modifier}} damage. If you used Strength for the attack, your Strength modifier is added to the damage roll twice instead of once.</description>
         </sheet>
         <rules>
             <stat name="unarmored:attack" value="6" bonus="base" />
@@ -44,12 +44,12 @@
     </element>
     <element name="Steelskin" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_STEELSKIN">
         <description>
-            <p>Öfken etrafına bir patlama gibi yayılır ve her ne zaman rage durumuna girersen 10 feetinde bulunan kişiler barbar spell save DC'ne (8+STR+Proficiency Bonusun) karşı STR saving throw atmaya zorlanırlar, geçemezlerse barbar levelin kadar hasar alıp, 15 feet geriye yuvarlanırlar ve prone olurlar. Saving throw geçerlerse  veya senden 2 ebat büyüklerse etkilenmezler.</p>
-            <p class="indent">Ragede olduğun süre boyunca AC değerin Strength modifier değerin kadar artar, poision effect ve conditionlara karşı atacağın saving throwlar avantajlı olur ve zehirden yarı hasar alırsın.</p>
+            <p>Your rage bursts out around you like an explosion. Whenever you enter a rage, each creature within 10 feet of you must make a Strength saving throw against your barbarian save DC (8 + your Strength modifier + your proficiency bonus). On a failure, it takes damage equal to your barbarian level, tumbles 15 feet away from you, and is knocked prone. Creatures that succeed on the saving throw, or that are two or more sizes larger than you, are unaffected.</p>
+            <p class="indent">While you are raging, your AC increases by your Strength modifier, you have advantage on saving throws against poison effects and conditions, and you take half damage from poison.</p>
         </description>
         <sheet>
-            <description>Her ne zaman rage durumuna girersen 10 feetinde bulunan kişiler DC {{colossus:dc}} Strength saving throw atmaya zorlanırlar, geçemezlerse {{level:barbarian}} kadar thunder hasar alıp, 15 feet geriye yuvarlanırlar ve prone olurlar. Saving throw geçerlerse  veya senden 2 ebat büyüklerse etkilenmezler.
-            • Ragede olduğun süre boyunca AC değerin {{strength:modifier}} kadar artar, poision effect ve conditionlara karşı atacağın saving throwlar avantajlı olur ve zehirden yarı hasar alırsın.</description>
+            <description>Whenever you enter a rage, each creature within 10 feet of you must make a DC {{colossus:dc}} Strength saving throw. On a failure, it takes {{level:barbarian}} thunder damage, tumbles 15 feet away from you, and is knocked prone. Creatures that succeed on the saving throw, or that are two or more sizes larger than you, are unaffected.
+            • While you are raging, your AC increases by {{strength:modifier}}, you have advantage on saving throws against poison effects and conditions, and you take half damage from poison.</description>
         </sheet>
         <rules>
             <stat name="colossus:dc" value="8"/>
@@ -59,31 +59,31 @@
     </element>
     <element name="Hard-Headed" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_HARD_HEADED">
         <description>
-            <p>6. seviyeden itibaren, rage anında; paralize, stun ya da restrained durumlara düşmemek için atacağın zarlar avantajlı olur. Paralize veya stun efekti altındaysan reaksiyondan avantaj almadan CON saving throw atarak belirtilmiş etkilerden birisinden kurtulmaya çalışabilirsin.</p>
-            <p class="indent">Yumrukların magical sayılır, nonmagical resistanceın üstesinden gelir.</p>
+            <p>Starting at 6th level, while raging, you have advantage on rolls to avoid being paralyzed, stunned, or restrained. If you are paralyzed or stunned, you can use your reaction to make a Constitution saving throw (without advantage) to try to end one of those effects.</p>
+            <p class="indent">Your fists count as magical for the purpose of overcoming resistance to nonmagical attacks.</p>
         </description>
         <sheet>
-            <description>Rage anında; paralize, stun ya da restrained durumlara düşmemek için atacağın zarlar avantajlı olur. Paralize veya stun efekti altındaysan reaksiyondan avantaj almadan CON saving throw atarak belirtilmiş etkilerden birisinden kurtulmaya çalışabilirsin.
-            • Yumrukların magical sayılır, nonmagical resistanceın üstesinden gelir.</description>
-        </sheet> 
+            <description>While raging, you have advantage on rolls to avoid being paralyzed, stunned, or restrained. If you are paralyzed or stunned, you can use your reaction to make a Constitution saving throw (without advantage) to try to end one of those effects.
+            • Your fists count as magical for the purpose of overcoming resistance to nonmagical attacks.</description>
+        </sheet>
     </element>
     <element name="Unleashed Fists" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_UNLEASHED_FISTS">
         <description>
-            <p>Reckless attack kullandığında aksiyonundan attack action aldıysan, attack aksiyonunun parçası olarak fazladan bir kere daha unarmored attack gerçekleştirebilirsin bu turda yalnızca bir kere gerçekleşir.</p>
-            <p class="indent">Unarmored attackların isabet halinde rakipleri 5 feet geri iter. Başarılı unarmored attack sonrası  geri itmiş olduğun rakiplere darbenden hemen sonra olmak kaydıyla ilerlemek hareket hızını tüketmez, reaksiyondan üzerine doğru ilerlediğin rakibe bir kere daha saldırabilirsin.</p>
+            <p>When you use Reckless Attack and take the Attack action, you can make one additional unarmed strike as part of that Attack action. This can happen only once per turn.</p>
+            <p class="indent">Your unarmed strikes push targets 5 feet back on a hit. Right after a successful unarmed strike, moving toward a creature you pushed back doesn't use up your movement, and you can use your reaction to attack the creature you moved toward once more.</p>
         </description>
         <sheet>
-            <description>Reckless attack kullandığında aksiyonundan attack action aldıysan, attack aksiyonunun parçası olarak fazladan bir kere daha unarmored attack gerçekleştirebilirsin bu turda yalnızca bir kere gerçekleşir.
-            • Unarmored attackların isabet halinde rakipleri 5 feet geri iter. Başarılı unarmored attack sonrası  geri itmiş olduğun rakiplere darbenden hemen sonra olmak kaydıyla ilerlemek hareket hızını tüketmez, reaksiyondan üzerine doğru ilerlediğin rakibe bir kere daha saldırabilirsin.</description>
+            <description>When you use Reckless Attack and take the Attack action, you can make one additional unarmed strike as part of that Attack action. This can happen only once per turn.
+            • Your unarmed strikes push targets 5 feet back on a hit. Right after a successful unarmed strike, moving toward a creature you pushed back doesn't use up your movement, and you can use your reaction to attack the creature you moved toward once more.</description>
         </sheet>
     </element>
     <element name="Haymaker" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_COLOSSUS_HAYMAKER">
         <description>
-            <p>Artık 14. seviyeye gelmenle birlikte yumruklarına maruz kalanlar en derinden sarsılırlar.</p>
-            <p class="indent">Birisine karşı gerçekleştirmiş olduğun başarılı unarmored attacklardan sonra rakipler CON saving throw atmaya zorlanır eğer ki geçemezlerse "daze" duruma düşerler. Bu durumdayken kişiler; hareket hızlarının yarısını kaybeder, reaksiyon alamazlar ve konsantrasyon tutamazlar. Bu etki kişilerin turlarının sonuna kadar sürer.</p>
+            <p>Once you reach 14th level, those struck by your fists are shaken to their core.</p>
+            <p class="indent">After you hit a creature with an unarmed strike, it must make a Constitution saving throw. On a failure, it becomes "dazed." While dazed, a creature loses half its speed, can't take reactions, and can't maintain concentration. This effect lasts until the end of the creature's turn.</p>
         </description>
         <sheet>
-            <description>Birisine karşı gerçekleştirmiş olduğun başarılı unarmored attacklardan sonra rakipler CON saving throw atmaya zorlanır eğer ki geçemezlerse "daze" duruma düşerler. Bu durumdayken kişiler; hareket hızlarının yarısını kaybeder, reaksiyon alamazlar ve konsantrasyon tutamazlar. Bu etki kişilerin turlarının sonuna kadar sürer.</description>
+            <description>After you hit a creature with an unarmed strike, it must make a Constitution saving throw. On a failure, it becomes "dazed." While dazed, a creature loses half its speed, can't take reactions, and can't maintain concentration. This effect lasts until the end of the creature's turn.</description>
         </sheet>
     </element>
 </elements>

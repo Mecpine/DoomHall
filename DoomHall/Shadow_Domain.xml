@@ -3,14 +3,14 @@
     <info>
 		<name>Shadow Domain</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="Shadow_Domain.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Shadow_Domain.xml" />
 		</update>
 	</info>
     <element name="Shadow Domain" type="Archetype" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_CLERIC_SHADOW_DOMAIN" >
         <supports>Divine Domain</supports>
         <description>
-            <p>Chaos Domain zihinlere erişmenin, kabusların ve gölgelerin kutsal gücüdür.</p>
+            <p>The Chaos Domain is the divine power of reaching into minds, of nightmares, and of shadows.</p>
             <div element="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_SPELLS" />
             <div element="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_DARK_KNOWLODGE" />
 			<div element="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_SHADE_ESSENCE" />
@@ -33,7 +33,7 @@
 
     <element name="Domain Spells" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_SPELLS">
         <description>
-            <p>Domain büyülerine shadow domain subclass seviyelerine geldiğide erişirsin, nasıl olacağını domain tablondan görebilirsin.</p>
+            <p>You gain access to your domain spells when you reach the listed Shadow Domain levels, as shown on your domain table.</p>
             <h5>Shadow Domain Spells</h5>
             <table>
                 <thead>
@@ -63,13 +63,13 @@
 
     <element name="Dark Knowlodge" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_DARK_KNOWLODGE">
         <description>
-            <p>60 feetlik darkvision kazanırsınız.</p>
-            <p class="indent">Mind Sliver ve chill touch cantripleri her zaman hazır olarak sayılır. Bu büyüler yapıldığında cleric büyüsü olarak yapılır.</p>
-            <p class="indent">Her ne zaman bir büyü üzerinden psişik veya nekrotik hasar verirseniz, zar sonucunda gelen değer 1 ise zarı tekrardan yollayabilirsiniz, yeni yollananlar öncekinin yerini alır.</p>
+            <p>You gain darkvision out to 60 feet.</p>
+            <p class="indent">You always have the mind sliver and chill touch cantrips prepared. When you cast them, they count as cleric spells.</p>
+            <p class="indent">Whenever you deal psychic or necrotic damage with a spell, you can reroll any damage die that rolls a 1, and you must use the new roll.</p>
         </description>
         <sheet>
-            <description>Her ne zaman bir büyü üzerinden psişik veya nekrotik hasar verirseniz, zar sonucunda gelen değer 1 ise zarı tekrardan yollayabilirsiniz, yeni yollananlar öncekinin yerini alır.</description>
-        </sheet>  
+            <description>Whenever you deal psychic or necrotic damage with a spell, you can reroll any damage die that rolls a 1, and you must use the new roll.</description>
+        </sheet>
         <rules>
 			<grant type="Spell" id="ID_WOTC_TCOE_SPELL_MIND_SLIVER" spellcasting="Cleric" />
             <grant type="Spell" id="ID_PHB_SPELL_CHILL_TOUCH" spellcasting="Cleric" />
@@ -79,53 +79,53 @@
 
     <element name="Shade Essence" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_SHADE_ESSENCE">
         <description>
-            <p class="indent">Her ne zaman hasar kaynağı nekrotik veya psişik olan bir cantrip ya da büyüden hasar verirseniz, d6 zarı atarsınız ve zar sonucu 5 veya 6 gelirse etrafınızda süzülen bir gölge özü kazanırsınız. Zar yetenek başına 1 kere atılabilir.</p>
-            <p class="indent">Bu gölge özleri long restler arasında varlığını korur ve öz taşıma kapasiteniz 1+Wisdom modifier değeriniz kadardır ve bunları eylemlerinizde harcayabilirsiniz.</p>
-            <p class="indent">Hastened (3 adet Shade Essence): Shade essence harcamış olduğunuz turunuzda fazladan bir bonus aksiyon alabilirsiniz.</p>
-            <p class="indent">Fortify Spell (2 ye kadar Shade Essence): Büyü yaparken güçlendirerek büyünüzün spell save DC'sini harcadığınız shade essence kadar arttırırsınız.</p>
-            <p class="indent">Replenish (Castlenen Büyü Seviyesi/3 kadar Shade Essence): Büyü yaparken, yapmış olduğunuz büyünün seviyesi/3 kadar shade essence harcayarak harcamış olduğunuz miktarın seviyesinden spell slot elde edebilirsiniz.</p>
+            <p class="indent">Whenever you deal damage with a cantrip or spell whose damage is necrotic or psychic, you roll a d6. On a 5 or 6, you gain a shade essence that floats around you. You can roll only once per ability.</p>
+            <p class="indent">These shade essences last until your next long rest. You can hold a number of essences equal to 1 + your Wisdom modifier, and you can spend them on the following:</p>
+            <p class="indent">Hastened (3 Shade Essences): You can take one extra bonus action on the turn you spend the essences.</p>
+            <p class="indent">Fortify Spell (up to 2 Shade Essences): When you cast a spell, you empower it, increasing its spell save DC by the number of shade essences spent.</p>
+            <p class="indent">Replenish (Shade Essences equal to the spell's level / 3): When you cast a spell, you can spend shade essences equal to the spell's level / 3 to gain a spell slot of a level equal to the amount spent.</p>
         </description>
         <sheet>
-            <description>Her ne zaman hasar kaynağı nekrotik veya psişik olan bir cantrip ya da büyüden hasar verirseniz, d6 zarı atarsınız ve zar sonucu 5 veya 6 gelirse etrafınızda süzülen bir gölge özü kazanırsınız. Zar yetenek başına 1 kere atılabilir.
-            Bu gölge özleri long restler arasında varlığını korur ve öz taşıma kapasiteniz 1+Wisdom modifier değeriniz kadardır ve bunları eylemlerinizde harcayabilirsiniz.
+            <description>Whenever you deal damage with a cantrip or spell whose damage is necrotic or psychic, you roll a d6. On a 5 or 6, you gain a shade essence that floats around you. You can roll only once per ability.
+            These shade essences last until your next long rest. You can hold a number of essences equal to 1 + your Wisdom modifier, and you can spend them on the following:
 
-            <strong>Hastened (3 adet Shade Essence):</strong> Shade essence harcamış olduğunuz turunuzda fazladan bir bonus aksiyon alabilirsiniz.
+            <strong>Hastened (3 Shade Essences):</strong> You can take one extra bonus action on the turn you spend the essences.
 
-            <strong>Fortify Spell (2 ye kadar Shade Essence):</strong> Büyü yaparken güçlendirerek büyünüzün spell save DC'sini harcadığınız shade essence kadar arttırırsınız.
+            <strong>Fortify Spell (up to 2 Shade Essences):</strong> When you cast a spell, you empower it, increasing its spell save DC by the number of shade essences spent.
 
-            <strong>Replenish (Castlenen Büyü Seviyesi/3 kadar Shade Essence):</strong> Büyü yaparken, yapmış olduğunuz büyünün seviyesi/3 kadar shade essence harcayarak harcamış olduğunuz miktarın seviyesinden spell slot elde edebilirsiniz.</description>
+            <strong>Replenish (Shade Essences equal to the spell's level / 3):</strong> When you cast a spell, you can spend shade essences equal to the spell's level / 3 to gain a spell slot of a level equal to the amount spent.</description>
         </sheet>
     </element>
 
     <element name="Channel Divinity: Vampiric Leech" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_CD_VAMPIRIC_LEECH">
         <description>
-            <p>Bonus aksiyondan bir dakika boyunca yapacağınız nekrotik ve psişik saldırılar, vermiş olduğu hasar miktarının yarısı  kadar sizi iyileştirir, aoe hasarlardan yapılan iyileştirme miktarı yarılanır.</p>
-            <p class="indent">Bu özellik yoluyla yapmış olduğunuz iyileştirme miktarının yarısı kadar da isterseniz 60 feetinizde başka birisini iyileştirebilirsiniz.</p>
+            <p>As a bonus action, for 1 minute your necrotic and psychic attacks heal you for half the damage they deal. Healing from area-of-effect damage is halved.</p>
+            <p class="indent">If you wish, you can also heal another creature within 60 feet of you for half the amount you healed through this feature.</p>
         </description>
-        <sheet alt="Vampiric Leech" action="Bonus Aksiyon" usage="Channel Divinty">
-            <description>Bonus aksiyondan bir dakika boyunca yapacağınız nekrotik ve psişik saldırılar, vermiş olduğu hasar miktarının yarısı  kadar sizi iyileştirir, aoe hasarlardan yapılan iyileştirme miktarı yarılanır.
-            Bu özellik yoluyla yapmış olduğunuz iyileştirme miktarının yarısı kadar da isterseniz 60 feetinizde başka birisini iyileştirebilirsiniz.</description>
+        <sheet alt="Vampiric Leech" action="Bonus Action" usage="Channel Divinty">
+            <description>As a bonus action, for 1 minute your necrotic and psychic attacks heal you for half the damage they deal. Healing from area-of-effect damage is halved.
+            If you wish, you can also heal another creature within 60 feet of you for half the amount you healed through this feature.</description>
         </sheet>
     </element>
 
     <element name="Shadow Embrace" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_SHADOW_EMBRACE">
         <description>
-            <p>Etrafını gölgelerden bir alan kaplar ve seni kuşatır. Gölgelerin gücü yapmış olduğun büyülerde sana yardımcı olur, alacağın darbelere karşı seni korur.</p>
-            <p class="indent">Gölge kuşatması 1 dakika boyunca aktif kalır ve long restler arasında 1 kere kullanabilirsin.</p>
-            <p class="indent">Kullanma sayısı 10. seviyede 2, 14. seviyede 3 olur</p>
-            <p class="indent">Bu süre boyunca;</p>
-            <p class="indent">Nekrotik ve psişik hasarların, zarları türünden 1 tane daha kazanır ve nekrotik veya psişik hasar veren saldırıların için yapacağın attack rollerin kritik için gereksinimi 19 sayılır.</p>
-            <p class="indent">Işık ve nekrotik hasar türlerine karşı dayanıklılık kazanırsın. Delme, kesme ve ezme hasar türlerinden alacağın hasar değeri d8 kadar azalır.</p>
-            <p class="indent">Kanalize büyülerin (witch bolt, mind flay, entervetion) sonraki turlarınızda tekrardan aktifleştirmek için gerekli olan aksiyon eylemi yerine bonus aksiyonunuzu harcar.</p>
+            <p>A field of shadows spreads around you and envelops you. The power of the shadows aids your spells and protects you from incoming blows.</p>
+            <p class="indent">The shadow embrace lasts for 1 minute, and you can use it once between long rests.</p>
+            <p class="indent">You can use it twice at 10th level and three times at 14th level.</p>
+            <p class="indent">For the duration:</p>
+            <p class="indent">Your necrotic and psychic damage gains one additional die of its type, and your attack rolls with attacks that deal necrotic or psychic damage score a critical hit on a roll of 19 or higher.</p>
+            <p class="indent">You gain resistance to radiant and necrotic damage. Piercing, slashing, and bludgeoning damage you take is reduced by a d8.</p>
+            <p class="indent">Your channeled spells (witch bolt, mind flay, enervation) use your bonus action instead of your action to activate again on your later turns.</p>
         </description>
-        <sheet action="Bonus Aksiyon" usage="{{shadow embrace:count}}/long rest">
+        <sheet action="Bonus Action" usage="{{shadow embrace:count}}/long rest">
             <description>
-                Etrafını gölgelerden bir alan kaplar ve seni kuşatır. Gölgelerin gücü yapmış olduğun büyülerde sana yardımcı olur, alacağın darbelere karşı seni korur.
-                Gölge kuşatması 1 dakika boyunca aktif kalır ve long restler arasında 1 kere kullanabilirsin.
-                Kullanma sayısı 10. seviyede 2, 14. seviyede 3 olur
-                Nekrotik ve psişik hasarların, zarları türünden 1 tane daha kazanır ve nekrotik veya psişik hasar veren saldırıların için yapacağın attack rollerin kritik için gereksinimi 19 sayılır.
-                Işık ve nekrotik hasar türlerine karşı dayanıklılık kazanırsın. Delme, kesme ve ezme hasar türlerinden alacağın hasar değeri d8 kadar azalır.
-                büyülerin (witch bolt, mind flay, entervetion) sonraki turlarınızda tekrardan aktifleştirmek için gerekli olan aksiyon eylemi yerine bonus aksiyonunuzu harcar.
+                A field of shadows spreads around you and envelops you. The power of the shadows aids your spells and protects you from incoming blows.
+                The shadow embrace lasts for 1 minute, and you can use it once between long rests.
+                You can use it twice at 10th level and three times at 14th level.
+                Your necrotic and psychic damage gains one additional die of its type, and your attack rolls with attacks that deal necrotic or psychic damage score a critical hit on a roll of 19 or higher.
+                You gain resistance to radiant and necrotic damage. Piercing, slashing, and bludgeoning damage you take is reduced by a d8.
+                Your spells (witch bolt, mind flay, enervation) use your bonus action instead of your action to activate again on your later turns.
             </description>
         </sheet>
         <rules>
@@ -138,34 +138,29 @@
     <element name="Potent Spellcasting" type="Archetype Feature" source="Player’s Handbook" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_POTENT_SPELLCASTING">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_CLERIC_DIVINE_STRIKE_OR_POTENT_SPELLCASTING</requirements>
 		<description>
-			<p>8. seviyede itibaren, cleric cantripleri ile vereceğin hasarlara wisdom modifierını eklersin.</p>
+			<p>Starting at 8th level, you add your Wisdom modifier to the damage you deal with cleric cantrips.</p>
 		</description>
 		<sheet>
-			<description>Cleric cantripleri ile vereceğin hasarlara +{{wisdom:modifier}} eklersin.</description>
+			<description>You add +{{wisdom:modifier}} to the damage you deal with cleric cantrips.</description>
 		</sheet>
 	</element>
 
     <element name="Insanity" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_SHADOW_DOMAIN_INSANITY">
         <description>
-            <p>Nekromansi veya psişik  hasar türünden büyüler ile her ne zaman birisine hasar verirseniz,  hasar almış olan kimseler delirmemek için wisdom saving throw atmaya zorlanır.</p>
-            <p class="indent">Geçemezlerse delirmeye yaklaşırlar, her kim delirmeye karşı 1 kere saving throw faillerse frightened condition altında sayılır ve etraflarını karanlık bir aura sarmalar.</p>
-            <p class="indent">Etrafında aura bulunan kişiler 2. kez saving throw faillerseler sizin tarafınızdan charmlanırlar ve zihinlerinin kontrolü size geçer ve turunuzun sonunda zihni ele geçirilmiş kişileri istediğiniz bir hedefe karşı attack aksiyonu alması emredersiniz. Zihin kontrolü, kontrol edilen kişi wisdom saving throw geçene kadar veya 1 dakika boyunca sürer, saving throw geçenler 24 saat boyunca bundan etkilenmezler.</p>
-            <p class="indent">Her ne zaman birisinin kontrolü size geçerse hiçliğin güçleri etrafınızı kuşatır ve; apacağınız psişik ve nekrotik saldırılar dayanıklıklara karşı üstün gelirler.</p>
-            <p class="indent">Eğer ki shadow embrace sahipseniz, shadow embrace dayanıklılıklarının yerine tüm hasar türlerine karşı dayanıklılık kazanırsınız ve shadow formunuz void formuna dönüşür, Void formunuz 2 tur boyunca veya siz unconscious olana kadar aktif kalır, düşmanları deliliğe itelemek turda en fazla 1 kere olabilecek şekilde void formun süresini 1 tur daha uzatır.</p>
+            <p>Whenever you damage someone with a necromancy spell or a spell that deals psychic damage, the damaged creature must make a Wisdom saving throw to avoid going mad.</p>
+            <p class="indent">On a failure, it draws closer to madness. A creature that fails this saving throw once is frightened, and a dark aura surrounds it.</p>
+            <p class="indent">If a creature surrounded by this aura fails the saving throw a second time, it is charmed by you and you take control of its mind. At the end of your turn, you can command the controlled creature to take the Attack action against a target of your choice. The mind control lasts until the controlled creature succeeds on a Wisdom saving throw, or for 1 minute. A creature that succeeds is unaffected by this for 24 hours.</p>
+            <p class="indent">Whenever you take control of someone, the powers of the void surround you, and your psychic and necrotic attacks overcome resistances.</p>
+            <p class="indent">If you have Shadow Embrace, you gain resistance to all damage types instead of the Shadow Embrace resistances, and your shadow form becomes a void form. Your void form lasts for 2 rounds or until you fall unconscious. Driving an enemy to madness extends the void form's duration by 1 round, no more than once per turn.</p>
         </description>
         <sheet>
-            <description>Nekromansi veya psişik  hasar türünden büyüler ile her ne zaman birisine hasar verirseniz,  hasar almış olan kimseler delirmemek için wisdom saving throw atmaya zorlanır.
-                        Geçemezlerse delirmeye yaklaşırlar, her kim delirmeye karşı 1 kere saving throw faillerse frightened condition altında sayılır ve etraflarını karanlık bir aura sarmalar.
-                        Etrafında aura bulunan kişiler 2. kez saving throw faillerseler sizin tarafınızdan charmlanırlar ve zihinlerinin kontrolü size geçer ve turunuzun sonunda zihni ele geçirilmiş kişileri istediğiniz bir hedefe karşı attack aksiyonu alması emredersiniz. Zihin kontrolü, kontrol edilen kişi wisdom saving throw geçene kadar veya 1 dakika boyunca sürer, saving throw geçenler 24 saat boyunca bundan etkilenmezler.
-                        Her ne zaman birisinin kontrolü size geçerse hiçliğin güçleri etrafınızı kuşatır ve;
-                        Yapacağınız psişik ve nekrotik saldırılar dayanıklıklara karşı üstün gelirler.
-                        Eğer ki shadow embrace sahipseniz, shadow embrace dayanıklılıklarının yerine tüm hasar türlerine karşı dayanıklılık kazanırsınız ve shadow formunuz void formuna dönüşür
-                        Void formunuz 2 tur boyunca veya siz unconscious olana kadar aktif kalır, düşmanları deliliğe itelemek turda en fazla 1 kere olabilecek şekilde void formun süresini 1 tur daha uzatır.</description>
+            <description>Whenever you damage someone with a necromancy spell or a spell that deals psychic damage, the damaged creature must make a Wisdom saving throw to avoid going mad.
+                        On a failure, it draws closer to madness. A creature that fails this saving throw once is frightened, and a dark aura surrounds it.
+                        If a creature surrounded by this aura fails the saving throw a second time, it is charmed by you and you take control of its mind. At the end of your turn, you can command the controlled creature to take the Attack action against a target of your choice. The mind control lasts until the controlled creature succeeds on a Wisdom saving throw, or for 1 minute. A creature that succeeds is unaffected by this for 24 hours.
+                        Whenever you take control of someone, the powers of the void surround you, and:
+                        Your psychic and necrotic attacks overcome resistances.
+                        If you have Shadow Embrace, you gain resistance to all damage types instead of the Shadow Embrace resistances, and your shadow form becomes a void form.
+                        Your void form lasts for 2 rounds or until you fall unconscious. Driving an enemy to madness extends the void form's duration by 1 round, no more than once per turn.</description>
         </sheet>
     </element>
 </elements>
-
-
-
-
-            

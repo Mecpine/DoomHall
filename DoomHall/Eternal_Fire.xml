@@ -3,23 +3,23 @@
     <info>
 		<name>Eternal Fire</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
 			<file name="Eternal_Fire.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Eternal_Fire.xml" />
 		</update>
 	</info>
     <element name="Eternal Fire" type="Archetype" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_ETERNAL_FIRE">
         <supports>Sorcerous Origin</supports>
         <description>
-            <p>Celodram'da (Devarnus'un 3. katı) yaşayan bir şeytan tarafından kan bağı sonucu bu güç sana aktarılmıştır. Birden farklı yoldan bu gücü elde edebilecek sen; sana doğarken ruhuna bulaşmıştır ve gücü kanına karışmıştır, annen veya baban olabilir, direkt kendin Celodram'daki bir ruh tarafından da olabilir.</p>
+            <p>This power was passed on to you through a blood bond with a devil that dwells in Celodram (the 3rd layer of Devarnus). You could have gained this power in more than one way: it may have tainted your soul and mixed into your blood when you were born, it may have come from your mother or father, or a soul in Celodram may have given it to you directly.</p>
             <h5>Heir of Eternal Fire</h5>
             <table>
             <thead>
 					<tr><td>d4</td><td>Quirk</td></tr>
 				</thead>
-				<tr><td>1</td><td>Alevin izleri bedenine yansımıştır normalde sıradan bir yanık izi gibi görünen bu izler sen her ne zaman gücünü kullansan Sonsuz Alev'in rengi olan maviye döner.</td></tr>
-				<tr><td>2</td><td>Ruhunda yanmakta olan alev gözlerine yansımıştır ve göz bebeğin siyah bir yuvarlaktan ziyade alev şeklinde mavi renktedir.</td></tr>
-				<tr><td>3</td><td>Sadece senin görebildiğin ve zihninden konuştuğun bir Celodram iblisi vardır.</td></tr>
-				<tr><td>4</td><td> Sonsuz Alev'in soğukluğu ve sıcaklığı bedenine taşınmıştır ve fazla duygu anında cansız objelerle temas ettigin yerler soğur veya sıcaklaşır bunun sonunda ise soğuma anında hafiften bir buzlanma veya ısınıp yumuşama görülebilir.</td></tr>
+				<tr><td>1</td><td>Traces of the flame are etched on your body. These marks look like ordinary burn scars, but whenever you use your power, they turn blue, the color of the Eternal Fire.</td></tr>
+				<tr><td>2</td><td>The flame burning in your soul is reflected in your eyes, and your pupils are blue and shaped like flames rather than black circles.</td></tr>
+				<tr><td>3</td><td>There is a Celodram fiend that only you can see, and you speak with it in your mind.</td></tr>
+				<tr><td>4</td><td>The cold and heat of the Eternal Fire have passed into your body. In moments of strong emotion, objects you touch grow cold or hot, leaving a light frost when they cool or making them soften when they heat up.</td></tr>
             </table>
             <div element="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_COLDFIRE_SPELLS" />
 			<div element="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_PART_OF_ETERNAL_FIRE" />
@@ -36,12 +36,12 @@
 			<grant type="Archetype Feature" id="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_ETERNAL_BODY" level="18" />
         </rules>
     </element>
-    
+
     <element name="Coldfire Spells" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_COLDFIRE_SPELLS" >
         <description>
-            <p><em>1 level Eternal Fire Özelliği</em></p>
-            <p>Her ne zaman bu klastan seviye alırsan Sonsuz Alev tablosunda belirtildiği gibi büyüler kazanırsın. Bu büyüler senin için sorcerer büyüsü olarak sayılır ancak bildiğin spell sayılarından sayılmaz.</p>
-            <p class="indent">Bu özellik ile aldığın büyüyü aynı seviyeden bir başka sorcerer büyüsü ile level atladığında değiştirebilirsin.</p>
+            <p><em>1st-level Eternal Fire feature</em></p>
+            <p>Whenever you gain a level in this class, you gain spells as shown on the Coldfire Spells table. These spells count as sorcerer spells for you, but they don't count against the number of sorcerer spells you know.</p>
+            <p class="indent">Whenever you gain a level, you can replace a spell gained from this feature with another sorcerer spell of the same level.</p>
             <h5 class="caption">Coldfire Spells</h5>
             <table>
 				<thead>
@@ -55,7 +55,7 @@
             </table>
         </description>
         <sheet display="false">
-            <description>Her ne zaman bu klastan seviye alırsan Sonsuz Alev tablosunda belirtildiği gibi büyüler kazanırsın, bu özellik ile aldığın büyüyü aynı seviyeden bir başka sorcerer büyüsü ile level atladığında değiştirebilirsin.</description>
+            <description>Whenever you gain a level in this class, you gain spells as shown on the Coldfire Spells table. Whenever you gain a level, you can replace a spell gained from this feature with another sorcerer spell of the same level.</description>
         </sheet>
         <rules>
             <select type="Spell" name="Additional Spells (Coldfire Spells)" supports="1,(Evocation),(Sorcerer||Warlock)||Hellish Rebuke" level="1" default="ID_PHB_SPELL_HELLISH_REBUKE" spellcasting="Sorcerer" allowReplace="false" />
@@ -71,18 +71,18 @@
             <select type="Spell" name="Additional Spells (Coldfire Spells)" supports="5,(Evocation),(Sorcerer||Cleric)||Flame Strike" level="9" default="ID_PHB_SPELL_FLAME_STRIKE" spellcasting="Sorcerer" allowReplace="false" />
         </rules>
     </element>
-    
+
     <element name="Part of Eternal Fire" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_PART_OF_ETERNAL_FIRE" >
         <description>
-            <p><em>1 level Eternal Fire Özelliği</em></p>
-            <p>Sonsuz alevin gücü içinde büyümeye başlar ve artık bir parçan haline gelir. Bu soğukalevden yanan güç sana savaşmanda yardımcı olur ve bir arbede silahı sindirerek sana hizmetini alevleriyle sunar.</p>
-            <p class="indent">Gücün sana soğuk ve ateş hasarına karşı direnç kazandırır ve iblis diyarına ait olan gücün oraya dair anılarını canlandırarak sana infernal dilini bahşeder. İblis düzleminde bile saygın olan gücün, iblislerle iletişime geçtiğinde charisma checklerine profciency eklemene olanak tanır.</p>
-            <p class="indent">Soğuk alevler bedenini de dirayetli yapmıştır. Her seviye başına HP değerin 1 artar.</p>
-            <p class="indent">Silahın seni savaşta gelecek darbelere karşı daha korunaklı bir hale getirir. Her ne zaman alevlerinle kuşanmış bir silahı kuşanırsan savunma değerine bonus kazanırsın:
-                5-9 levellerde bonus AC değeri +1, 10-15. seviyelerde +2, 16-20. seviyelerde +3 olur.</p>
+            <p><em>1st-level Eternal Fire feature</em></p>
+            <p>The power of the Eternal Fire begins to grow within you and becomes a part of you. This power, burning with coldfire, aids you in battle: it infuses a melee weapon and offers you its service through its flames.</p>
+            <p class="indent">Your power grants you resistance to cold and fire damage, and because it belongs to the fiendish realm, it awakens memories of that place and grants you the Infernal language. Your power is respected even on the fiendish plane, letting you add your proficiency bonus to Charisma checks when you interact with fiends.</p>
+            <p class="indent">The cold flames have also made your body resilient. Your hit point maximum increases by 1 for each level.</p>
+            <p class="indent">Your weapon makes you better protected against blows in battle. Whenever you wield a weapon wreathed in your flames, you gain a bonus to your AC:
+                +1 at levels 5-9, +2 at levels 10-15, and +3 at levels 16-20.</p>
         </description>
         <sheet>
-            <description>Hp değerin sorcerer seviyen başına 1 artar, Ateş ve soğuk hasarına karşı direnç kazanırsın, Infernal dilini öğrenirsin, İblislere karşı olan iletişimlerinde charisma checklerine profciency eklersin. AC değer 5-9 seviyeler arasında +1, 10-15 +2, 16-20 +3 olur.</description>
+            <description>Your hit point maximum increases by 1 per sorcerer level. You gain resistance to fire and cold damage. You learn the Infernal language. You add your proficiency bonus to Charisma checks when interacting with fiends. Your AC bonus is +1 at levels 5-9, +2 at levels 10-15, and +3 at levels 16-20.</description>
         </sheet>
         <rules>
             <stat name="hp" value="level:sorcerer" />
@@ -96,49 +96,49 @@
     </element>
 
     <element name="Consume Life Essence" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_CONSUME_LIFE_ESSENCE" >
-        <description> 
-            <p><em>6 level Eternal Fire Özelliği</em></p>
-            <p>İçinde ruhu bulunan bir ceset sömürebilirsin ve sömürdüğün yaşam özleri gücünü besler, bedenini korur.</p> 
-            <p class="indent">Bonus Aksiyondan birisini sömürdüğünde sorcerer levelin kadar can yenilersin ve artan hpler bir bariyer gibi etrafında kalkan oluşturur. Bariyerler long restler arasında varlığını sürdürür.</p>
-            <p class="indent">Sömürdüğün her bir kişi, sana bir metamagic puanı kazandırır.</p>
-            <p class="indent">Her ne zaman birisinin özünü sömürürsen sonraki tur boyunca attack rolların avantajlı olur.</p>
-            <p class="indent">Long rest arasında yalnızca charisma modifierın kadar kullanabilirsin.(en az 1 olucak şekilde)</p>
+        <description>
+            <p><em>6th-level Eternal Fire feature</em></p>
+            <p>You can drain a corpse that still holds its soul, and the life essences you consume feed your power and protect your body.</p>
+            <p class="indent">When you drain someone as a bonus action, you regain hit points equal to your sorcerer level, and any excess hit points form a shield around you like a barrier. The barriers last until your next long rest.</p>
+            <p class="indent">Each creature you drain grants you one metamagic point.</p>
+            <p class="indent">Whenever you consume someone's essence, you have advantage on attack rolls until the end of your next turn.</p>
+            <p class="indent">You can use this only a number of times equal to your Charisma modifier (minimum of 1) between long rests.</p>
         </description>
-        <sheet action="Bonus Aksiyon" usage="{{life essence:count}}/long rest">
+        <sheet action="Bonus Action" usage="{{life essence:count}}/long rest">
             <description>
-            <p class="indent">• Bonus Aksiyondan birisini sömürdüğünde sorcerer levelin kadar can yenilersin ve artan hpler bir bariyer gibi etrafında kalkan oluşturur. Bariyerler long restler arasında varlığını sürdürür.</p>
-            • Sömürdüğün her bir kişi, sana bir metamagic puanı kazandırır. 
-            • Her ne zaman birisinin özünü sömürürsen sonraki tur boyunca attack rolların avantajlı olur.</description>
+            <p class="indent">• When you drain someone as a bonus action, you regain hit points equal to your sorcerer level, and any excess hit points form a shield around you like a barrier. The barriers last until your next long rest.</p>
+            • Each creature you drain grants you one metamagic point.
+            • Whenever you consume someone's essence, you have advantage on attack rolls until the end of your next turn.</description>
         </sheet>
         <rules>
             <stat name="life essence:count" value="1" bonus="base" />
 			<stat name="life essence:count" value="charisma:modifier" bonus="base" />
         </rules>
     </element>
-    
+
     <element name="Coldfire Wings" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_COLDFIRE_WINGS" >
         <description>
-            <p><em>14 level Eternal Fire Özelliği</em></p>
-            <p>Yanan mavi alevden kanatları bonus aksiyondan çağırabilirsin ve 60 feet uçma hızına sahip olursun.</p>
-            <p class="indent">Bu kanatlar aktif olduğu süre boyunca bonus aksiyondan  disengage alabilirsin.</p>
-            <p class="indent">Kanatlar sen incapacitated, ölene veya bonus aksiyondan kapatana kadar kalırlar.</p>
+            <p><em>14th-level Eternal Fire feature</em></p>
+            <p>As a bonus action, you can summon wings of burning blue flame, gaining a flying speed of 60 feet.</p>
+            <p class="indent">While these wings are active, you can take the Disengage action as a bonus action.</p>
+            <p class="indent">The wings last until you are incapacitated, you die, or you dismiss them as a bonus action.</p>
         </description>
         <sheet action="bonus action">
-            <description>Yanan mavi alevden kanatları bonus aksiyondan çağırabilirsin ve 60 feet uçma hızına sahip olursun. Bu kanatlar aktif olduğu süre boyunca bonus aksiyondan  disengage alabilirsin. Kanatlar sen incapacitated, ölene veya bonus aksiyondan kapatana kadar kalırlar.</description>
+            <description>As a bonus action, you can summon wings of burning blue flame, gaining a flying speed of 60 feet. While these wings are active, you can take the Disengage action as a bonus action. The wings last until you are incapacitated, you die, or you dismiss them as a bonus action.</description>
         </sheet>
         <rules>
-            <stat name="speed:fly:" value="60" bonus="base" />
+            <stat name="speed:fly" value="60" bonus="base" />
         </rules>
     </element>
 
     <element name="Eternal Body" type="Archetype Feature" source="DOOM HALL" id="ID_DH_PHB_ARCHETYPE_FEATURE_ETERNAL_FIRE_ETERNAL_BODY" >
         <description>
-            <p><em>18 level Eternal Fire Özelliği</em></p>
-            <p>Vücudunda dolaşan Sonsuz Alev'in etkileri bedeninde de görülmeye başlamıştır. Gözlerin için için yanan bir mavi alev rengindedir ve 60 feetine kadar truesight sağlar. Her ne zaman bir uzvun kopsa aksiyonundan kopan uzvunu yeniden çıkarabilirsin. Bu etki iç organların için geçerli değildir.</p>
-            <p class="indent">Kopan uzvunu yeniden çıkarma eylemini long restte con modifin kadar yapabilirsin.</p>
+            <p><em>18th-level Eternal Fire feature</em></p>
+            <p>The effects of the Eternal Fire flowing through you have begun to show on your body. Your eyes smolder with the color of blue flame and grant you truesight out to 60 feet. Whenever you lose a limb, you can use your action to regrow it. This doesn't work for internal organs.</p>
+            <p class="indent">You can regrow a lost limb a number of times equal to your Constitution modifier per long rest.</p>
         </description>
-        <sheet action="Aksiyon" usage="{{constitution:modifier}}/long rest">
-            <description>Her ne zaman bir uzvun kopsa aksiyonundan kopan uzvunu yeniden çıkarabilirsin. Bu etki iç organların için geçerli değildir.</description>
+        <sheet action="Action" usage="{{constitution:modifier}}/long rest">
+            <description>Whenever you lose a limb, you can use your action to regrow it. This doesn't work for internal organs.</description>
         </sheet>
         <rules>
             <grant type="Vision" id="ID_VISION_TRUESIGHT" />
@@ -147,4 +147,3 @@
     </element>
 
 </elements>
-            

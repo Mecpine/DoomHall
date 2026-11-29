@@ -3,14 +3,14 @@
     <info>
 		<name>Stellar Strider</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.0">
+		<update version="1.1">
             <file name="Stellar_Strider.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Stellar_Strider.xml" />
 		</update>
 	</info>
     <element name="Stellar Strider" type="Archetype" source="DOOM HALL" id="ID_DH_ARCHETYPE_STELLAR_STRIDER">
         <supports>Roguish Archetype</supports>
         <description>
-            <p>Kozmik evrene olan bağlantın rogue güçlerinle bir araya gelir. Gökyüzünün imgeleriyle birlikte yolunu bulup, galaksiler arasında seyahet edebilen Stellar Striderlar, bir kaşif gibi etrafta gezinirler.</p>
+            <p>Your connection to the cosmic universe joins with your roguish powers. Finding their way by the images of the sky and able to travel between galaxies, Stellar Striders roam the world like explorers.</p>
             <div element="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_COSMIC_INSIGHT" />
 			<div element="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_BLINK_ATTACK" />
 			<div element="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_STELLAR_INSPIRATION" />
@@ -21,29 +21,29 @@
                 <thead>
                     <tr><td>100</td><td>Effect</td></tr>
                 </thead>
-                <tr><td>01-15</td><td>1 dakikalığına merkezi siz olucak şekilde sizi de etkileyen 15 feetlik  aydınlık bir alan yayılır bu alanda dost olarak gördüğünüz kişilerin hepsi atacakları ilk zarı  avantajlı bir şekilde atarlar.</td></tr>
-                <tr><td>16-20</td><td>Yıldız bekçilerinin kutsamasını kazanmışsınızdır, long reste kadar atacağınız bir sonraki zar yerine kritik başarı seçebilirsiniz. </td></tr>
-                <tr><td>21-30</td><td>Yıldızların enerjisi ile dolmuşsunuzdur, sonraki başarılı hasar zarını veya büyü hasarını maksimumdan vurmasını sağlarsınız.</td></tr>
-                <tr><td>31-35</td><td>Kozmik kaos zihninizi bulandırmıştır. DC 18 Wisdom saving throw ile bu durumdan kurtulmaya çalışabilirsiniz geçmediğiniz takdirde 1 dakikalığına stunlanırsınız. Her turunuzun sonunda saving throw yenilenir ve stun etkisi altındayken hasar alındıysa tur sonundaki kurtulma zarınızı avantajlı atarsınız.</td></tr>
-                <tr><td>36-45</td><td>Size kanalize olan kozmik enerji bedeninizin kaldırabileceğinden fazla dolup taşar. 1 seviye exhaustiona maruz kalırsınız.</td></tr>
-                <tr><td>46-51</td><td>Kozmik gelecek sana paralel olasılık yansımaları gösterir. 2 tur süresi boyunca 120 feetinizde bulunan kişiler ne zaman bir zar atarsa zarı tekrardan atmalarını sağlayabilirsiniz. Bir zarı en fazla bir kere attırabilirsiniz. </td></tr>
-                <tr><td>52-61</td><td>Gök aleme olan bağlantınız geçici olarak soluklaşır, sizi bir dakika boyunca etheral düzlemine geçirir, ancak bu süre zarfında hiçbir şey göremezsiniz.</td></tr>
-                <tr><td>62-71</td><td>Kozmik enerji algılarınızı bulandırır, kendinizi kontrol edebilmekte zorlanırsınız. Yapacağınız bütün attack roll, ability check ve saving throwlarınız 1 dakika boyunca dezavantajlı olur.</td></tr>
-                <tr><td>72-75</td><td>Varlığınız ve kuşanmış olduğunuz şeyler 2 turluğuna soyut bir hale gelir, bu süre boyunca tüm hasar türlerine ve kondisyonlara immunity kazanırsınız. Soyut haldeyken fiziksel olarak yapacağınız saldırılar psişik hasar uygular.</td></tr>
-                <tr><td>76-79</td><td>150 feetinizi kapsayacak bir alanda bulunan bütün canlılar, 1 dakikalığına uzay boşluğunda dingin ve huzur verici bir platforma ışınlanır. Bu platformda eğer varsa negatif kondisyon etkileri yokmuş gibi sayılır. Duygusal hissiyatlar veya taşkınlıklar bu alanda hiçbir şekilde oluşamaz, hissedilebilen tek şey dinginliktir yine de düşman ve dost gibi algılar sürmeye devam eder.</td></tr>
-                <tr><td>80-83</td><td>150 feetinizi kapsayacak bir alanda bulunan bütün canlılar, 1 dakikalığına uzay boşluğunda tam ortasında simsiyah bir sütun bulunan kafa karıştırıcı ve kaotik bir platforma ışınlanır. Bu alandaki herkes DC 20 WIS saving throw atmaya zorlanır, geçemeyenler confusion etkisi altında sayılır. Saving throwlar turlarının sonunda yenilenir ve hiçbir şekilde confusion etkisi engellenemez ancak başarılı saving throw o turluk etkilenmemeyi sağlayabilir.</td></tr>
-                <tr><td>84-87</td><td>150 feetinizi kapsayacak bir alanda bulunan bütün canlılar, 1 dakikalığına uzay boşluğunda eski krallıkların eski krallarına ait yıkılmış heykellerin bulunduğu bir vadiye ışınlanır. Bu alanda bulunan kişiler alignmentlarına göre etki kazanırlar. 
-                                    Lawful: Bless etkisi altında sayılırlar
-                                    Chaotic: 15 feetindekiler kendisi hariç  Bane etkisi altında sayılır
-                                    Neutral: Protection from evil and good büyüsüyle korunur.</td></tr>
-                <tr><td>88-91</td><td>60 feetinizde bulunan alanda yer çekimi tersine döner. Bu alan 1 dakika boyunca bu şekilde kalır.</td></tr>
-                <tr><td>92-94</td><td>Başka bir düzlemden celestial bir varlığın ilgisini çekersiniz, iyi mi kötü mü dikkat çektiğiniz DM'e bağlıdır.</td></tr>
-                <tr><td>95-97</td><td>Başka bir düzlemden fiend bir varlığın ilgisini çekersiniz, iyi mi kötü mü dikkat çektiğiniz DM'e bağlıdır.</td></tr>
-                <tr><td>98-100</td><td>Başka bir düzlemden aberration bir varlığın ilgisini çekersiniz, iyi mi kötü mü dikkat çektiğiniz DM'e bağlıdır.</td></tr>
+                <tr><td>01-15</td><td>For 1 minute, a 15-foot area of light spreads out centered on you, affecting you as well. Every creature you consider an ally in this area makes its first roll with advantage.</td></tr>
+                <tr><td>16-20</td><td>You have earned the blessing of the star guardians. Until your next long rest, you can choose a critical success instead of making your next roll.</td></tr>
+                <tr><td>21-30</td><td>You are filled with the energy of the stars. Your next successful damage roll or spell damage deals maximum damage.</td></tr>
+                <tr><td>31-35</td><td>Cosmic chaos clouds your mind. You can try to escape this with a DC 18 Wisdom saving throw; on a failure, you are stunned for 1 minute. You repeat the saving throw at the end of each of your turns, and if you took damage while stunned, you make that end-of-turn saving throw with advantage.</td></tr>
+                <tr><td>36-45</td><td>The cosmic energy channeled into you overflows more than your body can handle. You suffer 1 level of exhaustion.</td></tr>
+                <tr><td>46-51</td><td>The cosmic future shows you reflections of parallel possibilities. For 2 rounds, whenever a creature within 120 feet of you makes a roll, you can make it reroll. You can force a reroll on any single roll no more than once.</td></tr>
+                <tr><td>52-61</td><td>Your connection to the celestial realm fades for a moment, sending you to the Ethereal Plane for 1 minute, but you can't see anything during this time.</td></tr>
+                <tr><td>62-71</td><td>Cosmic energy blurs your senses, and you struggle to control yourself. You have disadvantage on all attack rolls, ability checks, and saving throws for 1 minute.</td></tr>
+                <tr><td>72-75</td><td>You and everything you are wearing become intangible for 2 rounds. During this time, you are immune to all damage types and conditions. While intangible, your physical attacks deal psychic damage.</td></tr>
+                <tr><td>76-79</td><td>All creatures within 150 feet of you are teleported for 1 minute to a calm, peaceful platform in the void of space. On this platform, any negative condition effects are treated as if they weren't there. No emotions or outbursts can arise in this area in any way; the only thing anyone can feel is calm, though perceptions of friend and foe still remain.</td></tr>
+                <tr><td>80-83</td><td>All creatures within 150 feet of you are teleported for 1 minute to a confusing, chaotic platform in the void of space with a pitch-black pillar in its center. Everyone in this area must make a DC 20 Wisdom saving throw, and those who fail are under the effect of confusion. They repeat the saving throw at the end of their turns. The confusion effect can't be prevented in any way, but a successful saving throw keeps a creature unaffected for that round.</td></tr>
+                <tr><td>84-87</td><td>All creatures within 150 feet of you are teleported for 1 minute to a valley in the void of space filled with the ruined statues of the old kings of ancient kingdoms. Creatures in this area gain an effect based on their alignment.
+                                    Lawful: They are under the effect of bless.
+                                    Chaotic: Creatures within 15 feet of them, except themselves, are under the effect of bane.
+                                    Neutral: They are protected by the protection from evil and good spell.</td></tr>
+                <tr><td>88-91</td><td>Gravity reverses within 60 feet of you. The area stays this way for 1 minute.</td></tr>
+                <tr><td>92-94</td><td>You attract the attention of a celestial being from another plane. Whether this attention is good or bad is up to the DM.</td></tr>
+                <tr><td>95-97</td><td>You attract the attention of a fiend from another plane. Whether this attention is good or bad is up to the DM.</td></tr>
+                <tr><td>98-100</td><td>You attract the attention of an aberration from another plane. Whether this attention is good or bad is up to the DM.</td></tr>
             </table>
         </description>
         <sheet display="false">
-            <description>Kozmik evrene olan bağlantın rogue güçlerinle bir araya gelir.</description>
+            <description>Your connection to the cosmic universe joins with your roguish powers.</description>
         </sheet>
         <rules>
             <grant type="Archetype Feature" id="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_COSMIC_INSIGHT" level="3"/>
@@ -56,12 +56,12 @@
     <element name="Cosmic Insight" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_COSMIC_INSIGHT">
         <requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_ROGUE_STELLAR_STRIDER_COSMIC_INSGHT</requirements>
         <description>
-            <p>3. seviyeden itibaren;</p>
-            <p class="indent"><strong><em>Stellar Perception:</em></strong> Göksel cisimlere olan bağlantınız, gözlem yeteneklerinizi geliştirmenizi sağlar. Perception ve Investigation becerisinde proficiency kazanırsınız.</p>
-            <p class="indent"><strong><em>Astrological Intution:</em></strong> Gökyüzünü en az 1 saat inceleyerek yıldızları okursunuz. Bir d20 atarsınız ve 15 veya daha yüksek bir sonuç elde ederseniz, yolunuzu veya etrafınızdaki dünyayı etkileyebilecek bir göksel alamet veya olaya içgörü kazanırsınız. Zardan 20 atarsanız göksel varlıkla iletişim kurarsanız.(Bu iletişim yıldız parlaması gibi de olabilir, anlık bir görüntü veya konuşmada olabilir. Tasviri DM'e bağlıdır.)</p>
+            <p>Starting at 3rd level:</p>
+            <p class="indent"><strong><em>Stellar Perception:</em></strong> Your connection to celestial bodies sharpens your powers of observation. You gain proficiency in the Perception and Investigation skills.</p>
+            <p class="indent"><strong><em>Astrological Intution:</em></strong> You read the stars by studying the sky for at least 1 hour. Roll a d20. On a 15 or higher, you gain insight into a celestial omen or event that could affect your path or the world around you. On a 20, you make contact with a celestial being. (This contact can be like a flash of starlight, a brief vision, or a conversation. How it appears is up to the DM.)</p>
         </description>
         <sheet>
-            <description> Gökyüzünü en az 1 saat inceleyerek yıldızları okursunuz. Bir d20 atarsınız ve 15 veya daha yüksek bir sonuç elde ederseniz, yolunuzu veya etrafınızdaki dünyayı etkileyebilecek bir göksel alamet veya olaya içgörü kazanırsınız. Zardan 20 atarsanız göksel varlıkla iletişim kurarsanız.(Bu iletişim yıldız parlaması gibi de olabilir, anlık bir görüntü veya konuşmada olabilir. Tasviri DM'e bağlıdır.)</description>
+            <description>You read the stars by studying the sky for at least 1 hour. Roll a d20. On a 15 or higher, you gain insight into a celestial omen or event that could affect your path or the world around you. On a 20, you make contact with a celestial being. (This contact can be like a flash of starlight, a brief vision, or a conversation. How it appears is up to the DM.)</description>
         </sheet>
         <rules>
             <grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
@@ -72,17 +72,17 @@
     <element name="Blink Attack" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_BLINK_ATTACK">
         <requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_ROGUE_STELLAR_STRIDER_BLINK_ATTACK</requirements>
         <description>
-            <p>3. seviyeden itibaren, proficiency bonusunun iki katı kadar astral gücünü kullanarak etheral düzleme anlık olarak geçiş yapabilirsin. 30 feetinde var olan bir hedefe karşı anlık olarak ortadan kaybolup arkasından avantajlı bir yakın saldırı yaparsın, saldırı sonlandığı gibi yeteneği kullandığın noktada geri belirirsin. Eğer ki saldırın başarılı olmuşsa hedef üzerinde bir imge bırakırsın, imge turunun sonunda aktifleşir ve  tüketerek kullanabileceğin yetenekler sağlar.</p>
-            <p class="indent"> Hedef eğer ki 120 feetideyse bonus aksiyondan arkasına ışınlanabilirsin ve ışınlandıktan sonra rakibe yapacağın o tur içerisindeki saldırın avanrajlı olur.</p>
-            <p class="indent"> İmgeyi reaksiyondan patlarak kişinin dikkatini dağıtırsın. Yapacağı attack roll veya saving throw dezavantajlı olur.</p>
-            <p class="indent"> Bir sonraki başarılı saldırında ekstradan rogue levelin + 1d8 kadar hasar verir.</p>
+            <p>Starting at 3rd level, a number of times equal to twice your proficiency bonus, you can use your astral power to slip into the Ethereal Plane for an instant. You vanish and make a melee attack with advantage from behind a target within 30 feet of you, and as soon as the attack ends, you reappear where you used the ability. If your attack hits, you leave a mark on the target. The mark activates at the end of your turn and grants abilities you can use by consuming it:</p>
+            <p class="indent">If the target is within 120 feet of you, you can teleport behind it as a bonus action, and after teleporting, your attack against it that turn has advantage.</p>
+            <p class="indent">You can detonate the mark as a reaction to distract the creature. Its next attack roll or saving throw has disadvantage.</p>
+            <p class="indent">Your next successful attack deals extra damage equal to your rogue level + 1d8.</p>
         </description>
-        <sheet action="Aksiyon" usage="{{blink:count}}/long rest">
-            <description> Aksiyonundan 30 feetinde bulunan birisinin anlık olarak arkasına ışınlanıp avantajlı bir yakın saldırı yaparsın ve saldırın başarılıysa eğer vurmuş olduğun yerde rakibin bedeni üzerinde bir imge belirir. 
-            İmge turunun sonunda aktifleşir ve tüketerek kullanabileceğin yetenekler sağlar;
-            • Hedef eğer ki 120 feetideyse <strong>bonus aksiyondan</strong> arkasına ışınlanabilirsin ve ışınlandıktan sonra rakibe yapacağın o tur içerisindeki ilk saldırın avanrajlı olur.
-            • İmgeyi <strong>reaksiyondan</strong> patlarak kişinin dikkatini dağıtırsın. Yapacağı attack roll veya saving throw dezavantajlı olur.
-            • Bir sonraki başarılı saldırında ekstradan {{blink attack:pool}} + 1d8 kadar hasar verir.</description>
+        <sheet action="Action" usage="{{blink:count}}/long rest">
+            <description>As an action, you teleport for an instant behind a creature within 30 feet of you and make a melee attack with advantage. If your attack hits, a mark appears on the target's body where you struck.
+            The mark activates at the end of your turn and grants abilities you can use by consuming it:
+            • If the target is within 120 feet of you, you can teleport behind it as a <strong>bonus action</strong>, and after teleporting, your first attack against it that turn has advantage.
+            • You can detonate the mark as a <strong>reaction</strong> to distract the creature. Its next attack roll or saving throw has disadvantage.
+            • Your next successful attack deals an extra {{blink attack:pool}} + 1d8 damage.</description>
         </sheet>
         <rules>
            <stat name="blink attack:pool" value="level:rogue" />
@@ -95,10 +95,10 @@
         <requirements>!ID_INTERNEAL_FEATURE_REPLACEMENT_ROGUE_STELLAR_STRIDER_STELLAR_INSPIRATION</requirements>
         <supports>Stellar Inspiration</supports>
         <description>
-            <p>Evrenin enerjisi size yapacağınız şeyler için yeniden bir şans verir. En az 1 olucak şekilde wisdom modifier değeriniz kadar ilham zarı kazanırsınız. İstediğiniz bir eylemi yapmadan önce kendinizi ilhamlandırmak için bu haklardan birisini harcayarak eylemi avantanjlı bir şekilde yapabilirsiniz. İlham vermeniz halinde, verdiğiniz an d100 yollarsınız ve eyleminizden önce yıldızların sizin için belirlediği kader gerçekleşir</p>
+            <p>The energy of the universe gives you another chance at what you do. You gain a number of inspiration dice equal to your Wisdom modifier (minimum of 1). Before you take an action you want, you can spend one of these uses to inspire yourself and make that action with advantage. When you inspire yourself, you roll a d100 at that moment, and the fate the stars have set for you takes place before your action.</p>
         </description>
         <sheet usage="{{inspiration:count}}/long rest">
-            <description> Atmış olduğunuz zardan sonra yapacağınız bir eyleme avantaj kazanabilirsiniz, bunu gerçekleştirdikten sonra d100 atarsınız ve steller inspiration tablosundan var olan bir sonuç gerçekleşir.</description>
+            <description>After you make a roll, you can gain advantage on an action you are about to take. Once you do, you roll a d100 and a result from the Stellar Inspiration table takes place.</description>
         </sheet>
         <rules>
             <stat name="inspiration:count" value="1" bonus="base" />
@@ -109,32 +109,30 @@
     <element name="Stars of Ninth" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_STARS_OF_NINTH">
         <requirements>!ID_INTERNEAL_FEATURE_REPLACEMENT_ROGUE_STELLAR_STRIDER_STARS_OF_NINTH</requirements>
         <description>
-            <p>Bonus aksiyonunuzdan toplamda 9 olucak şekilde, her biri üç yıldız içeren üç adet yıldız seti omuzlarınızın üzerinde süzülür ve bir dizi oluşturur. Geçen her turda setlerden bir tanesi parlar ve aktif hale gelir. Her bir yıldız seti üç yolla sizi güçlendirir ve aktif hale geldiklerinde birikecek şekilde yıldızların gücüyle dolarsınız;</p>
-            <p class="indent">• Saldırı atışlarınıza ve kurtarma zarlarınıza +1 bonus kazanırsınız.</p>
-            <p class="indent">• Silahınız, ışığın gücüyle dolu olarak ekstra 1d6 radiant hasar verir.</p>
-            <p class="indent"> • 30 fitlik bir yarıçapı aydınlatırsınız ve bu ışığa karşı  karanlık büyüsü ışığın etki ettiği alan kadarı etkisiz hale gelir.</p>
-            <p class="indent">Tüm setler aktif hale geldikten 3 tur sonra yıldızlar 30 feetinizde hedeflediğiniz her bir kişiye karşı dalışa geçer ve seçmiş olduğunuz kişiler dexterity saving throw atmaya zorlanır, geçemezlerse her bir yıldız başına 1d8 radiant hasar alır. Yıldızlar kaybolur.</p>
-            <p class="indent">Bu özellik short restte bir kere kullanılabilir.</p>
+            <p>As a bonus action, three sets of stars, each holding three stars for a total of 9, float above your shoulders and form a line. Each round that passes, one of the sets glows and becomes active. Each star set empowers you in three ways, and the power of the stars builds up in you as they become active:</p>
+            <p class="indent">• You gain a +1 bonus to your attack rolls and saving throws.</p>
+            <p class="indent">• Your weapon, filled with the power of light, deals an extra 1d6 radiant damage.</p>
+            <p class="indent">• You shed light in a 30-foot radius, and magical darkness is suppressed within the area of this light.</p>
+            <p class="indent">3 rounds after all the sets are active, the stars dive at each creature you target within 30 feet of you. The chosen creatures must make a Dexterity saving throw, and those who fail take 1d8 radiant damage per star. Then the stars vanish.</p>
+            <p class="indent">You can use this feature once per short rest.</p>
         </description>
-        <sheet display="true" action="Bonus Aksiyon" usage="1/Short Rest">
-            <description>Toplamda 9 olucak şekilde, her biri üç yıldız içeren üç adet yıldız seti omuzlarınızın üzerinde süzülür ve bir dizi oluşturur. Geçen her turda setlerden bir tanesi parlar ve aktif hale gelir. Her bir yıldız seti üç yolla sizi güçlendirir ve aktif hale geldiklerinde birikecek şekilde yıldızların gücüyle dolarsınız;
-            • Saldırı atışlarınıza ve kurtarma zarlarınıza +1 bonus kazanırsınız.
-            • Silahınız, ışığın gücüyle dolu olarak ekstra 1d6 radiant hasar verir.
-            • 30 fitlik bir yarıçapı aydınlatırsınız ve bu ışığa karşı  karanlık büyüsü ışığın etki ettiği alan kadarı etkisiz hale gelir.
-            • Tüm setler aktif hale geldikten 3 tur sonra yıldızlar 30 feetinizde hedeflediğiniz her bir kişiye karşı dalışa geçer ve seçmiş olduğunuz kişiler dexterity saving throw atmaya zorlanır, geçemezlerse her bir yıldız başına 1d8 radiant hasar alır. Yıldızlar kaybolur.</description>
+        <sheet display="true" action="Bonus Action" usage="1/Short Rest">
+            <description>Three sets of stars, each holding three stars for a total of 9, float above your shoulders and form a line. Each round that passes, one of the sets glows and becomes active. Each star set empowers you in three ways, and the power of the stars builds up in you as they become active:
+            • You gain a +1 bonus to your attack rolls and saving throws.
+            • Your weapon, filled with the power of light, deals an extra 1d6 radiant damage.
+            • You shed light in a 30-foot radius, and magical darkness is suppressed within the area of this light.
+            • 3 rounds after all the sets are active, the stars dive at each creature you target within 30 feet of you. The chosen creatures must make a Dexterity saving throw, and those who fail take 1d8 radiant damage per star. Then the stars vanish.</description>
         </sheet>
     </element>
 
     <element name="Planewalker" type="Archetype Feature" source="DOOM HALL" id="ID_DH_ARCHETYPE_FEATURE_STELLAR_STRIDER_PLANEWALKER">
         <requirements>!ID_INTERNEAL_FEATURE_REPLACEMENT_ROGUE_STELLAR_STRIDER_PLANEWALKER</requirements>
         <description>
-            <p>Daha öncesinde bulunmuş olduğun bir evrene 1 saatlik odaklanmanın ardından 1 dakikalığına aktif kalıcak bir geçit açabilirsin. Bu evrende daha önce bulunmadıysan da kozmoza bağlanmaya çalışarak bunu deneyebilirsin.</p>
-            <p class="indent">Bu özelliği her iki long rest arasında yalnızca bir kere kullanabilirsin.</p>
+            <p>After focusing for 1 hour, you can open a portal to a universe you have been to before, which stays open for 1 minute. If you have never been to that universe, you can still try by attempting to connect to the cosmos.</p>
+            <p class="indent">You can use this feature only once between long rests.</p>
         </description>
-        <sheet display="true" action="1 saat ritüel" usage="1/Long Rest">
-            <description>Daha öncesinde bulunmuş olduğun bir evrene 1 saatlik odaklanmanın ardından 1 dakikalığına aktif kalıcak bir geçit açabilirsin. Bu evrende daha önce bulunmadıysan da kozmoza bağlanmaya çalışarak bunu deneyebilirsin.</description>
+        <sheet display="true" action="1 hour ritual" usage="1/Long Rest">
+            <description>After focusing for 1 hour, you can open a portal to a universe you have been to before, which stays open for 1 minute. If you have never been to that universe, you can still try by attempting to connect to the cosmos.</description>
         </sheet>
     </element>
 </elements>
-
- 

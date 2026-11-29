@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <index>
   <info>
-    <update version="1.0">
+    <update version="1.1">
       <file name="DoomHall.index" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall.index" />
     </update>
   </info>
@@ -25,5 +25,21 @@
     <file name="Spell_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Spell_TR.xml" />
     <file name="Stellar_Strider.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Stellar_Strider.xml" />
     <file name="Wrath_of_Nature.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Wrath_of_Nature.xml" />
+    <file name="spell_2_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/spell_2_TR.xml" />
+    <file name="Circle_of_the_Rotten_Oak_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Circle_of_the_Rotten_Oak_TR.xml" />
+    <file name="Crimson_Knight_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Crimson_Knight_TR.xml" />
+    <file name="Electro_Jumper_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Electro_Jumper_TR.xml" />
+    <file name="Eternal_Fire_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Eternal_Fire_TR.xml" />
+    <file name="Feat_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Feat_TR.xml" />
+    <file name="Heart_of_Forge_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Heart_of_Forge_TR.xml" />
+    <file name="Hellwanderer_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Hellwanderer_TR.xml" />
+    <file name="Lostpray_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Lostpray_TR.xml" />
+    <file name="oath_of_opression_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/oath_of_opression_TR.xml" />
+    <file name="Path_of_the_Primordials_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Path_of_the_Primordials_TR.xml" />
+    <file name="Path_of_the_Unyielding_Colossus_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Path_of_the_Unyielding_Colossus_TR.xml" />
+    <file name="Shadowlurker_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Shadowlurker_TR.xml" />
+    <file name="Shadow_Domain_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Shadow_Domain_TR.xml" />
+    <file name="Stellar_Strider_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Stellar_Strider_TR.xml" />
+    <file name="Wrath_of_Nature_TR.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/Wrath_of_Nature_TR.xml" />
    </files>
 </index>
