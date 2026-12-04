@@ -3,7 +3,7 @@
     <info>
 		<name>spell_2</name>
 		<author url="https://github.com/Mecpine/DoomHall.git">Emruva</author>
-		<update version="1.2">
+		<update version="1.3">
             <file name="spell_2.xml" url="https://raw.githubusercontent.com/Mecpine/DoomHall/main/DoomHall/spell_2.xml" />
 		</update>
 	</info>
@@ -182,7 +182,7 @@ On a critical roll of 18-19, you regain one 1st-level spell slot of your class. 
     <element name="Baby Warden" type="Spell" source="DOOM HALL" id="ID_DH_SPELL_BABY_WARDEN">
         <supports>Druid</supports>
         <description>
-            <p>You summon a Treant Sapling that obeys your commands. You can't cast this spell again until it ends or the sapling dies.</p>
+            <p>You summon a Treant Sapling that obeys your commands. You can't cast this spell again until it ends or the sapling dies. The sapling can't use Animate Trees.</p>
             <p class="indent"><b><i>At Higher Levels:</i></b> At 4th level, the sapling remains for 1 week. At 5th level, it becomes permanent, and summoning a new treant sapling doesn't end the spell.</p>
         </description>
         <setters>
@@ -300,8 +300,8 @@ On a critical roll of 18-19, you regain one 1st-level spell slot of your class. 
         <supports>Paladin</supports>
         <description>
             <p>You bless your melee weapon with wisdom. Your Wisdom modifier increases by 1 for the duration.
-            When you roll an 18-20 on an attack roll, you regain a spell slot of the spell's level or lower. This range starts at 17 and is lowered by your Wisdom modifier, and you regain a spell slot on any roll within it.
-            For example, with a +3 Wisdom modifier, your attacks regain a spell slot on a roll of 15-20.
+            When you roll an 18-20 on an attack roll, you regain a spell slot of the spell's level or lower. This range is always 18-20 and doesn't change with your Wisdom modifier.
+            Only attacks you make as part of the Attack action on your turn can regain spell slots. Attacks made with a bonus action, a reaction, or any other source don't count.
             Other classes can't receive this blessing.
             Regained spell slots always start from the highest level appropriate for you.
             You can be under the effect of only one blessing spell at a time.</p>
@@ -324,6 +324,7 @@ On a critical roll of 18-19, you regain one 1st-level spell slot of your class. 
         <supports>Paladin</supports>
         <description>
             <p>You empower yourself with holy magic, and your Strength modifier increases by 1. For the duration, the critical hit range of your Strength-based attacks is lowered by 1.
+            While the spell lasts, bludgeoning, piercing, and slashing damage you take from attacks is reduced by your Strength modifier.
             You can be under the effect of only one blessing spell at a time.</p>
             <p class="indent"><b><i>At Higher Levels:</i></b> When you cast this spell using a spell slot of 3rd level or higher, your critical hit range is lowered by 1 more and your Strength modifier increases by 1 more for each slot level above 2nd.
             This spell can't be cast using a spell slot higher than 5th level.</p>
